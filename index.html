@@ -4,15 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#080e18">
-<meta name="description" content="vSpace Cinema · 科学短片馆。听一辆救护车驶过，亲手试试多普勒效应。">
+<meta name="description" content="vSpace Cinema · 科学短片馆。从一弯月牙到雨夜里的警笛，选一部短片，亲手做个实验。">
 <link rel="icon" href="mark.svg">
 <title>vSpace Cinema · 科学短片馆</title>
-<link rel="stylesheet" href="site.css">
-<script defer src="catalog.js?v=4"></script>
-<script defer src="site.js?v=4"></script>
+<link rel="stylesheet" href="site.css?v=5">
+<script defer src="catalog.js?v=5"></script>
+<script defer src="site.js?v=5"></script>
 </head>
 <body>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
 <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4Q5 1 8 3L21 11Q23 12 21 13L8 21Q5 23 5 20Z"/></symbol>
 <symbol id="lab" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10"/></symbol>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
@@ -21,7 +23,11 @@
 </svg>
 <header>
  <a class="brand" href="#/" aria-label="vSpace Cinema"><img alt="" src="mark.svg">vSpace<span>Cinema</span></a>
- <nav><a href="#chapters" data-copy="chapters"></a><a href="#experiments" data-copy="labs"></a></nav>
+ <nav>
+  <a data-section="library"><svg><use href="#grid"/></svg><span data-copy="all"></span></a>
+  <a data-section="chapters" data-copy="chapters"></a>
+  <a data-section="experiments" data-copy="labs"></a>
+ </nav>
  <label class="locale"><svg><use href="#world"/></svg><select id="lang" aria-label="语言 / Sprache / Language"><option value="zh">中文</option><option value="de">DE</option><option value="en">EN</option></select></label>
 </header>
 <main>
@@ -29,13 +35,23 @@
   <img id="keyart" alt="" fetchpriority="high">
   <div class="intro">
    <div class="tag"><i></i><span id="category"></span></div>
-   <h1></h1>
+   <h1 tabindex="-1"></h1>
    <p id="teaser"></p>
    <div class="actions">
     <button class="watch"><svg><use href="#play"/></svg><span data-copy="play"></span><time></time></button>
-    <a class="try" href="#experiments"><svg><use href="#lab"/></svg><span data-copy="try"></span></a>
+    <a class="try" data-section="experiments"><svg><use href="#lab"/></svg><span data-copy="try"></span></a>
    </div>
   </div>
+ </section>
+ <section id="library" class="section" aria-labelledby="library-title">
+  <div class="heading">
+   <h2 id="library-title"><span data-copy="all"></span><small id="count" aria-live="polite"></small></h2>
+   <div class="filters">
+    <select id="subject"></select>
+    <select id="field"></select>
+   </div>
+  </div>
+  <div id="films"></div>
  </section>
  <section id="chapters" class="section">
   <div class="heading"><h2 data-copy="chapters"></h2><small id="meta"></small></div>
@@ -45,6 +61,7 @@
   <div class="heading"><h2 data-copy="labs"></h2></div>
   <p id="question"></p>
   <div id="lablinks"></div>
+  <div id="credits"></div>
  </section>
  <footer><span>vSpace Cinema</span><a href="https://familywangwang.github.io/" target="_blank" rel="noopener noreferrer">FamilyWangWang <svg><use href="#arrow"/></svg></a></footer>
 </main>
@@ -54,9 +71,11 @@
   <video controls playsinline preload="none"></video>
   <div class="end" hidden>
    <h2 id="dialog-title"></h2>
-   <button id="replay" data-copy="replay"></button><a href="#experiments" data-copy="try"></a>
+   <button id="replay" data-copy="replay"></button>
+   <a data-section="experiments" data-copy="try"></a>
+   <button id="next"><span data-copy="another"></span><strong></strong><svg><use href="#play"/></svg></button>
   </div>
  </div>
 </dialog>
-<noscript>请启用 JavaScript 或<a href="media/001-doppler/doppler-v04-zh.mp4">直接播放短片</a>。</noscript>
+<noscript>直接播放 <a href="media/002-moon/moon-v02-zh.mp4">《月牙之外》</a> · <a href="media/001-doppler/doppler-v04-zh.mp4">《谁偷偷换了音？》</a></noscript>
 </body></html>

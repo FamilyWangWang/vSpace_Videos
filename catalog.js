@@ -1,5 +1,68 @@
 // Relative assets work under a Pages project path and in a local file preview.
+// Match the course subject / field identifiers. Only occupied categories are shown.
+const label = (zh,de,en) => ({zh,de,en})
+const subjects = {
+ physik:{ name:label('物理','Physik','Physics'), fields:{
+   grundlagen:label('基础','Grundlagen','Fundamentals'),
+   mechanik:label('力学','Mechanik','Mechanics'),
+   optik:label('光学','Optik','Optics'),
+   waerme:label('热学','Wärmelehre','Heat'),
+   elektrizitaet:label('电与磁','Elektrizität und Magnetismus','Electricity and magnetism'),
+   schwingungen:label('振动与波','Schwingungen und Wellen','Oscillations and waves'),
+   astronomie:label('天文学','Astronomie','Astronomy'),
+   atome:label('原子与核物理','Atom- und Kernphysik','Atomic and nuclear physics'),
+   quanten:label('量子与相对论','Quanten und Relativität','Quantum physics and relativity')
+ }},
+ mathe:{ name:label('数学','Mathematik','Mathematics'), fields:{
+   groessen:label('量与测量','Größen und Messen','Measurement'),
+   figuren:label('图形、角与变换','Figuren und Winkel','Shapes and angles'),
+   pythagoras:label('勾股、相似与三角函数','Pythagoras und Trigonometrie','Pythagoras and trigonometry'),
+   koerper:label('立体与展开图','Körper und Netze','Solids and nets'),
+   funktionen:label('函数与对应','Funktionen','Functions'),
+   analysis:label('微积分','Analysis','Calculus'),
+   stochastik:label('统计与概率','Stochastik','Statistics and probability'),
+   zahlen:label('看得见的数','Zahlen','Numbers')
+ }},
+ chemie:{ name:label('化学','Chemie','Chemistry'), fields:{
+   stoffe:label('物质与混合物','Stoffe und Gemische','Substances and mixtures'),
+   reaktionen:label('化学反应','Chemische Reaktionen','Chemical reactions'),
+   teilchen:label('粒子、原子与化学键','Teilchen und Bindungen','Particles and bonds'),
+   kinetik:label('能量、动力学与平衡','Kinetik und Gleichgewicht','Kinetics and equilibrium'),
+   saeuren:label('酸与碱','Säuren und Basen','Acids and bases'),
+   elektrochemie:label('电化学','Elektrochemie','Electrochemistry'),
+   organik:label('有机化学与材料','Organische Chemie','Organic chemistry')
+ }}
+}
+
+// Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'002-moon', subject:'physik', field:'astronomie', duration:'00:44', file:'moon-v02-zh.mp4',
+ stills:['0001','0002','0003','0004'], at:[0,15,23,29],
+ labs:[
+   ['vSpace CC','U-B02','https://familywangwang.github.io/vSpace_CC/lesson.html?id=U-B02'],
+   ['vSpace ZCode','AS-B02','https://familywangwang.github.io/vSpace_ZCode/#/astronomie/mondphasen']
+ ],
+ credits:[
+   ['Moon · NASA’s Scientific Visualization Studio','https://svs.gsfc.nasa.gov/4720/'],
+   ['Blue Marble · Reto Stockli, NASA’s Goddard Space Flight Center','https://svs.gsfc.nasa.gov/12564/']
+ ],
+ zh:{
+   title:['月牙之外'],teaser:'拍一弯月牙，为什么连暗处的月海也拍到了？',
+   shots:['月牙里的暗纹','回放十天的月相','从月球看地球','追踪那束光'],
+   question:'把月球移到满月的位置。从月面回望，地球还会这么亮吗？',topic:'月相'
+ },
+ de:{
+   title:['Jenseits der','Mondsichel'],teaser:'Warum zeigt das Foto einer Mondsichel auch die Mondmeere im Schatten?',
+   shots:['Spuren im Dunkeln','Zehn Tage im Zeitraffer','Blick auf die Erde','Dem Licht auf der Spur'],
+   question:'Stell den Vollmond ein. Wie hell wäre die Erde jetzt vom Mond aus?',topic:'Mondphasen'
+ },
+ en:{
+   title:['Beyond the','Crescent'],teaser:'How can a photo of a thin crescent reveal plains in the lunar night?',
+   shots:['Hidden in the shadow','Ten days of moon phases','Earth from the Moon','Tracing the light'],
+   question:'Move the Moon to its full phase. How bright would Earth look from the Moon now?',topic:'Moon phases'
+ }
+},{
+ subject:'physik', field:'schwingungen',
  id: '001-doppler', duration: '00:40', file: 'doppler-v04-zh.mp4', stills: ['0037','0314','0525','0810'],
  at: [0,9,16,22],
  labs: [
@@ -7,21 +70,21 @@ const films = [{
   ['vSpace ZCode','SW-D03','https://familywangwang.github.io/vSpace_ZCode/#/schwingungen/doppler']
  ],
  zh: {
-   category:'声音实验　 /　短片 001',title:['谁偷偷','换了音？'],
+   title:['谁偷偷','换了音？'],
    teaser:'同一辆救护车，车里和路边听到的声音一样吗？',
    shots:['雨夜里的警笛','听音挑战','揭晓录音','让声音现形'],
    question:'把车停下来，换成你向声源跑去。听到的音调还会变吗？',
    topic:'多普勒效应'
  },
  de: {
-   category:'AKUSTIK　/　FILM 001',title:['Wer hat den','Ton verändert?'],
+   title:['Wer hat den','Ton verändert?'],
    teaser:'Hört man im Rettungswagen denselben Ton wie am Straßenrand?',
    shots:['Sirene im Regen','Hörtest','Die Auflösung','Schall sichtbar machen'],
    question:'Der Wagen steht still und du läufst auf ihn zu. Ändert sich die Tonhöhe auch dann?',
    topic:'Der Dopplereffekt'
  },
  en: {
-   category:'SOUND　/　FILM 001',title:['Who changed','the pitch?'],
+   title:['Who changed','the pitch?'],
    teaser:'Does the siren sound the same inside the ambulance and on the sidewalk?',
    shots:['Siren in the rain','Listening challenge','The reveal','Seeing sound'],
    question:'Stop the ambulance and run toward it. Does the pitch still change?',
