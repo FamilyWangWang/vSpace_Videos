@@ -76,6 +76,10 @@ function library(sub,topic,index=0){
  selectedField=topics.some(([key])=>key===topic)?topic:''
  filters($('#subject'),s.subject,active.map(([id,c])=>[id,c.name[lang]]),selectedSubject,key=>filter(key,''))
  filters($('#field'),s.field,topics,selectedField,key=>filter(selectedSubject,key))
+ const topicsBar=$('.topics'),activeTopic=$('#field button[aria-pressed=true]')
+ const current=activeTopic.getBoundingClientRect(),bounds=topicsBar.getBoundingClientRect()
+ if(!selectedField)topicsBar.scrollLeft=0
+ else if(current.left<bounds.left||current.right>bounds.right)topicsBar.scrollLeft+=current.left-bounds.left-(bounds.width-current.width)/2
  const shown=subset.filter(f=>matches(f,selectedSubject,selectedField))
  $('#count').textContent=s.count(shown.length)
  posters($('#films'),shown)

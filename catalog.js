@@ -36,6 +36,81 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'007-ink',subject:'chemie',field:'stoffe',duration:'00:42',file:'ink-v01-zh.mp4',poster:'0932',
+ stills:['0025','0310','0500','0700','0932'],at:[0,8,12,22,32],
+ labs:[
+   ['vSpace CC','T-C01','https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-C01'],
+   ['vSpace ZCode','CS-B03','https://familywangwang.github.io/vSpace_ZCode/#/stoffe/papierchromatografie']
+ ],
+ zh:{
+   title:['黑墨水里藏了','几种颜色？'],teaser:'同一支笔画下两个黑点。换一种溶剂，跑在最前面的染料也会换吗？',
+   shots:['两个黑点','润湿滤纸','色带分离','谁跑在前面','量一量'],
+   question:'同样的滤纸，换一种溶剂，黄色染料还能跑得最远吗？',
+   topic:'纸色谱',labTitles:['色谱法','纸色谱与萃取']
+ },
+ en:{
+   title:['How many colours','hide in black ink?'],teaser:'One pen, two dots. Will the same dye lead the race in two different solvents?',
+   shots:['Two dots','Wetting the paper','Colours separate','The leaders','Measure the bands'],
+   question:'Will the yellow dye still travel furthest if we change the solvent?',
+   topic:'Paper chromatography',labTitles:['Chromatography','Paper chromatography and extraction']
+ },
+ de:{
+   title:['Was steckt in','schwarzer Tinte?'],teaser:'Ein Stift, zwei Punkte. Liegt in beiden Lösungsmitteln derselbe Farbstoff vorn?',
+   shots:['Zwei Punkte','Nasses Papier','Farbtrennung','Wer führt?','Laufstrecken'],
+   question:'Wandert Gelb auch in einem anderen Lösungsmittel am weitesten?',
+   topic:'Papierchromatografie',labTitles:['Chromatografie','Papierchromatografie und Extraktion']
+ }
+},{
+ id:'006-doors',subject:'mathe',field:'stochastik',duration:'00:44',file:'doors-v01-zh.mp4',poster:'0880',
+ stills:['0055','0355','0735','0880','1025'],at:[0,8,20,25,30],
+ labs:[
+   ['vSpace CC','P-C03','https://familywangwang.github.io/vSpace_CC/lesson.html?id=P-C03'],
+   ['vSpace ZCode','ST-B04','https://familywangwang.github.io/vSpace_ZCode/#/stochastik/simulationen']
+ ],
+ zh:{
+   title:['最后两扇门，','换吗？'],teaser:'你锁定了 A。知道答案的系统打开一扇空门。改选另一扇，胜率会变吗？',
+   shots:['锁定初选','系统开门','藏在 A','藏在 B','藏在 C'],
+   question:'如果系统不知道能量芯的位置，随机开门碰巧开到空门，换门还有优势吗？',
+   topic:'三门问题',labTitles:['三门问题','概率模拟与三门问题']
+ },
+ en:{
+   title:['Two doors left.','Switch?'],teaser:'You chose A. The system knows the answer and opens an empty door. Should you switch?',
+   shots:['Pick a door','The system acts','Behind A','Behind B','Behind C'],
+   question:'What if the system picked a door at random and just happened to reveal an empty bay?',
+   topic:'The Monty Hall problem',labTitles:['The Monty Hall problem','Probability simulations']
+ },
+ de:{
+   title:['Zwei Türen übrig.','Wechseln?'],teaser:'Du wählst A. Das System kennt die Lösung und öffnet eine leere Kammer. Lohnt sich der Wechsel?',
+   shots:['Erste Wahl','Eine Tür öffnet sich','Hinter A','Hinter B','Hinter C'],
+   question:'Was ändert sich, wenn das System zufällig eine leere Kammer öffnet, ohne die Lösung zu kennen?',
+   topic:'Das Ziegenproblem',labTitles:['Das Ziegenproblem','Simulationen zum Zufall']
+ }
+},{
+ id:'005-prism',subject:'physik',field:'optik',duration:'00:42',file:'prism-v01-zh.mp4',poster:'0307',
+ stills:['0019','0307','0542','0765','1055'],at:[0,8,17,25,34],
+ labs:[
+   ['vSpace CC','O-B05','https://familywangwang.github.io/vSpace_CC/lesson.html?id=O-B05'],
+   ['vSpace ZCode','OP-B08','https://familywangwang.github.io/vSpace_ZCode/#/optik/totalreflexion']
+ ],
+ zh:{
+   title:['光去哪儿了？'],teaser:'只转一度，上半圈的光点就消失了。看看光学台的另一侧。',
+   shots:['消失的光点','两条光路','逼近临界角','全反射','反向转动'],
+   question:'把有机玻璃换成水，射向空气时的临界角会怎样变？',
+   topic:'全反射',labTitles:['全反射','全反射与临界角']
+ },
+ en:{
+   title:['Where did','the light go?'],teaser:'One more degree and the upper spot disappears. Watch the other side of the optical bench.',
+   shots:['Vanishing spot','Two rays','Critical angle','Total reflection','Turn back'],
+   question:'How does the critical angle change if light enters air from water instead of acrylic?',
+   topic:'Total internal reflection',labTitles:['Total internal reflection','The critical angle']
+ },
+ de:{
+   title:['Wo bleibt','das Licht?'],teaser:'Ein Grad mehr und der obere Lichtpunkt verschwindet. Schau auf die andere Seite.',
+   shots:['Der Lichtpunkt','Zwei Strahlen','Grenzwinkel','Totalreflexion','Zurückdrehen'],
+   question:'Wie ändert sich der Grenzwinkel zur Luft, wenn Wasser das Plexiglas ersetzt?',
+   topic:'Totalreflexion',labTitles:['Totalreflexion','Totalreflexion und Grenzwinkel']
+ }
+},{
  id:'004-indicator',subject:'chemie',field:'saeuren',duration:'00:43',file:'indicator-v01-zh.mp4',poster:'0245',
  stills:['0144','0245','0495','0680','1050'],at:[0,5,11,19,30],
  labs:[

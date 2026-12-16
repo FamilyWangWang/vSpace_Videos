@@ -185,6 +185,9 @@ nav a{font-size:14px;gap:5px;min-height:40px}
 #subject{order:2;width:100%;gap:8px 19px}
 #subject button{min-height:41px;font-size:14px}
 #hook{display:none}
+.topics{overflow-x:auto;scrollbar-width:thin;scrollbar-color:#456077 transparent;margin:10px 0 13px}
+#field:has(button:nth-child(5)){width:max-content;margin:0;padding:2px 0 5px}
+#field:not(:has(button:nth-child(5))){margin:0}
 #spotlight{min-height:189px;padding:18px}
 #panorama{object-position:64% 50%}
 #highlight-title{margin:16px 0 12px}
@@ -197,6 +200,8 @@ nav a{font-size:14px;gap:5px;min-height:40px}
 #slide{display:none}
 .pager{right:10px;bottom:13px}
 #spotlight{padding:14px}
+#subject{gap:7px;justify-content:space-between}
+#subject button{font-size:13px}
 .posters strong{font-size:15px}
 #field button{padding:5px 11px}
 }
@@ -207,8 +212,8 @@ nav a{font-size:14px;gap:5px;min-height:40px}
 .feature{min-height:0;padding:0;display:block}
 #keyart{position:relative;width:100%;height:clamp(320px,47svh,490px);object-position:81% center;display:block}
 #keyart[src*="003-cube"]{object-position:88% center}
-#keyart[src*="004-indicator"]{object-position:center;height:min(97vw,clamp(320px,47svh,490px))}
-@media(max-width:469px){#panorama[src*="004-indicator"]{right:-19%;mask-image:linear-gradient(90deg,transparent,#000 32%)}}
+#keyart:is([src*="004-indicator"],[src*="005-prism"],[src*="006-doors"],[src*="007-ink"]){object-position:center;height:min(97vw,clamp(320px,47svh,490px))}
+@media(max-width:469px){#panorama:is([src*="004-indicator"],[src*="005-prism"],[src*="006-doors"],[src*="007-ink"]){right:-19%;mask-image:linear-gradient(90deg,transparent,#000 32%)}}
 .feature::before{background:linear-gradient(180deg,#040911d9,transparent 18%,transparent 31%,var(--ink) clamp(322px,47svh,492px))}
 .intro{margin-top:-62px;padding:0 var(--pad) 24px}
 h1,html:lang(de) h1,html:lang(en) h1{font-size:clamp(30px,7.7vw,48px);line-height:1.17;margin:15px 0 12px}
