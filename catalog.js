@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'013-ions',
+ subject:"chemie",
+ field:"elektrochemie",
+ duration:"00:46",
+ file:"ions-v01-zh.mp4",
+ poster:"0321",
+ stills:["0052","0216","0321","0588","0757"],
+ at:[0,5,9,16,22],
+ labs:[["vSpace CC","B-C01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=B-C01"],["vSpace ZCode","CE-B01","https://familywangwang.github.io/vSpace_ZCode/#/elektrochemie/leitfaehigkeit"]],
+ zh:{"title":["消失的低音"],"teaser":"演出前的试音，两杯透明溶液里只有一杯能触发低音。你能猜出是哪杯吗？","shots":["试音","A 杯","B 杯","中性分子","带电粒子"],"question":"盐水稀释后，离子还在，低音却可能消失。为什么？","topic":"溶液的导电性","labTitles":["离子键和盐晶体","溶液导电性"]},
+ en:{"title":["The missing bass"],"teaser":"Two clear liquids at sound check. Only one triggers a bass line. Which one?","shots":["Sound check","Cup A","Cup B","Neutral molecules","Charged particles"],"question":"Why might dilution silence the bass even if ions remain?","topic":"Conductivity","labTitles":["Ionic bonding","Conductivity in solutions"]},
+ de:{"title":["Der fehlende Bass"],"teaser":"Zwei klare Lösungen beim Soundcheck. Nur eine löst den Bass aus. Welche?","shots":["Soundcheck","Becher A","Becher B","Neutrale Moleküle","Geladene Teilchen"],"question":"Warum kann der Bass beim Verdünnen verstummen, obwohl noch Ionen da sind?","topic":"Leitfähigkeit","labTitles":["Ionenbindung","Leitfähigkeit von Lösungen"]}
+},{
+ id:'012-cone',
+ subject:"mathe",
+ field:"koerper",
+ duration:"00:46",
+ file:"cone-v01-zh.mp4",
+ poster:"0050",
+ stills:["0050","0210","0312","0498","0668"],
+ at:[0,6,9,16,21],
+ labs:[["vSpace CC","G-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-C02"],["vSpace ZCode","KO-C01","https://familywangwang.github.io/vSpace_ZCode/#/koerper/pyramide-kegel"]],
+ zh:{"title":["半箱水？"],"teaser":"飞艇的水位只用三秒就升到一半。还要多久才能出发？","shots":["云海上空","开阀","金线","切开水箱","重新计时"],"question":"如果水位只有总高度的三分之一，水量占满箱的多少？","topic":"相似圆锥的体积","labTitles":["圆锥体积","棱锥与圆锥"]},
+ en:{"title":["Half a tank?"],"teaser":"Three seconds to reach the halfway mark. How long until the airship can depart?","shots":["Above the clouds","Valve open","Gold line","Cross section","Clock restarted"],"question":"What fraction is full at one third of the height?","topic":"Similar cones","labTitles":["Cone volume","Pyramids and cones"]},
+ de:{"title":["Halb voll?"],"teaser":"Drei Sekunden bis zur halben Höhe. Wann kann das Luftschiff starten?","shots":["Über den Wolken","Ventil auf","Goldene Linie","Querschnitt","Weiter geht’s"],"question":"Welcher Volumenanteil ist bei einem Drittel der Höhe erreicht?","topic":"Ähnliche Kegel","labTitles":["Kegelvolumen","Pyramiden und Kegel"]}
+},{
+ id:'011-wave',
+ subject:"physik",
+ field:"schwingungen",
+ duration:"00:46",
+ file:"wave-v01-zh.mp4",
+ poster:"0157",
+ stills:["0049","0157","0301","0441","0660"],
+ at:[0,4,9,13,18],
+ labs:[["vSpace CC","S-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=S-C02"],["vSpace ZCode","SW-D01","https://familywangwang.github.io/vSpace_ZCode/#/schwingungen/harmonisch"]],
+ zh:{"title":["再等一拍"],"teaser":"闭馆前，我想录到十二个摆同时奏响。偏偏它们越摆越乱。","shots":["闭馆前","第一声","从上面看","绳长的秘密","分成两队"],"question":"如果第十二个摆在 36 秒内只摆了 28 次半，它会停在哪一侧？","topic":"摆的周期与同步","labTitles":["单摆","简谐振动"]},
+ en:{"title":["One more beat"],"teaser":"Can I record twelve pendulums playing together before the gallery closes?","shots":["Closing time","First note","From above","String lengths","Two teams"],"question":"Where would the last bob be after 28 and a half cycles?","topic":"Pendulum periods","labTitles":["The pendulum","Harmonic oscillations"]},
+ de:{"title":["Noch ein Takt"],"teaser":"Schaffe ich es vor Feierabend, alle zwölf Pendel im Gleichklang aufzunehmen?","shots":["Kurz vor Schluss","Erster Ton","Von oben","Fadenlängen","Zwei Gruppen"],"question":"Wo wäre das letzte Pendel nach 28,5 Schwingungen?","topic":"Schwingungsdauer","labTitles":["Das Fadenpendel","Harmonische Schwingungen"]}
+},{
  id:'010-orbit',subject:'physik',field:'astronomie',duration:'00:48',file:'orbit-v01-zh.mp4',poster:'0291',
  stills:['0058','0175','0291','0633','0997'],at:[0,4,8,16,32],
  labs:[
