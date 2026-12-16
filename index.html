@@ -7,9 +7,9 @@
 <meta name="description" content="vSpace Cinema · 科学短片馆。从一弯月牙到雨夜里的警笛，选一部短片，亲手做个实验。">
 <link rel="icon" href="mark.svg">
 <title>vSpace Cinema · 科学短片馆</title>
-<link rel="stylesheet" href="site.css?v=5">
-<script defer src="catalog.js?v=5"></script>
-<script defer src="site.js?v=5"></script>
+<link rel="stylesheet" href="site.css?v=6">
+<script defer src="catalog.js?v=6"></script>
+<script defer src="site.js?v=6"></script>
 </head>
 <body>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -23,35 +23,52 @@
 </svg>
 <header>
  <a class="brand" href="#/" aria-label="vSpace Cinema"><img alt="" src="mark.svg">vSpace<span>Cinema</span></a>
- <nav>
-  <a data-section="library"><svg><use href="#grid"/></svg><span data-copy="all"></span></a>
+ <span class="place" data-copy="name"></span>
+ <nav hidden>
+  <a class="back" href="#/"><svg><use href="#chevron"/></svg><span data-copy="back"></span></a>
   <a data-section="chapters" data-copy="chapters"></a>
   <a data-section="experiments" data-copy="labs"></a>
  </nav>
  <label class="locale"><svg><use href="#world"/></svg><select id="lang" aria-label="语言 / Sprache / Language"><option value="zh">中文</option><option value="de">DE</option><option value="en">EN</option></select></label>
 </header>
 <main>
+ <div id="home" hidden>
+  <section id="spotlight" class="section" aria-labelledby="highlight-label">
+   <img id="panorama" alt="" fetchpriority="high">
+   <div class="summary" aria-live="polite">
+    <div class="tag"><i></i><span id="highlight-label" data-copy="featured"></span></div>
+    <h2 id="highlight-title"></h2>
+    <p id="hook"></p>
+    <a id="open-film"><span data-copy="open"></span><svg><use href="#chevron"/></svg></a>
+   </div>
+   <div class="pager">
+    <button id="prev" type="button"><svg><use href="#chevron"/></svg></button>
+    <span id="slide"></span>
+    <button id="forward" type="button"><svg><use href="#chevron"/></svg></button>
+   </div>
+  </section>
+  <section id="library" class="section" aria-labelledby="library-title">
+   <div class="library-head">
+    <h1 id="library-title" data-copy="browse" tabindex="-1"></h1>
+    <div id="subject" class="filters" role="group"></div>
+    <small id="count" aria-live="polite"></small>
+   </div>
+   <div id="field" class="filters" role="group"></div>
+   <div id="films" class="posters"></div>
+  </section>
+ </div>
+ <div id="detail" hidden>
  <section class="feature" id="feature">
   <img id="keyart" alt="" fetchpriority="high">
   <div class="intro">
    <div class="tag"><i></i><span id="category"></span></div>
-   <h1 tabindex="-1"></h1>
+   <h1 id="film-title" tabindex="-1"></h1>
    <p id="teaser"></p>
    <div class="actions">
     <button class="watch"><svg><use href="#play"/></svg><span data-copy="play"></span><time></time></button>
     <a class="try" data-section="experiments"><svg><use href="#lab"/></svg><span data-copy="try"></span></a>
    </div>
   </div>
- </section>
- <section id="library" class="section" aria-labelledby="library-title">
-  <div class="heading">
-   <h2 id="library-title"><span data-copy="all"></span><small id="count" aria-live="polite"></small></h2>
-   <div class="filters">
-    <select id="subject"></select>
-    <select id="field"></select>
-   </div>
-  </div>
-  <div id="films"></div>
  </section>
  <section id="chapters" class="section">
   <div class="heading"><h2 data-copy="chapters"></h2><small id="meta"></small></div>
@@ -63,6 +80,14 @@
   <div id="lablinks"></div>
   <div id="credits"></div>
  </section>
+ <section id="related" class="section">
+  <div class="heading">
+   <h2 data-copy="more"></h2>
+   <a class="back" href="#/"><svg><use href="#grid"/></svg><span data-copy="back"></span></a>
+  </div>
+  <div class="posters"></div>
+ </section>
+ </div>
  <footer><span>vSpace Cinema</span><a href="https://familywangwang.github.io/" target="_blank" rel="noopener noreferrer">FamilyWangWang <svg><use href="#arrow"/></svg></a></footer>
 </main>
 <dialog id="screen" aria-labelledby="dialog-title">

@@ -4,62 +4,110 @@ const strings={
  de:{name:'Wissenschaftskino',play:'Film starten',try:'Ausprobieren',chapters:'Kapitel',labs:'Experimente',meta:'Film auf Chinesisch · Mit Ton ansehen',close:'Schließen',replay:'Nochmal ansehen',fail:'Video nicht geladen. Bitte erneut versuchen.'},
  en:{name:'Science shorts',play:'Play film',try:'Try it',chapters:'Chapters',labs:'Related experiments',meta:'Chinese short · Sound recommended',close:'Close',replay:'Watch again',fail:'Video unavailable. Please retry.'}
 }
-Object.assign(strings.zh,{all:'全部短片',subject:'全部学科',field:'全部分类',another:'接着看',credits:'影像数据',current:'当前',film:'短片'})
-Object.assign(strings.en,{all:'All films',subject:'All subjects',field:'All topics',another:'Watch next',credits:'Image data',current:'Selected',film:'Film'})
-Object.assign(strings.de,{all:'Alle Filme',subject:'Alle Fächer',field:'Alle Themen',another:'Weiter mit',credits:'Bilddaten',current:'Ausgewählt',film:'Film'})
+Object.assign(strings.zh,{back:'返回片库',browse:'探索短片',subject:'全部学科',field:'全部分类',another:'接着看',credits:'影像数据',film:'短片',featured:'精选推荐',open:'查看短片',more:'你可能还喜欢',prev:'上一部推荐',forward:'下一部推荐',count:n=>n+' 部短片'})
+Object.assign(strings.en,{back:'All films',browse:'Explore',subject:'All subjects',field:'All topics',another:'Watch next',credits:'Image data',film:'Film',featured:'Featured',open:'View film',more:'You may also like',prev:'Previous feature',forward:'Next feature',count:n=>n===1?'1 film':n+' films'})
+Object.assign(strings.de,{back:'Alle Filme',browse:'Entdecken',subject:'Alle Fächer',field:'Alle Themen',another:'Weiter mit',credits:'Bilddaten',film:'Film',featured:'Filmtipp',open:'Zum Film',more:'Weitere Filme',prev:'Vorheriger Tipp',forward:'Nächster Tipp',count:n=>n===1?'1 Film':n+' Filme'})
 const modal=$('dialog'), video=$('video'), end=$('.end')
-let film, lang='zh'
-const subject=$('#subject'),field=$('#field')
+let film, lang='zh', returnTo='#/', selectedSubject='', selectedField='', picks=[], slide=0
 const title=item=>item[lang].title.join(lang==='zh'?'':' ')
 const number=item=>item.id.split('-')[0]
 const category=item=>subjects[item.subject].fields[item.field][lang]
-const another=()=>films[(films.indexOf(film)+1)%films.length]
-function options(select,heading,values,selected){
- select.setAttribute('aria-label',heading)
- const available=values.map(([id,text])=>new Option(text,id))
- select.replaceChildren(new Option(heading,''),...available)
- select.value=values.some(([id])=>id===selected)?selected:''
+const bySubject=(item,id)=>!id||item.subject===id
+const matches=(item,sub,key)=>bySubject(item,sub)&&(!key||item.field===key)
+const recommendations=item=>{
+ const rank=f=>f.subject!==item.subject?2:f.field===item.field?0:1
+ return films.filter(f=>f!==item).sort((a,b)=>rank(a)-rank(b)).slice(0,3)
 }
-function library(sub=subject.value,topic=field.value){
- const s=strings[lang]
- const active=Object.entries(subjects).filter(([id])=>films.some(f=>f.subject===id))
- options(subject,s.subject,active.map(([id,c])=>[id,c.name[lang]]),sub)
- const subset=films.filter(f=>!subject.value||f.subject===subject.value)
- const topics=active.flatMap(([id,c])=>Object.keys(c.fields)
-   .filter(key=>subset.some(f=>f.subject===id&&f.field===key))
-   .map(key=>[id+'/'+key,c.fields[key][lang]]))
- options(field,s.field,topics,topic)
- const shown=subset.filter(f=>!field.value||f.subject+'/'+f.field===field.value)
- $('#count').textContent=String(shown.length).padStart(2,'0')
- $('#films').replaceChildren(...shown.map(item=>{
+const another=()=>recommendations(film)[0]||film
+function posters(container,items){
+ container.replaceChildren(...items.map(item=>{
    const a=document.createElement('a')
    a.href='#/'+item.id
-   a.innerHTML='<span class="still"><img alt="" loading="lazy"><time></time></span><span class="info"><small></small><strong></strong><em></em></span><svg><use href="#chevron"/></svg>'
-   a.querySelector('img').src='media/'+item.id+'/'+item.stills[0]+'.jpg'
+   a.innerHTML='<span class="still"><img alt="" loading="lazy"><time></time><svg><use href="#play"/></svg></span><strong></strong><small></small>'
+   a.querySelector('img').src='media/'+item.id+'/'+(item.poster||item.stills[0])+'.jpg'
    a.querySelector('time').textContent=item.duration
-   a.querySelector('small').textContent=number(item)+'  /  '+subjects[item.subject].name[lang]+' · '+category(item)
    a.querySelector('strong').textContent=title(item)
-   if(item===film)a.setAttribute('aria-current','page')
-   a.querySelector('em').textContent=item===film?s.current:item[lang].topic
+   a.querySelector('small').textContent=number(item)+'  /  '+subjects[item.subject].name[lang]+' · '+category(item)
    return a
  }))
 }
-function filter(){
- library()
- const params=new URLSearchParams()
- if(subject.value)params.set('subject',subject.value)
- if(field.value)params.set('field',field.value.split('/')[1])
- const url='#/'+film.id+'/library'+(params.size?'?'+params:'')
- if(location.hash.startsWith('#/'+film.id+'/library'))history.replaceState(null,'',url)
- else history.pushState(null,'',url)
+function spotlight(index){
+ slide=(index+picks.length)%picks.length
+ const item=picks[slide], s=strings[lang]
+ $('#panorama').src='media/'+item.id+'/cinema.jpg?v=5'
+ $('#highlight-title').textContent=title(item)
+ $('#hook').textContent=item[lang].teaser
+ $('#open-film').href='#/'+item.id
+ $('#open-film').setAttribute('aria-label',s.open+' · '+title(item))
+ $('.pager').hidden=picks.length<2
+ $('#slide').textContent=String(slide+1).padStart(2,'0')+' / '+String(picks.length).padStart(2,'0')
+ $('#prev').setAttribute('aria-label',s.prev)
+ $('#forward').setAttribute('aria-label',s.forward)
 }
-subject.onchange=()=>{field.value='';filter()}
-field.onchange=()=>{if(field.value)subject.value=field.value.split('/')[0];filter()}
+function moveSlide(delta){
+ spotlight(slide+delta)
+ history.replaceState({...history.state,slide},'')
+}
+$('#prev').onclick=()=>moveSlide(-1)
+$('#forward').onclick=()=>moveSlide(1)
+function filters(group,all,choices,value,select){
+ group.setAttribute('aria-label',all)
+ group.replaceChildren(...[['',all],...choices].map(([key,text])=>{
+   const button=document.createElement('button')
+   button.textContent=text
+   button.value=key
+   button.setAttribute('aria-pressed',String(key===value))
+   button.onclick=()=>{
+     select(key)
+     const current=group.querySelector('[aria-pressed=true]')
+     current.focus({preventScroll:true})
+   }
+   return button
+ }))
+}
+function library(sub,topic,index=0){
+ const s=strings[lang]
+ const active=Object.entries(subjects).filter(([id])=>films.some(f=>f.subject===id))
+ selectedSubject=active.some(([id])=>id===sub)?sub:''
+ const subset=films.filter(item=>bySubject(item,selectedSubject))
+ const topics=active.flatMap(([id,c])=>Object.keys(c.fields)
+   .filter(key=>subset.some(f=>f.subject===id&&f.field===key))
+   .map(key=>[key,c.fields[key][lang]]))
+ selectedField=topics.some(([key])=>key===topic)?topic:''
+ filters($('#subject'),s.subject,active.map(([id,c])=>[id,c.name[lang]]),selectedSubject,key=>filter(key,''))
+ filters($('#field'),s.field,topics,selectedField,key=>filter(selectedSubject,key))
+ const shown=subset.filter(f=>matches(f,selectedSubject,selectedField))
+ $('#count').textContent=s.count(shown.length)
+ posters($('#films'),shown)
+ picks=shown.slice(0,5)
+ spotlight(index)
+}
+function filter(sub,field){
+ const params=new URLSearchParams()
+ if(sub)params.set('subject',sub)
+ if(field)params.set('field',field)
+ returnTo=params.size?'#/library?'+params:'#/'
+ history.replaceState({slide:0},'',returnTo)
+ library(sub,field)
+}
 function render(){
- const s=strings[lang], f=film[lang], assets='media/'+film.id+'/'
+ const s=strings[lang]
  document.documentElement.lang=lang==='zh'?'zh-CN':lang
- document.title=title(film)+' · vSpace Cinema'
+ document.title=(film?title(film):s.name)+' · vSpace Cinema'
  for(const el of document.querySelectorAll('[data-copy]'))el.textContent=s[el.dataset.copy]
+ document.body.classList.toggle('home',!film)
+ $('#home').hidden=!!film
+ $('#detail').hidden=!film
+ $('nav').hidden=!film
+ $('.place').hidden=!!film
+ if(!film){
+   library(selectedSubject,selectedField,slide)
+   return
+ }
+ const f=film[lang], assets='media/'+film.id+'/'
+ for(const a of document.querySelectorAll('.back'))a.href=returnTo
+ $('#related').hidden=films.length<2
+ posters($('#related .posters'),recommendations(film))
  $('.close').setAttribute('aria-label',s.close)
  $('#category').textContent=subjects[film.subject].name[lang]+' · '+category(film)+'   /   '+s.film+'\u00a0'+number(film)
  $('#keyart').src=assets+'cinema.jpg?v=5'
@@ -75,7 +123,7 @@ function render(){
      $('#credits').append(a)
    }
  }
- $('h1').replaceChildren(...f.title.map(t=>{let b=document.createElement('span');b.textContent=t;return b}))
+ $('#film-title').replaceChildren(...f.title.map(t=>{let b=document.createElement('span');b.textContent=t;return b}))
  $('#teaser').textContent=f.teaser
  $('.watch time').textContent=film.duration
  $('#meta').textContent=s.meta
@@ -107,18 +155,30 @@ function render(){
 function route(){
  const [path,query]=location.hash.slice(1).split('?')
  const [,id,section]=path.split('/')
- const current=films.find(item=>item.id===id)||films[0]
+ const previous=film
+ // Preserve previously shared links ending in /library and the original chapter anchors.
+ const legacy=['chapters','experiments'].includes(path)
+ film=legacy?(previous||films[0]):section==='library'?undefined:films.find(item=>item.id===id)
  if(modal.open)modal.close()
- if(current!==film){film=current;render()}
- const params=new URLSearchParams(query)
- const sub=params.get('subject')||''
- library(sub,sub+'/'+params.get('field'))
- const target=section||path
- if(['library','chapters','experiments'].includes(target)){
+ if(!film){
+   const params=new URLSearchParams(query)
+   selectedSubject=params.get('subject')||''
+   selectedField=params.get('field')||''
+   slide=history.state?.slide||0
+   returnTo=id==='library'||section==='library'?'#/library'+(query?'?'+query:''):'#/'
+ }else{
+   returnTo=history.state?.returnTo||returnTo
+   history.replaceState({...history.state,returnTo},'')
+ }
+ render()
+ const target=legacy?path:section
+ if(film&&['chapters','experiments'].includes(target)){
    document.getElementById(target).scrollIntoView()
+ }else if(!film&&(id==='library'||section==='library'||path==='library')){
+   $('#library').scrollIntoView({behavior:'instant'})
  }else{
    window.scrollTo({top:0,behavior:'instant'})
-   if(location.hash.startsWith('#/'))$('h1').focus({preventScroll:true})
+   if(film)$('#film-title').focus({preventScroll:true})
  }
 }
 function watch(at){
@@ -145,9 +205,8 @@ $('.close').onclick=()=>modal.close()
 $('.end a').onclick=()=>{modal.close();$('#experiments').scrollIntoView()}
 $('#next').onclick=()=>{
  film=another()
- history.pushState(null,'','#/'+film.id)
+ history.pushState({returnTo},'','#/'+film.id)
  render()
- library('','')
  window.scrollTo({top:0,behavior:'instant'})
  watch(0)
  $('.close').focus()
@@ -162,6 +221,6 @@ document.addEventListener('click',e=>{
 modal.onclick=e=>{if(e.target===modal)modal.close()}
 modal.onclose=()=>{video.pause();end.hidden=true}
 $('#lang').value=lang
-$('#lang').onchange=e=>{lang=e.target.value;render();library()}
+$('#lang').onchange=e=>{lang=e.target.value;render()}
 window.addEventListener('hashchange',route)
 route()

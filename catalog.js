@@ -36,7 +36,7 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
- id:'002-moon', subject:'physik', field:'astronomie', duration:'00:44', file:'moon-v02-zh.mp4',
+ id:'002-moon', subject:'physik', field:'astronomie', duration:'00:44', file:'moon-v02-zh.mp4', poster:'0003',
  stills:['0001','0002','0003','0004'], at:[0,15,23,29],
  labs:[
    ['vSpace CC','U-B02','https://familywangwang.github.io/vSpace_CC/lesson.html?id=U-B02'],
@@ -62,7 +62,7 @@ const films = [{
    question:'Move the Moon to its full phase. How bright would Earth look from the Moon now?',topic:'Moon phases'
  }
 },{
- subject:'physik', field:'schwingungen',
+ subject:'physik', field:'schwingungen', poster:'cinema',
  id: '001-doppler', duration: '00:40', file: 'doppler-v04-zh.mp4', stills: ['0037','0314','0525','0810'],
  at: [0,9,16,22],
  labs: [
