@@ -36,6 +36,82 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'010-orbit',subject:'physik',field:'astronomie',duration:'00:48',file:'orbit-v01-zh.mp4',poster:'0291',
+ stills:['0058','0175','0291','0633','0997'],at:[0,4,8,16,32],
+ labs:[
+   ['vSpace CC','M-D16','https://familywangwang.github.io/vSpace_CC/lesson.html?id=M-D16'],
+   ['vSpace ZCode','AS-C02','https://familywangwang.github.io/vSpace_ZCode/#/astronomie/satelliten']
+ ],
+ credits:[['Blue Marble · Reto Stockli, NASA’s Goddard Space Flight Center','https://svs.gsfc.nasa.gov/12564/']],
+ zh:{
+   title:['掉不下来的卫星'],teaser:'天台的耳机里传来四个音。发出信号的卫星一直在下落，为什么还在天上？',
+   shots:['天台值班','信号来了','飞近卫星','关掉引力','绕地一周'],
+   question:'同一高度出发，横向速度略低于圆轨道速度，卫星还会一直保持这个高度吗？',
+   topic:'卫星与圆轨道',labTitles:['卫星轨道与地球静止卫星','卫星与地球']
+ },
+ en:{
+   title:['Falling','around Earth'],teaser:'Four notes in my headphones. If the satellite sending them is always falling, what keeps it up?',
+   shots:['Rooftop shift','First signal','In orbit','Gravity off','One full orbit'],
+   question:'What happens to the altitude if the satellite starts just below circular speed?',
+   topic:'Circular orbits',labTitles:['Satellite orbits','Satellites and Earth']
+ },
+ de:{
+   title:['Im Fall','um die Erde'],teaser:'Vier Töne im Kopfhörer. Der Satellit, der sie sendet, fällt ständig. Warum bleibt er oben?',
+   shots:['Auf dem Dach','Empfang','Im All','Ohne Schwerkraft','Eine Runde'],
+   question:'Bleibt die Höhe gleich, wenn der Satellit etwas langsamer als auf einer Kreisbahn startet?',
+   topic:'Kreisbahnen',labTitles:['Satellitenbahnen','Satelliten und die Erde']
+ }
+},{
+ id:'009-beacon',subject:'mathe',field:'pythagoras',duration:'00:46',file:'beacon-v01-zh.mp4',poster:'0194',
+ stills:['0038','0194','0298','0526','0852'],at:[0,4,8,12,25],
+ labs:[
+   ['vSpace CC','G-C14','https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-C14'],
+   ['vSpace ZCode','PY-C05','https://familywangwang.github.io/vSpace_ZCode/#/pythagoras/vermessung']
+ ],
+ zh:{
+   title:['灯塔少了多少？'],teaser:'港口模型只差塔尖那盏红灯。可我在码头测出的高度，怎么跟图纸对不上？',
+   shots:['未完的模型','港口图纸','码头架仪器','对准红灯','侧面找误差'],
+   question:'仪器升高半米，测同一盏灯时，仰角会增大还是减小？',
+   topic:'用正切测高',labTitles:['用正切测量高度','测量高度和距离']
+ },
+ en:{
+   title:['The missing','metres'],teaser:'One red light to finish my model harbour. Why does the lighthouse measure shorter than the plans say?',
+   shots:['The model','The beacon','On the pier','Line of sight','Side view'],
+   question:'Raise the instrument by half a metre. Does the angle of elevation increase or decrease?',
+   topic:'Measuring height',labTitles:['Heights and tangents','Surveying heights and distances']
+ },
+ de:{
+   title:['Die fehlenden','Meter'],teaser:'Am Hafenmodell fehlt nur das rote Licht. Warum ist der Turm bei meiner Messung zu kurz?',
+   shots:['Das Modell','Das rote Licht','Am Kai','Durchs Fernrohr','Seitenansicht'],
+   question:'Wird der Höhenwinkel größer oder kleiner, wenn das Gerät einen halben Meter höher steht?',
+   topic:'Höhenmessung',labTitles:['Höhen mit dem Tangens','Höhen und Entfernungen']
+ }
+},{
+ id:'008-echo',subject:'physik',field:'schwingungen',duration:'00:45',file:'echo-v01-zh.mp4',poster:'0045',
+ stills:['0045','0165','0280','0556','0783'],at:[0,4,8,16,24],
+ labs:[
+   ['vSpace CC','S-B04','https://familywangwang.github.io/vSpace_CC/lesson.html?id=S-B04'],
+   ['vSpace ZCode','SW-B04','https://familywangwang.github.io/vSpace_ZCode/#/schwingungen/echolot']
+ ],
+ zh:{
+   title:['山谷里的第二声'],teaser:'只敲了一下杯子，录音机却收到了两声。戴上耳机，听听对岸能不能跟上我的暗号。',
+   shots:['营地采音','敲杯子','望向对岸','回放录音','追踪声路'],
+   question:'如果朝岩壁走近一半，再敲一次，两声之间会隔多久？',
+   topic:'回声测距',labTitles:['回声','回声与回声测距']
+ },
+ en:{
+   title:['The second','sound'],teaser:'One tap on my mug, two sounds on the recording. Can the far bank copy a rhythm too?',
+   shots:['At camp','One tap','Across the water','Playback','Follow the sound'],
+   question:'If you move halfway to the cliff, how long will you wait for the echo?',
+   topic:'Echo ranging',labTitles:['Echoes','Echo sounding']
+ },
+ de:{
+   title:['Der zweite','Klang'],teaser:'Ein Schlag an den Becher, zwei Töne auf der Aufnahme. Kann die Felswand auch meinen Rhythmus nachmachen?',
+   shots:['Im Lager','Ein Schlag','Am anderen Ufer','Aufnahme','Schallweg'],
+   question:'Wie lange dauert das Echo auf halber Strecke zur Felswand?',
+   topic:'Entfernung durch Schall',labTitles:['Das Echo','Echo und Echolot']
+ }
+},{
  id:'007-ink',subject:'chemie',field:'stoffe',duration:'00:42',file:'ink-v01-zh.mp4',poster:'0932',
  stills:['0025','0310','0500','0700','0932'],at:[0,8,12,22,32],
  labs:[
