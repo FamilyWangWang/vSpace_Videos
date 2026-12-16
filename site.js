@@ -1,8 +1,8 @@
 const $=s=>document.querySelector(s)
 const strings={
- zh:{name:'科学短片馆',play:'播放短片',try:'动手实验',chapters:'镜头导览',labs:'关联实验',meta:'中文样片   ·   建议开启声音',close:'关闭',replay:'再看一次',fail:'视频加载失败，请重试'},
- de:{name:'Wissenschaftskino',play:'Film starten',try:'Ausprobieren',chapters:'Kapitel',labs:'Experimente',meta:'Vorschau auf Chinesisch · Mit Ton ansehen',close:'Schließen',replay:'Nochmal ansehen',fail:'Video nicht geladen. Bitte erneut versuchen.'},
- en:{name:'Science shorts',play:'Play film',try:'Try it',chapters:'Chapters',labs:'Related experiments',meta:'Chinese preview · Sound recommended',close:'Close',replay:'Watch again',fail:'Video unavailable. Please retry.'}
+ zh:{name:'科学短片馆',play:'播放短片',try:'动手实验',chapters:'镜头导览',labs:'关联实验',meta:'中文短片   ·   建议开启声音',close:'关闭',replay:'再看一次',fail:'视频加载失败，请重试'},
+ de:{name:'Wissenschaftskino',play:'Film starten',try:'Ausprobieren',chapters:'Kapitel',labs:'Experimente',meta:'Film auf Chinesisch · Mit Ton ansehen',close:'Schließen',replay:'Nochmal ansehen',fail:'Video nicht geladen. Bitte erneut versuchen.'},
+ en:{name:'Science shorts',play:'Play film',try:'Try it',chapters:'Chapters',labs:'Related experiments',meta:'Chinese short · Sound recommended',close:'Close',replay:'Watch again',fail:'Video unavailable. Please retry.'}
 }
 const modal=$('dialog'), video=$('video'), end=$('.end')
 let film, lang='zh'
@@ -13,7 +13,7 @@ function render(){
  for(const el of document.querySelectorAll('[data-copy]'))el.textContent=s[el.dataset.copy]
  $('.close').setAttribute('aria-label',s.close)
  $('#category').textContent=f.category
- $('#keyart').src=assets+'cinema.jpg'
+ $('#keyart').src=assets+'cinema.jpg?v=4'
  $('h1').replaceChildren(...f.title.map(t=>{let b=document.createElement('span');b.textContent=t;return b}))
  $('#teaser').textContent=f.teaser
  $('time').textContent=film.duration
