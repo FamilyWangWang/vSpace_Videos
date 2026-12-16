@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'022-dipole',
+ subject:"chemie",
+ field:"teilchen",
+ duration:"00:44",
+ file:"dipole-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0049","0205","0504","0824","1132"],
+ at:[0,5,16,24,35],
+ labs:[["vSpace CC","B-C04","https://familywangwang.github.io/vSpace_CC/lesson.html?id=B-C04"],["vSpace ZCode","CT-C04","https://familywangwang.github.io/vSpace_ZCode/#/teilchen/molekuelgeometrie-polaritaet"]],
+ zh:{"title":["谁有正负两头？"],"teaser":"展厅里两件模型都有三个原子。哪一个分子的电荷分布有方向？","shots":["展品","二氧化碳","抵消","合成方向","贴标签"],"question":"假如两条相同的极性键正好反向，净偶极矩是多少？","topic":"分子极性","labTitles":["极性键","分子几何与极性"]},
+ en:{"title":["Which one is polar?"],"teaser":"Two models, three atoms each. Which one has a net dipole?","shots":["Exhibits","Carbon dioxide","Cancellation","Result","Labels"],"question":"What if two identical bond dipoles point in opposite directions?","topic":"Molecular polarity","labTitles":["Polar bonds","Molecular geometry"]},
+ de:{"title":["Welches ist polar?"],"teaser":"Zwei Modelle mit je drei Atomen. Welches Molekül hat ein Dipolmoment?","shots":["Modelle","Kohlendioxid","Ausgleich","Resultat","Etiketten"],"question":"Was passiert bei zwei gleich großen, entgegengesetzten Bindungsdipolen?","topic":"Polarität","labTitles":["Polare Bindungen","Molekülgeometrie"]}
+},{
+ id:'021-stage',
+ subject:"mathe",
+ field:"groessen",
+ duration:"00:44",
+ file:"stage-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0084","0211","0438","0774","1188"],
+ at:[0,5,13,24,37],
+ labs:[["vSpace CC","I-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=I-C02"],["vSpace ZCode","GM-C01","https://familywangwang.github.io/vSpace_ZCode/#/groessen/kreisflaeche-sektoren"]],
+ zh:{"title":["圆舞台，长走秀台"],"teaser":"演出临时改了。能把圆舞台铺成长台，一块地板都不多用吗？","shots":["后台","八块","交错排","两条边","走秀台"],"question":"半径加倍，新舞台要用几倍的地板？","topic":"圆的面积","labTitles":["圆面积公式","扇形重排"]},
+ en:{"title":["Stage to runway"],"teaser":"Can a round stage become a runway without adding a single tile?","shots":["Backstage","Eight pieces","Alternating","Two edges","Runway"],"question":"How much flooring is needed if the radius doubles?","topic":"Area of a circle","labTitles":["Circle area","Rearranging sectors"]},
+ de:{"title":["Bühne wird Laufsteg"],"teaser":"Wie wird die runde Bühne ohne zusätzliche Platten zum Laufsteg?","shots":["Backstage","Acht Teile","Anordnen","Zwei Kanten","Laufsteg"],"question":"Wie viel Boden braucht man bei doppeltem Radius?","topic":"Kreisfläche","labTitles":["Kreisfläche","Kreissektoren"]}
+},{
+ id:'020-gap',
+ subject:"physik",
+ field:"waerme",
+ duration:"00:44",
+ file:"gap-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0057","0195","0420","0669","1054"],
+ at:[0,5,10,21,32],
+ labs:[["vSpace CC","W-B02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=W-B02"],["vSpace ZCode","WA-B02","https://familywangwang.github.io/vSpace_ZCode/#/waerme/waermeausdehnung"]],
+ zh:{"title":["桥上两声响"],"teaser":"录海风时，耳机里多了两声鼓点。桥上的缝为什么不填平？","shots":["海风","两个轮轴","延时","一百米","伸缩缝"],"question":"同种材料、同样温差，梁长减半时伸长量怎么变？","topic":"热胀冷缩","labTitles":["热胀冷缩","热膨胀"]},
+ en:{"title":["Two beats on the bridge"],"teaser":"Two beats interrupt the sound of the sea. Why leave a gap in the bridge?","shots":["Sea wind","Two axles","Time lapse","100 metres","The joint"],"question":"How does halving the length affect expansion at the same temperature change?","topic":"Thermal expansion","labTitles":["Thermal expansion","Expansion of solids"]},
+ de:{"title":["Zwei Schläge"],"teaser":"Zwei Schläge in der Aufnahme vom Meer. Warum hat die Brücke eine Lücke?","shots":["Seewind","Achsen","Zeitraffer","100 Meter","Dehnfuge"],"question":"Wie ändert sich die Ausdehnung bei halber Länge und gleicher Erwärmung?","topic":"Wärmeausdehnung","labTitles":["Wärmeausdehnung","Ausdehnung fester Körper"]}
+},{
  id:'019-salt',
  subject:"chemie",
  field:"stoffe",
