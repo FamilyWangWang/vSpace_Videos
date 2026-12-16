@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'025-chain',
+ subject:"chemie",
+ field:"organik",
+ duration:"00:44",
+ file:"chain-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0085","0209","0452","0720","1171"],
+ at:[0,5,15,23,36],
+ labs:[["vSpace CC","C-D03","https://familywangwang.github.io/vSpace_CC/lesson.html?id=C-D03"],["vSpace ZCode","CW-D02","https://familywangwang.github.io/vSpace_ZCode/#/organik/radikalische-polymerisation"]],
+ zh:{"title":["气泡里的秘密"],"teaser":"快递到了。拆开杯子之前，我想先看看气泡膜里藏着什么。","shots":["拆箱","气泡","四个分子","长链","回到快递箱"],"question":"若只看链中间的十个乙烯重复单元，共有多少个碳和氢原子？","topic":"聚乙烯与聚合","labTitles":["单体与聚合物","自由基聚合"]},
+ en:{"title":["Inside the wrap"],"teaser":"Before unpacking the cup, take a closer look at its bubble wrap.","shots":["Delivery","Pop","Four molecules","Chain","Back to the box"],"question":"How many carbon and hydrogen atoms are in ten repeat units inside the chain?","topic":"Polyethylene","labTitles":["Monomers and polymers","Radical polymerization"]},
+ de:{"title":["Das Geheimnis der Folie"],"teaser":"Die Tasse muss warten. Was steckt in der Luftpolsterfolie?","shots":["Paket","Plopp","Vier Moleküle","Kette","Zurück zum Paket"],"question":"Wie viele C- und H-Atome enthalten zehn Wiederholungseinheiten im Inneren der Kette?","topic":"Polyethylen","labTitles":["Monomere und Polymere","Radikalische Polymerisation"]}
+},{
+ id:'024-sprint',
+ subject:"mathe",
+ field:"analysis",
+ duration:"00:44",
+ file:"sprint-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0089","0240","0462","0745","1207"],
+ at:[0,6,15,26,36],
+ labs:[["vSpace CC","A-D01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=A-D01"],["vSpace ZCode","AN-D01","https://familywangwang.github.io/vSpace_ZCode/#/analysis/aenderungsraten"]],
+ zh:{"title":["过线那一刻"],"teaser":"一张定格照，能告诉我赛车过线时有多快吗？","shots":["起跑","定格","路程曲线","缩短间隔","重放"],"question":"如果改用过线前的一小段时间，平均速度会从哪边逼近瞬时速度？","topic":"瞬时变化率","labTitles":["割线与切线","平均与瞬时变化率"]},
+ en:{"title":["At the line"],"teaser":"How fast was the car at the exact moment it crossed the line?","shots":["Start","Freeze frame","Distance curve","Zoom in","Replay"],"question":"How would estimates from just before the crossing approach the speed?","topic":"Instantaneous speed","labTitles":["Secants and tangents","Rates of change"]},
+ de:{"title":["Genau auf der Linie"],"teaser":"Wie schnell war der Wagen genau beim Überqueren der Linie?","shots":["Start","Standbild","Wegkurve","Zeitfenster","Wiederholung"],"question":"Wie nähert sich der Mittelwert vor der Überfahrt der Momentangeschwindigkeit?","topic":"Momentangeschwindigkeit","labTitles":["Sekante und Tangente","Änderungsraten"]}
+},{
+ id:'023-coil',
+ subject:"physik",
+ field:"elektrizitaet",
+ duration:"00:44",
+ file:"coil-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0061","0247","0422","0736","1232"],
+ at:[0,6,13,24,36],
+ labs:[["vSpace CC","E-C05","https://familywangwang.github.io/vSpace_CC/lesson.html?id=E-C05"],["vSpace ZCode","EM-C03","https://familywangwang.github.io/vSpace_ZCode/#/elektrizitaet/induktion"]],
+ zh:{"title":["风没停，电压呢？"],"teaser":"把交流发电机的电压变成音量，为什么总有一瞬间听不到那个音？","shots":["海上风机","线圈","听音","最响时刻","回到海面"],"question":"磁场不变，转速加倍，电压峰值和频率会怎样变化？","topic":"电磁感应","labTitles":["电磁感应","发电机"]},
+ en:{"title":["The missing beat"],"teaser":"A turbine spins steadily. Why does the tone tracking the voltage keep fading out?","shots":["Offshore","Coil","Listen","Peak","Back at sea"],"question":"What happens to peak voltage and frequency if the rotation speed doubles?","topic":"Induction","labTitles":["Electromagnetic induction","Generators"]},
+ de:{"title":["Der fehlende Ton"],"teaser":"Das Windrad dreht sich gleichmäßig. Warum verstummt der Ton der Spannung immer wieder?","shots":["Windpark","Spule","Zuhören","Maximum","Auf See"],"question":"Was passiert bei doppelter Drehzahl mit Spitzenspannung und Frequenz?","topic":"Induktion","labTitles":["Elektromagnetische Induktion","Generatoren"]}
+},{
  id:'022-dipole',
  subject:"chemie",
  field:"teilchen",
