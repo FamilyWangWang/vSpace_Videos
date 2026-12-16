@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'016-exchange',
+ subject:"chemie",
+ field:"kinetik",
+ duration:"00:44",
+ file:"exchange-v01-zh.mp4",
+ poster:"0054",
+ stills:["0054","0227","0384","0688","1023"],
+ at:[0,5,10,20,33],
+ labs:[["vSpace CC","R-D01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=R-D01"],["vSpace ZCode","CK-D03","https://familywangwang.github.io/vSpace_ZCode/#/kinetik/dynamisches-gleichgewicht"]],
+ zh:{"title":["没人下车？"],"teaser":"两列车进站，乘客数却没变。听两个音，找出分子世界里的同一条线索。","shots":["夜班车","橙线","蓝线","听音","计数"],"question":"两种物质的浓度相等，就能断定反应已达到平衡吗？","topic":"动态平衡","labTitles":["化学平衡","动态平衡"]},
+ en:{"title":["No one got off?"],"teaser":"Two trains, unchanged passenger counts. Listen for the same clue among molecules.","shots":["Night train","Orange line","Blue line","Two tones","Count"],"question":"Do equal concentrations imply equilibrium?","topic":"Dynamic equilibrium","labTitles":["Chemical equilibrium","Dynamic equilibrium"]},
+ de:{"title":["Niemand ausgestiegen?"],"teaser":"Zwei Züge, gleich viele Fahrgäste wie zuvor. Bei Molekülen verraten zwei Töne mehr.","shots":["Nachtzug","Orange Linie","Blaue Linie","Zwei Töne","Zählen"],"question":"Bedeuten gleiche Konzentrationen schon Gleichgewicht?","topic":"Dynamisches Gleichgewicht","labTitles":["Chemisches Gleichgewicht","Dynamisches Gleichgewicht"]}
+},{
+ id:'015-arc',
+ subject:"mathe",
+ field:"funktionen",
+ duration:"00:44",
+ file:"arc-v01-zh.mp4",
+ poster:"0086",
+ stills:["0086","0191","0337","0655","1080"],
+ at:[0,5,9,21,35],
+ labs:[["vSpace CC","F-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=F-C02"],["vSpace ZCode","FU-C01","https://familywangwang.github.io/vSpace_ZCode/#/funktionen/wurf-parabel"]],
+ zh:{"title":["穿过光环的瞬间"],"teaser":"水柱偏离光环。最后一次彩排，该把光环往上调多少？","shots":["夜景","偏差","侧面","抛物线","倒计时"],"question":"离顶点的水平距离变成原来的三倍，落差会变成几倍？","topic":"二次函数","labTitles":["水柱与抛物线","抛物线轨迹"]},
+ en:{"title":["Through the ring"],"teaser":"The jet misses. How far should the light ring move before the show?","shots":["Night shoot","Miss","Side view","Parabola","Countdown"],"question":"What happens to the drop if the horizontal distance from the apex triples?","topic":"Quadratics","labTitles":["Water jet","Parabolic paths"]},
+ de:{"title":["Durch den Ring"],"teaser":"Der Strahl verfehlt den Ring. Wie weit muss er nach oben?","shots":["Nachtbild","Daneben","Seitenblick","Parabel","Countdown"],"question":"Wie ändert sich die Fallhöhe beim dreifachen horizontalen Abstand vom Scheitel?","topic":"Quadratische Funktionen","labTitles":["Wasserstrahl","Wurfparabel"]}
+},{
+ id:'014-ice',
+ subject:"physik",
+ field:"mechanik",
+ duration:"00:44",
+ file:"ice-v01-zh.mp4",
+ poster:"0052",
+ stills:["0052","0171","0351","0664","1078"],
+ at:[0,5,10,18,34],
+ labs:[["vSpace CC","M-C07","https://familywangwang.github.io/vSpace_CC/lesson.html?id=M-C07"],["vSpace ZCode","ME-B06","https://familywangwang.github.io/vSpace_ZCode/#/mechanik/auftrieb"]],
+ zh:{"title":["水去哪儿了？"],"teaser":"两段冰湾录像，只有一段拍到水位上涨。水尺坏了吗？","shots":["冰湾","水尺","浮冰","金线","重返岸边"],"question":"把岸上的冰放在漂浮的船里，融水流入湖中，结果会怎样？","topic":"浮力与排水","labTitles":["浮力与沉浮","浮力"]},
+ en:{"title":["Where did the water go?"],"teaser":"Only one recording shows the water rising. Is the gauge broken?","shots":["Ice bay","Gauge","Floating ice","Gold line","Back ashore"],"question":"What if the ice melted in a floating boat and drained into the lake?","topic":"Buoyancy","labTitles":["Floating","Buoyancy"]},
+ de:{"title":["Wo ist das Wasser?"],"teaser":"Nur eine Aufnahme zeigt einen Anstieg. Ist der Pegel kaputt?","shots":["Eisbucht","Pegel","Treibeis","Goldlinie","Am Ufer"],"question":"Was wäre, wenn das Eis in einem schwimmenden Boot schmilzt und das Wasser in den See fließt?","topic":"Auftrieb","labTitles":["Schwimmen","Auftrieb"]}
+},{
  id:'013-ions',
  subject:"chemie",
  field:"elektrochemie",
