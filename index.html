@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080e18">
+<meta name="description" content="vSpace Cinema · 科学短片馆。听一辆救护车驶过，亲手试试多普勒效应。">
+<link rel="icon" href="mark.svg">
+<title>vSpace Cinema · 科学短片馆</title>
+<link rel="stylesheet" href="site.css">
+<script defer src="catalog.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4Q5 1 8 3L21 11Q23 12 21 13L8 21Q5 23 5 20Z"/></symbol>
+<symbol id="lab" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+</svg>
+<header>
+ <a class="brand" href="#/" aria-label="vSpace Cinema"><img alt="" src="mark.svg">vSpace<span>Cinema</span></a>
+ <nav><a href="#chapters" data-copy="chapters"></a><a href="#experiments" data-copy="labs"></a></nav>
+ <label class="locale"><svg><use href="#world"/></svg><select id="lang" aria-label="语言 / Sprache / Language"><option value="zh">中文</option><option value="de">DE</option><option value="en">EN</option></select></label>
+</header>
+<main>
+ <section class="feature" id="feature">
+  <img id="keyart" alt="" fetchpriority="high">
+  <div class="intro">
+   <div class="tag"><i></i><span id="category"></span></div>
+   <h1></h1>
+   <p id="teaser"></p>
+   <div class="actions">
+    <button class="watch"><svg><use href="#play"/></svg><span data-copy="play"></span><time></time></button>
+    <a class="try" href="#experiments"><svg><use href="#lab"/></svg><span data-copy="try"></span></a>
+   </div>
+  </div>
+ </section>
+ <section id="chapters" class="section">
+  <div class="heading"><h2 data-copy="chapters"></h2><small id="meta"></small></div>
+  <div class="strip"></div>
+ </section>
+ <section id="experiments" class="section">
+  <div class="heading"><h2 data-copy="labs"></h2></div>
+  <p id="question"></p>
+  <div id="lablinks"></div>
+ </section>
+ <footer><span>vSpace Cinema</span><a href="https://familywangwang.github.io/" target="_blank" rel="noopener noreferrer">FamilyWangWang <svg><use href="#arrow"/></svg></a></footer>
+</main>
+<dialog id="screen" aria-labelledby="dialog-title">
+ <div class="theater">
+  <button class="close" autofocus><svg><use href="#close"/></svg></button>
+  <video controls playsinline preload="none"></video>
+  <div class="end" hidden>
+   <h2 id="dialog-title"></h2>
+   <button id="replay" data-copy="replay"></button><a href="#experiments" data-copy="try"></a>
+  </div>
+ </div>
+</dialog>
+<noscript>请启用 JavaScript 或<a href="media/001-doppler/doppler-zh.mp4">直接播放短片</a>。</noscript>
+</body></html>
