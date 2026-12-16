@@ -36,6 +36,31 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'004-indicator',subject:'chemie',field:'saeuren',duration:'00:43',file:'indicator-v01-zh.mp4',poster:'0245',
+ stills:['0144','0245','0495','0680','1050'],at:[0,5,11,19,30],
+ labs:[
+   ['vSpace CC','H-C01','https://familywangwang.github.io/vSpace_CC/lesson.html?id=H-C01'],
+   ['vSpace ZCode','CB-C01','https://familywangwang.github.io/vSpace_ZCode/#/saeuren/saeuren-basen-alltag']
+ ],
+ zh:{
+   title:['同一滴，','三种颜色？'],teaser:'三滴液体同时落下，三支试管却显出不同的颜色。倒放镜头，追查滴液的来源。',
+   shots:['三滴待落','入水显色','倒放追踪','微距看扩散','对照色卡'],
+   question:'两份样品都显橙色，就能确定它们是同一种物质吗？',
+   topic:'通用指示剂与 pH',labTitles:['指示剂和 pH 值','日常生活中的酸和碱']
+ },
+ en:{
+   title:['Same liquid,','three colours?'],teaser:'Three drops fall together. Three colours bloom. Rewind to find out where the drops came from.',
+   shots:['Three drops','First colour','Trace the source','Diffusion up close','Read the chart'],
+   question:'If two samples turn orange, must they be the same substance?',
+   topic:'Universal indicator and pH',labTitles:['Indicators and pH','Everyday acids and bases']
+ },
+ de:{
+   title:['Eine Lösung,','drei Farben?'],teaser:'Drei Tropfen fallen gleichzeitig. Drei Farben erscheinen. Spule zurück und finde heraus, woher die Tropfen kommen.',
+   shots:['Drei Tropfen','Farbumschlag','Rückblick','Diffusion im Detail','Farbskala'],
+   question:'Zwei Proben färben sich orange. Enthalten sie denselben Stoff?',
+   topic:'Universalindikator und pH-Wert',labTitles:['Indikatoren und pH-Wert','Säuren und Basen im Alltag']
+ }
+},{
  id:'003-cube',subject:'mathe',field:'koerper',duration:'00:47',file:'cube-v01-zh.mp4',poster:'0339',
  stills:['0055','0339','0504','0933','1182'],at:[0,8,12,23,37],
  labs:[
