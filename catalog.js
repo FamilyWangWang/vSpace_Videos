@@ -36,6 +36,31 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'003-cube',subject:'mathe',field:'koerper',duration:'00:47',file:'cube-v01-zh.mp4',poster:'0339',
+ stills:['0055','0339','0504','0933','1182'],at:[0,8,12,23,37],
+ labs:[
+   ['vSpace CC','G-C09','https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-C09'],
+   ['vSpace ZCode','PY-C01','https://familywangwang.github.io/vSpace_ZCode/#/pythagoras/satz-des-pythagoras']
+ ],
+ zh:{
+   title:['晚出发一秒，','谁先到？'],teaser:'两台车速度一样。沿着正方体表面跑，能靠选路追回一秒吗？',
+   shots:['挑战规则','延迟发车','跨棱竞速','摊平赛道','慢动作冲线'],
+   question:'把正方体的棱长缩短一半。青车还追得上吗？',
+   topic:'表面上的最短路径',labTitles:['表面上的最短路径','勾股定理']
+ },
+ en:{
+   title:['A second late.','Who wins?'],teaser:'Two rovers, one speed. Can a shortcut across a cube make up a second?',
+   shots:['The rules','Delayed start','Over the edge','Unfold the track','Slow-motion finish'],
+   question:'Halve the edge length of the cube. Can the cyan rover still catch up?',
+   topic:'Shortest paths',labTitles:['Shortest paths on surfaces','Pythagorean theorem']
+ },
+ de:{
+   title:['Eine Sekunde später.','Wer gewinnt?'],teaser:'Zwei Rover, gleiches Tempo. Spart der kürzere Weg über den Würfel eine Sekunde?',
+   shots:['Die Regeln','Späterer Start','Über die Kante','Strecke aufklappen','Ziel in Zeitlupe'],
+   question:'Halbiere die Kantenlänge des Würfels. Holt der türkise Rover noch auf?',
+   topic:'Kürzeste Wege',labTitles:['Kürzeste Wege auf Oberflächen','Satz des Pythagoras']
+ }
+},{
  id:'002-moon', subject:'physik', field:'astronomie', duration:'00:44', file:'moon-v02-zh.mp4', poster:'0003',
  stills:['0001','0002','0003','0004'], at:[0,15,23,29],
  labs:[

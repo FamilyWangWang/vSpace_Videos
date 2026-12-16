@@ -142,12 +142,12 @@ function render(){
    b.onclick=()=>watch(film.at[i])
    return b
  }))
- $('#lablinks').replaceChildren(...film.labs.map(([name,code,url])=>{
+ $('#lablinks').replaceChildren(...film.labs.map(([name,code,url],i)=>{
    const a=document.createElement('a')
    a.href=url;a.target='_blank';a.rel='noopener noreferrer'
    a.innerHTML='<span></span><b></b><small></small><svg><use href="#arrow"/></svg>'
    a.querySelector('span').textContent=name
-   a.querySelector('b').textContent=f.topic
+   a.querySelector('b').textContent=f.labTitles?.[i]||f.topic
    a.querySelector('small').textContent=code
    return a
  }))
