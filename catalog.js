@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'019-salt',
+ subject:"chemie",
+ field:"stoffe",
+ duration:"00:44",
+ file:"salt-v01-zh.mp4",
+ poster:"0061",
+ stills:["0061","0183","0404","0758","1142"],
+ at:[0,5,12,25,38],
+ labs:[["vSpace CC","T-B02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-B02"],["vSpace ZCode","CS-C01","https://familywangwang.github.io/vSpace_ZCode/#/stoffe/loeslichkeitskurve"]],
+ zh:{"title":["海边下雪了？"],"teaser":"盐田里的水还没干，耙子怎么就刮出了白色方块？","shots":["盐田","倒带","水下","晶格","收盐"],"question":"给饱和盐水补充一些淡水，池底的晶体会怎样？","topic":"蒸发结晶","labTitles":["溶解与溶解度","溶解度曲线"]},
+ en:{"title":["Snow at the shore?"],"teaser":"Why are white cubes appearing before the salt pan dries up?","shots":["Salt pans","Rewind","Underwater","Lattice","Harvest"],"question":"What happens to the crystals if fresh water is added?","topic":"Crystallization","labTitles":["Solubility","Solubility curves"]},
+ de:{"title":["Schnee am Meer?"],"teaser":"Warum bilden sich weiße Würfel, bevor die Saline trocken ist?","shots":["Saline","Rückblick","Unter Wasser","Gitter","Ernte"],"question":"Was passiert mit den Kristallen, wenn Süßwasser dazukommt?","topic":"Kristallisation","labTitles":["Löslichkeit","Löslichkeitskurven"]}
+},{
+ id:'018-angle',
+ subject:"mathe",
+ field:"figuren",
+ duration:"00:44",
+ file:"angle-v01-zh.mp4",
+ poster:"0055",
+ stills:["0055","0204","0413","0719","1109"],
+ at:[0,5,13,21,34],
+ labs:[["vSpace CC","G-B08","https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-B08"],["vSpace ZCode","GW-B03","https://familywangwang.github.io/vSpace_ZCode/#/figuren/satz-des-thales"]],
+ zh:{"title":["怎么甩不掉它们？"],"teaser":"无人机在飞，两盏灯却稳稳贴在画面两边。是什么形状的航线？","shots":["起飞","两盏灯","航迹","直角","机载镜头"],"question":"如果飞到直径另一侧的半圆上，夹角会改变吗？","topic":"泰勒斯定理","labTitles":["泰勒斯定理","半圆上的直角"]},
+ en:{"title":["Locked in frame"],"teaser":"Two beacons stay in place as the drone moves. Can you trace its path?","shots":["Takeoff","Beacons","Flight path","Right angle","On board"],"question":"What happens on the other semicircle?","topic":"Thales’ theorem","labTitles":["Thales’ theorem","Right angles in a semicircle"]},
+ de:{"title":["Fest im Bild"],"teaser":"Zwei Lichter bleiben am Bildrand, während die Drohne fliegt. Welche Bahn fliegt sie?","shots":["Start","Leuchten","Flugbahn","Rechter Winkel","Bordkamera"],"question":"Was passiert auf dem anderen Halbkreis?","topic":"Satz des Thales","labTitles":["Satz des Thales","Rechter Winkel im Halbkreis"]}
+},{
+ id:'017-eclipse',
+ subject:"physik",
+ field:"optik",
+ duration:"00:44",
+ file:"eclipse-v01-zh.mp4",
+ poster:"0222",
+ stills:["0056","0222","0352","0583","0973"],
+ at:[0,4,10,15,29],
+ labs:[["vSpace CC","O-B01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=O-B01"],["vSpace ZCode","OP-B03","https://familywangwang.github.io/vSpace_ZCode/#/optik/finsternisse"]],
+ zh:{"title":["同一秒，两个太阳？"],"teaser":"同一场日食，两座观测站的录像却对不上。是相机的钟错了吗？","shots":["双站观测","A 站","同步定格","月影","重放"],"question":"如果 B 站离本影路径更远，太阳被挡住的部分会怎样变化？","topic":"本影和半影","labTitles":["本影、半影与日食月食","日食与月食"]},
+ en:{"title":["Two views of one Sun"],"teaser":"Two stations recorded the same eclipse. Which camera had the wrong time?","shots":["Two stations","Site A","Freeze frame","The shadow","Replay"],"question":"How would the eclipse change farther from the path of totality?","topic":"Umbra and penumbra","labTitles":["Shadows","Eclipses"]},
+ de:{"title":["Eine Sonne, zwei Bilder"],"teaser":"Zwei Stationen filmen dieselbe Finsternis. Geht eine Uhr falsch?","shots":["Stationen","Station A","Standbild","Mondschatten","Wiederholung"],"question":"Wie ändert sich die Bedeckung weiter weg vom Kernschatten?","topic":"Kern- und Halbschatten","labTitles":["Schatten","Finsternisse"]}
+},{
  id:'016-exchange',
  subject:"chemie",
  field:"kinetik",
