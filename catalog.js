@@ -182,15 +182,15 @@ zh:{"title":["穿过光环的瞬间"],"teaser":"水每穿过一个环，就响�
  id:'014-ice',
  subject:"physik",
  field:"mechanik",
- duration:"00:44",
- file:"ice-v01-zh.mp4",
+ duration:"01:20",
+ file:"ice-v02-zh.mp4", artVersion:6,
  poster:"cinema",
- stills:["0052","0171","0351","0664","1078"],
- at:[0,5,10,18,34],
+ stills:["0047","0695","1350","1755","2286"],
+ at:[0,17,26,53,68],
  labs:[["vSpace CC","M-C07","https://familywangwang.github.io/vSpace_CC/lesson.html?id=M-C07"],["vSpace ZCode","ME-B06","https://familywangwang.github.io/vSpace_ZCode/#/mechanik/auftrieb"]],
- zh:{"title":["水去哪儿了？"],"teaser":"两段冰湾录像，只有一段拍到水位上涨。水尺坏了吗？","shots":["冰湾","水尺","浮冰","金线","重返岸边"],"question":"把岸上的冰放在漂浮的船里，融水流入湖中，结果会怎样？","topic":"浮力与排水","labTitles":["浮力与沉浮","浮力"]},
- en:{"title":["Where did the water go?"],"teaser":"Only one recording shows the water rising. Is the gauge broken?","shots":["Ice bay","Gauge","Floating ice","Gold line","Back ashore"],"question":"What if the ice melted in a floating boat and drained into the lake?","topic":"Buoyancy","labTitles":["Floating","Buoyancy"]},
- de:{"title":["Wo ist das Wasser?"],"teaser":"Nur eine Aufnahme zeigt einen Anstieg. Ist der Pegel kaputt?","shots":["Eisbucht","Pegel","Treibeis","Goldlinie","Am Ufer"],"question":"Was wäre, wenn das Eis in einem schwimmenden Boot schmilzt und das Wasser in den See fließt?","topic":"Auftrieb","labTitles":["Schwimmen","Auftrieb"]}
+ zh:{"title":["水去哪儿了？"],"teaser":"两段录像里，水面起初都齐着金线。冰都化完了，为什么只响了一次铃？","shots":["水位铃","倒回起点","浮冰排水","岸上融水","再放一次冰"],"question":"把岸上的冰放在漂浮的船里，融水流入湖中，结果会怎样？","topic":"浮力与排水","labTitles":["浮力与沉浮","浮力"]},
+ en:{"title":["Where did the water go?"],"teaser":"Both recordings start with the water at the gold line. The ice melts in both. Why does the bell ring only once?","shots":["The bell","Rewind","Floating ice","Meltwater","One more try"],"question":"What if the ice melted in a floating boat and drained into the lake?","topic":"Buoyancy","labTitles":["Floating","Buoyancy"]},
+ de:{"title":["Wo ist das Wasser?"],"teaser":"Beide Aufnahmen beginnen mit dem Wasser an der goldenen Linie. Das Eis schmilzt beide Male. Warum klingelt es nur einmal?","shots":["Die Glocke","Zurückspulen","Schwimmendes Eis","Schmelzwasser","Noch ein Versuch"],"question":"Was wäre, wenn das Eis in einem schwimmenden Boot schmilzt und das Wasser in den See fließt?","topic":"Auftrieb","labTitles":["Schwimmen","Auftrieb"]}
 },{
  id:'013-ions',
  subject:"chemie",
