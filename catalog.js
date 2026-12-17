@@ -169,15 +169,15 @@ const films = [{
  id:'015-arc',
  subject:"mathe",
  field:"funktionen",
- duration:"00:44",
- file:"arc-v01-zh.mp4",
+ duration:"01:24",
+ file:"arc-v02-zh.mp4", artVersion:6,
  poster:"cinema",
- stills:["0086","0191","0337","0655","1080"],
- at:[0,5,9,21,35],
+ stills:["0164","0506","0870","1152","2273"],
+ at:[0,10,18,35,61],
  labs:[["vSpace CC","F-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=F-C02"],["vSpace ZCode","FU-C01","https://familywangwang.github.io/vSpace_ZCode/#/funktionen/wurf-parabel"]],
- zh:{"title":["穿过光环的瞬间"],"teaser":"水柱偏离光环。最后一次彩排，该把光环往上调多少？","shots":["夜景","偏差","侧面","抛物线","倒计时"],"question":"离顶点的水平距离变成原来的三倍，落差会变成几倍？","topic":"二次函数","labTitles":["水柱与抛物线","抛物线轨迹"]},
- en:{"title":["Through the ring"],"teaser":"The jet misses. How far should the light ring move before the show?","shots":["Night shoot","Miss","Side view","Parabola","Countdown"],"question":"What happens to the drop if the horizontal distance from the apex triples?","topic":"Quadratics","labTitles":["Water jet","Parabolic paths"]},
- de:{"title":["Durch den Ring"],"teaser":"Der Strahl verfehlt den Ring. Wie weit muss er nach oben?","shots":["Nachtbild","Daneben","Seitenblick","Parabel","Countdown"],"question":"Wie ändert sich die Fallhöhe beim dreifachen horizontalen Abstand vom Scheitel?","topic":"Quadratische Funktionen","labTitles":["Wasserstrahl","Wurfparabel"]}
+zh:{"title":["穿过光环的瞬间"],"teaser":"水每穿过一个环，就响一声。三个环，为什么只听见了两声？","shots":["喷泉乐器","消失的第三声","猜错的中点","追一滴水","开场了"],"question":"从最高点算，水滴水平走到一半时，已经落下了总高度的几分之几？","topic":"二次函数","labTitles":["水柱与抛物线","竖直上抛与高度变化"]},
+ en:{"title":["Through the ring"],"teaser":"Each ring plays a note when water passes through. Three rings, so why only two notes?","shots":["Water music","Missing note","The midpoint","One drop","Showtime"],"question":"When a drop has traveled half the horizontal distance from the peak to the water, what fraction of the total height has it fallen?","topic":"Quadratics","labTitles":["Water jet","Vertical throw and height over time"]},
+ de:{"title":["Durch den Ring"],"teaser":"Jeder Ring spielt einen Ton, wenn Wasser hindurchfliegt. Drei Ringe, aber nur zwei Töne?","shots":["Wassermusik","Der dritte Ton","Die Mitte","Ein Tropfen","Auftritt"],"question":"Ein Tropfen hat vom Scheitel aus die halbe Strecke in waagerechter Richtung zurückgelegt. Welchen Anteil der gesamten Fallhöhe hat er schon geschafft?","topic":"Quadratische Funktionen","labTitles":["Wasserstrahl","Höhe beim senkrechten Wurf"]}
 },{
  id:'014-ice',
  subject:"physik",
