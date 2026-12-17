@@ -24,7 +24,7 @@ function posters(container,items){
    const a=document.createElement('a')
    a.href='#/'+item.id
    a.innerHTML='<span class="still"><img alt="" loading="lazy"><time></time><svg><use href="#play"/></svg></span><strong></strong><small></small>'
-   a.querySelector('img').src='media/'+item.id+'/'+(item.poster||item.stills[0])+'.jpg'
+   a.querySelector('img').src='media/'+item.id+'/'+(item.poster||item.stills[0])+'.jpg'+(item.artVersion?'?v='+item.artVersion:'')
    a.querySelector('time').textContent=item.duration
    a.querySelector('strong').textContent=title(item)
    a.querySelector('small').textContent=number(item)+'  /  '+subjects[item.subject].name[lang]+' · '+category(item)
@@ -34,7 +34,7 @@ function posters(container,items){
 function spotlight(index){
  slide=(index+picks.length)%picks.length
  const item=picks[slide], s=strings[lang]
- $('#panorama').src='media/'+item.id+'/cinema.jpg?v=5'
+ $('#panorama').src='media/'+item.id+'/cinema.jpg?v='+(item.artVersion||5)
  $('#highlight-title').textContent=title(item)
  $('#hook').textContent=item[lang].teaser
  $('#open-film').href='#/'+item.id
@@ -114,7 +114,7 @@ function render(){
  posters($('#related .posters'),recommendations(film))
  $('.close').setAttribute('aria-label',s.close)
  $('#category').textContent=subjects[film.subject].name[lang]+' · '+category(film)+'   /   '+s.film+'\u00a0'+number(film)
- $('#keyart').src=assets+'cinema.jpg?v=5'
+ $('#keyart').src=assets+'cinema.jpg?v='+(film.artVersion||5)
  for(const a of document.querySelectorAll('[data-section]'))a.href='#/'+film.id+'/'+a.dataset.section
  $('#next').hidden=films.length<2
  $('#next strong').textContent=title(another())

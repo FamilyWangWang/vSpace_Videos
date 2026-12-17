@@ -86,7 +86,11 @@ nav .back svg,#prev svg{transform:rotate(180deg)}
 .posters .still{aspect-ratio:2.44}
 .posters .still time{left:auto;right:12px;background:#050d19d6}
 .posters .still img{object-position:center 8%}
-.posters .still img[src$="/cinema.jpg"]{object-position:87% 51%}
+.posters .still img[src*="/cinema.jpg"]{object-position:87% 51%}
+.posters .still img[src*="/017-eclipse/cinema"]{object-position:46% 50%}
+.strip .still img[src*="/017-eclipse/0234"]{object-position:center 13%}
+.strip .still img[src*="/017-eclipse/1078"]{object-position:center 76%}
+.strip .still img[src*="/017-eclipse/1506"]{object-position:center 16%}
 .posters a:is(:hover,:focus-visible) img{transform:scale(1.055)}
 .posters a:is(:hover,:focus-visible) svg{opacity:1}
 .posters a:is(:hover,:focus-visible) strong{color:var(--a)}
@@ -212,6 +216,8 @@ nav a{font-size:14px;gap:5px;min-height:40px}
 .feature{min-height:0;padding:0;display:block}
 #keyart{position:relative;width:100%;height:clamp(320px,47svh,490px);object-position:81% center;display:block}
 #keyart[src*="003-cube"]{object-position:88% center}
+#keyart[src*="017-eclipse"]{height:61vw;object-position:46% center;margin-top:55px;mask-image:linear-gradient(transparent,#000 12%,#000 73%,transparent)}
+.feature:has(#keyart[src*="017-eclipse"]) .intro{margin-top:-15px}
 #keyart:is([src*="004-indicator"],[src*="005-prism"],[src*="006-doors"],[src*="007-ink"],[src*="008-echo"],[src*="009-beacon"],[src*="010-orbit"]){object-position:center;height:min(97vw,clamp(320px,47svh,490px))}
 @media(max-width:469px){#panorama:is([src*="004-indicator"],[src*="005-prism"],[src*="006-doors"],[src*="007-ink"],[src*="008-echo"],[src*="009-beacon"],[src*="010-orbit"]){right:-19%;mask-image:linear-gradient(90deg,transparent,#000 32%)}}
 .feature::before{background:linear-gradient(180deg,#040911d9,transparent 18%,transparent 31%,var(--ink) clamp(322px,47svh,492px))}

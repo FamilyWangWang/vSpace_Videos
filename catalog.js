@@ -143,15 +143,15 @@ const films = [{
  id:'017-eclipse',
  subject:"physik",
  field:"optik",
- duration:"00:44",
- file:"eclipse-v01-zh.mp4",
+ duration:"01:20",
+ file:"eclipse-v02-zh.mp4", artVersion:6,
  poster:"cinema",
- stills:["0056","0222","0352","0583","0973"],
- at:[0,4,10,15,29],
+ stills:["0027","0234","1078","1506","2310"],
+ at:[0,4,25,48,71],
  labs:[["vSpace CC","O-B01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=O-B01"],["vSpace ZCode","OP-B03","https://familywangwang.github.io/vSpace_ZCode/#/optik/finsternisse"]],
- zh:{"title":["同一秒，两个太阳？"],"teaser":"同一场日食，两座观测站的录像却对不上。是相机的钟错了吗？","shots":["双站观测","A 站","同步定格","月影","重放"],"question":"如果 B 站离本影路径更远，太阳被挡住的部分会怎样变化？","topic":"本影和半影","labTitles":["本影、半影与日食月食","日食与月食"]},
- en:{"title":["Two views of one Sun"],"teaser":"Two stations recorded the same eclipse. Which camera had the wrong time?","shots":["Two stations","Site A","Freeze frame","The shadow","Replay"],"question":"How would the eclipse change farther from the path of totality?","topic":"Umbra and penumbra","labTitles":["Shadows","Eclipses"]},
- de:{"title":["Eine Sonne, zwei Bilder"],"teaser":"Zwei Stationen filmen dieselbe Finsternis. Geht eine Uhr falsch?","shots":["Stationen","Station A","Standbild","Mondschatten","Wiederholung"],"question":"Wie ändert sich die Bedeckung weiter weg vom Kernschatten?","topic":"Kern- und Halbschatten","labTitles":["Schatten","Finsternisse"]}
+ zh:{"title":["同一秒，两个太阳？"],"teaser":"想趁太阳被遮严时偷偷切个镜头。可同一秒的海港，怎么还亮着一弯？","shots":["剪个片头","偷偷切一刀","镜头盖的线索","追踪月影","片头有了"],"question":"同一秒，从山顶往海港换个机位，太阳露出的部分会怎样变化？","topic":"本影和半影","labTitles":["本影、半影与日食月食","日食与月食"]},
+ en:{"title":["Two views of one Sun"],"teaser":"I tried to hide a cut by switching cameras at totality. Why was a crescent of sunlight still visible at the harbor?","shots":["The edit","A hidden cut","The lens cap","Moon shadow","The opening"],"question":"At the same instant, how much of the Sun can you see from the summit, halfway down the coast and at the harbor?","topic":"Umbra and penumbra","labTitles":["Shadows","Eclipses"]},
+ de:{"title":["Eine Sonne, zwei Bilder"],"teaser":"Im Moment der totalen Sonnenfinsternis wollte ich unbemerkt die Kamera wechseln. Warum leuchtet am Hafen noch eine Sichel?","shots":["Der Plan","Der Schnitt","Objektivdeckel","Mondschatten","Der Vorspann"],"question":"Wie viel von der Sonne sieht man im selben Moment auf dem Gipfel, auf halber Strecke und am Hafen?","topic":"Kern- und Halbschatten","labTitles":["Schatten","Finsternisse"]}
 },{
  id:'016-exchange',
  subject:"chemie",
