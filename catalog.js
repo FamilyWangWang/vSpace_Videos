@@ -78,15 +78,15 @@ const films = [{
  id:'022-dipole',
  subject:"chemie",
  field:"teilchen",
- duration:"00:44",
- file:"dipole-v01-zh.mp4",
+ duration:"01:06",
+ file:"dipole-v02-zh.mp4", artVersion:6,
  poster:"cinema",
- stills:["0049","0205","0504","0824","1132"],
- at:[0,5,16,24,35],
+ stills:["0083","0515","0788","1208","1949"],
+ at:[0,12,24,30,53],
  labs:[["vSpace CC","B-C04","https://familywangwang.github.io/vSpace_CC/lesson.html?id=B-C04"],["vSpace ZCode","CT-C04","https://familywangwang.github.io/vSpace_ZCode/#/teilchen/molekuelgeometrie-polaritaet"]],
- zh:{"title":["谁有正负两头？"],"teaser":"展厅里两件模型都有三个原子。哪一个分子的电荷分布有方向？","shots":["展品","二氧化碳","抵消","合成方向","贴标签"],"question":"假如两条相同的极性键正好反向，净偶极矩是多少？","topic":"分子极性","labTitles":["极性键","分子几何与极性"]},
- en:{"title":["Which one is polar?"],"teaser":"Two models, three atoms each. Which one has a net dipole?","shots":["Exhibits","Carbon dioxide","Cancellation","Result","Labels"],"question":"What if two identical bond dipoles point in opposite directions?","topic":"Molecular polarity","labTitles":["Polar bonds","Molecular geometry"]},
- de:{"title":["Welches ist polar?"],"teaser":"Zwei Modelle mit je drei Atomen. Welches Molekül hat ein Dipolmoment?","shots":["Modelle","Kohlendioxid","Ausgleich","Resultat","Etiketten"],"question":"Was passiert bei zwei gleich großen, entgegengesetzten Bindungsdipolen?","topic":"Polarität","labTitles":["Polare Bindungen","Molekülgeometrie"]}
+ zh:{"title":["谁有正负两头？"],"teaser":"开馆前，金色铭牌差点装错了。二氧化碳有两个氧，为什么还要把牌退回来？","shots":["试装","反向抵消","换牌","拆开箭头","核对与锁定"],"question":"假如两条相同的极性键正好反向，净偶极矩是多少？","topic":"分子极性","labTitles":["极性键","分子几何与极性"]},
+ en:{"title":["Which one is polar?"],"teaser":"Just before opening time, the gold plaque is about to click into place. With two oxygens in carbon dioxide, what could go wrong?","shots":["Trial fit","Opposite pulls","The swap","Splitting arrows","Final check"],"question":"What if two identical bond dipoles point in opposite directions?","topic":"Molecular polarity","labTitles":["Polar bonds","Molecular geometry"]},
+ de:{"title":["Welches ist polar?"],"teaser":"Kurz vor der Eröffnung rastet das goldene Schild fast am falschen Platz ein. Was bewirken die beiden Sauerstoffatome im Kohlendioxid?","shots":["Anprobe","Aufhebung","Tausch","Pfeile zerlegen","Endkontrolle"],"question":"Was passiert bei zwei gleich großen, entgegengesetzten Bindungsdipolen?","topic":"Polarität","labTitles":["Polare Bindungen","Molekülgeometrie"]}
 },{
  id:'021-stage',
  subject:"mathe",
@@ -105,14 +105,14 @@ const films = [{
  subject:"physik",
  field:"waerme",
  duration:"00:44",
- file:"gap-v01-zh.mp4",
+ file:"gap-v02-zh.mp4", artVersion:6,
  poster:"cinema",
- stills:["0057","0195","0420","0669","1054"],
- at:[0,5,10,21,32],
+ stills:["0072","0183","0535","0781","1159"],
+ at:[0,5,10,23.5,36],
  labs:[["vSpace CC","W-B02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=W-B02"],["vSpace ZCode","WA-B02","https://familywangwang.github.io/vSpace_ZCode/#/waerme/waermeausdehnung"]],
- zh:{"title":["桥上两声响"],"teaser":"录海风时，耳机里多了两声鼓点。桥上的缝为什么不填平？","shots":["海风","两个轮轴","延时","一百米","伸缩缝"],"question":"同种材料、同样温差，梁长减半时伸长量怎么变？","topic":"热胀冷缩","labTitles":["热胀冷缩","热膨胀"]},
- en:{"title":["Two beats on the bridge"],"teaser":"Two beats interrupt the sound of the sea. Why leave a gap in the bridge?","shots":["Sea wind","Two axles","Time lapse","100 metres","The joint"],"question":"How does halving the length affect expansion at the same temperature change?","topic":"Thermal expansion","labTitles":["Thermal expansion","Expansion of solids"]},
- de:{"title":["Zwei Schläge"],"teaser":"Zwei Schläge in der Aufnahme vom Meer. Warum hat die Brücke eine Lücke?","shots":["Seewind","Achsen","Zeitraffer","100 Meter","Dehnfuge"],"question":"Wie ändert sich die Ausdehnung bei halber Länge und gleicher Erwärmung?","topic":"Wärmeausdehnung","labTitles":["Wärmeausdehnung","Ausdehnung fester Körper"]}
+ zh:{"title":["桥上两声响"],"teaser":"录海风时，耳机里多了两声鼓点。是谁在打拍子，桥上的缝又为什么不能填平？","shots":["录音回放","车轮压缝","钢梁延时","一百米","再听一次"],"question":"同种材料、同样温差，梁长减半时伸长量怎么变？","topic":"热胀冷缩","labTitles":["热胀冷缩","热膨胀"]},
+ en:{"title":["Two beats on the bridge"],"teaser":"Two drumbeats turn up in a recording of the sea breeze. Where do they come from, and why leave a gap in the bridge?","shots":["Playback","Wheel crossing","Time lapse","100 metres","Listen again"],"question":"How does halving the length affect expansion at the same temperature change?","topic":"Thermal expansion","labTitles":["Thermal expansion","Expansion of solids"]},
+ de:{"title":["Zwei Schläge"],"teaser":"Zwei Schläge in einer Aufnahme vom Meer. Woher kommen sie und warum braucht die Brücke eine Fuge?","shots":["Aufnahme","Zwei Achsen","Zeitraffer","100 Meter","Noch einmal"],"question":"Wie ändert sich die Ausdehnung bei halber Länge und gleicher Erwärmung?","topic":"Wärmeausdehnung","labTitles":["Wärmeausdehnung","Ausdehnung fester Körper"]}
 },{
  id:'019-salt',
  subject:"chemie",
