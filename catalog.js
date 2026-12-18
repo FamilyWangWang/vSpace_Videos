@@ -36,6 +36,19 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'028-flakes',
+ subject:"chemie",
+ field:"stoffe",
+ duration:"01:20",
+ file:"flakes-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0141","0355","0942","1625","1938"],
+ at:[0,10,20,43,60],
+ labs:[["vSpace ZCode","ME-B06","https://familywangwang.github.io/vSpace_ZCode/#/mechanik/auftrieb"],["vSpace ZCode","ME-B05","https://familywangwang.github.io/vSpace_ZCode/#/mechanik/dichte"],["vSpace CC","T-B08","https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-B08"]],
+ zh:{"title":["同一个瓶子，","怎么分了两路？"],"teaser":"我在水面出口等我的空瓶。蓝盖的缺口到了，瓶肩上那道闪电却不见了。","shots":["两个记号","守错出口","瓶里的空气","各称 10 cm³","同时松开"],"question":"如果混进一片也会浮的 PE，水面出口还能只收到 PP 吗？","topic":"塑料的浮沉分离","labTitles":["浮力与浮沉","密度","分离塑料：漂浮还是下沉"]},
+ en:{"title":["One bottle,","two exits?"],"teaser":"I waited for my bottle at the surface. The notch in the blue cap came through. Where was the lightning-shaped scratch?","shots":["Two marks","The wrong exit","Trapped air","10 cm³ each","Let go together"],"question":"If a piece of PE also floats, can we be sure that everything at the surface is PP?","topic":"Sorting plastics by density","labTitles":["Buoyancy and floating","Density","Separating plastics: float or sink"]},
+ de:{"title":["Eine Flasche,","zwei Wege?"],"teaser":"Ich warte am oberen Auslass auf meine Flasche. Die Kerbe im blauen Deckel ist da. Wo ist der blitzförmige Kratzer?","shots":["Zwei Spuren","Falscher Auslass","Luft in der Flasche","Je 10 cm³","Gleichzeitig loslassen"],"question":"Wenn auch ein Stück PE schwimmt, kommt dann oben noch ausschließlich PP an?","topic":"Kunststoffe nach Dichte trennen","labTitles":["Auftrieb und Schwimmen","Dichte","Kunststoffe trennen: Schwimmen oder Sinken"]}
+},{
  id:'025-chain',
  subject:"chemie",
  field:"organik",
