@@ -102,6 +102,18 @@ nav .back svg,#prev svg{transform:rotate(180deg)}
  #spotlight:has(#panorama[src*="028-flakes"]) #highlight-title{font-size:clamp(18px,5.1vw,30px)}
  .feature:has(#keyart[src*="028-flakes"]) h1 span{display:block}
 }
+.posters .still img[src*="/018-angle/cinema.jpg"]{object-position:center 55%}
+.strip .still img[src*="/018-angle/0374"],.strip .still img[src*="/018-angle/1000"]{object-position:center 67%}
+.strip .still img[src*="/018-angle/1755"]{object-position:center 15%}
+@media(min-width:741px){
+ #keyart[src*="018-angle"]{width:65%;height:32.5vw;max-height:100%;margin-block:auto;left:auto;object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 17%,#000 85%,transparent),linear-gradient(90deg,transparent,#000 15%);mask-composite:intersect}
+}
+@media(min-width:741px) and (max-width:980px){#keyart[src*="018-angle"]{width:59%;height:29.5vw}}
+@media(max-width:740px){
+ #keyart[src*="018-angle"]{height:54vw;object-position:center;margin-top:55px;mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+ .feature:has(#keyart[src*="018-angle"]) .intro{margin-top:-6px}
+ .posters .still:has(img[src*="/018-angle/cinema"]) time{inset:5px auto auto 5px}
+}
 .strip .still img[src*="/028-flakes/1625"]{object-position:center 55%}
 .posters .still img[src*="/014-ice/cinema"]{object-position:center}
 .posters .still img[src*="/016-exchange/cinema"]{object-position:58% 50%}

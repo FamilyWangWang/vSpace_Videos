@@ -143,15 +143,15 @@ const films = [{
  id:'018-angle',
  subject:"mathe",
  field:"figuren",
- duration:"00:44",
- file:"angle-v01-zh.mp4",
- poster:"cinema",
- stills:["0055","0204","0413","0719","1109"],
- at:[0,5,13,21,34],
+ duration:"01:26",
+ file:"angle-v02-zh.mp4",
+ poster:"cinema",artVersion:2,
+ stills:["0054","0374","1000","1755","2360"],
+ at:[0,9,28,56,72],
  labs:[["vSpace CC","G-B08","https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-B08"],["vSpace ZCode","GW-B03","https://familywangwang.github.io/vSpace_ZCode/#/figuren/satz-des-thales"]],
- zh:{"title":["怎么甩不掉它们？"],"teaser":"无人机在飞，两盏灯却稳稳贴在画面两边。是什么形状的航线？","shots":["起飞","两盏灯","航迹","直角","机载镜头"],"question":"如果飞到直径另一侧的半圆上，夹角会改变吗？","topic":"泰勒斯定理","labTitles":["泰勒斯定理","半圆上的直角"]},
- en:{"title":["Locked in frame"],"teaser":"Two beacons stay in place as the drone moves. Can you trace its path?","shots":["Takeoff","Beacons","Flight path","Right angle","On board"],"question":"What happens on the other semicircle?","topic":"Thales’ theorem","labTitles":["Thales’ theorem","Right angles in a semicircle"]},
- de:{"title":["Fest im Bild"],"teaser":"Zwei Lichter bleiben am Bildrand, während die Drohne fliegt. Welche Bahn fliegt sie?","shots":["Start","Leuchten","Flugbahn","Rechter Winkel","Bordkamera"],"question":"Was passiert auf dem anderen Halbkreis?","topic":"Satz des Thales","labTitles":["Satz des Thales","Rechter Winkel im Halbkreis"]}
+ zh:{"title":["怎么甩不掉它们？"],"teaser":"直飞时，两盏灯都跑出了白线。镜头不能变焦，换一条什么航线才能一镜到底？","shots":["直飞失手","回看记录","连出航线","只转镜头","一镜到底"],"question":"如果飞机停在圆上，镜头向左转，两盏灯会往哪边跑？","topic":"泰勒斯定理","labTitles":["泰勒斯定理","半圆上的直角"]},
+ en:{"title":["Locked in frame"],"teaser":"On a straight flight, both beacons drift past their marks. Can you keep them in place in one take without zooming?","shots":["First take","Replay","Trace the path","Pan right","One take"],"question":"The drone hovers on the arc. Which way do the lights move if you pan left?","topic":"Thales’ theorem","labTitles":["Thales’ theorem","Right angles in a semicircle"]},
+ de:{"title":["Fest im Bild"],"teaser":"Beim Geradeausflug wandern beide Lichter über die Markierungen hinaus. Auf welcher Flugbahn bleiben sie auch ohne Zoom an ihrem Platz?","shots":["Erster Flug","Rückblick","Flugbahn","Schwenk","Ein Take"],"question":"Die Drohne schwebt auf dem Kreisbogen. Wohin wandern die Lichter, wenn du die Kamera nach links schwenkst?","topic":"Satz des Thales","labTitles":["Satz des Thales","Rechter Winkel im Halbkreis"]}
 },{
  id:'017-eclipse',
  subject:"physik",
