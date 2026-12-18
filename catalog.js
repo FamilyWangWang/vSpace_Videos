@@ -130,15 +130,15 @@ const films = [{
  id:'019-salt',
  subject:"chemie",
  field:"stoffe",
- duration:"00:44",
- file:"salt-v01-zh.mp4",
- poster:"cinema",
- stills:["0061","0183","0404","0758","1142"],
- at:[0,5,12,25,38],
+ duration:"01:30",
+ file:"salt-v02-zh.mp4",
+ poster:"cinema",artVersion:2,
+ stills:["0062","0841","1545","2099","1157"],
+ at:[0,18,40,61,76],
  labs:[["vSpace CC","T-B02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-B02"],["vSpace ZCode","CS-C01","https://familywangwang.github.io/vSpace_ZCode/#/stoffe/loeslichkeitskurve"]],
- zh:{"title":["海边下雪了？"],"teaser":"盐田里的水还没干，耙子怎么就刮出了白色方块？","shots":["盐田","倒带","水下","晶格","收盐"],"question":"给饱和盐水补充一些淡水，池底的晶体会怎样？","topic":"蒸发结晶","labTitles":["溶解与溶解度","溶解度曲线"]},
- en:{"title":["Snow at the shore?"],"teaser":"Why are white cubes appearing before the salt pan dries up?","shots":["Salt pans","Rewind","Underwater","Lattice","Harvest"],"question":"What happens to the crystals if fresh water is added?","topic":"Crystallization","labTitles":["Solubility","Solubility curves"]},
- de:{"title":["Schnee am Meer?"],"teaser":"Warum bilden sich weiße Würfel, bevor die Saline trocken ist?","shots":["Saline","Rückblick","Unter Wasser","Gitter","Ernte"],"question":"Was passiert mit den Kristallen, wenn Süßwasser dazukommt?","topic":"Kristallisation","labTitles":["Löslichkeit","Löslichkeitskurven"]}
+ zh:{"title":["海边下雪了？"],"teaser":"想拍下最后一滴水消失的瞬间，耙子却先捞起了一堆白晶。倒影还在晃，盐从哪儿来的？","shots":["等最后一滴","红缺口旁","盐去哪儿了","晶体的棱","选哪张照片"],"question":"收盐前，假如温度仍是 20°C，把水从 50 克补到 100 克，晶体会怎样？","topic":"蒸发结晶","labTitles":["溶解与溶解度","溶解度曲线"]},
+ en:{"title":["Snow at the shore?"],"teaser":"I wanted to film the last drop evaporating. The rake came up full of white crystals while the water still rippled. Where did the salt come from?","shots":["The last drop","The red notch","Where’s the salt?","A growing edge","The chosen shot"],"question":"Before the harvest, what would happen to the crystals if you topped up the water from 50 g to 100 g at 20°C?","topic":"Crystallization","labTitles":["Solubility","Solubility curves"]},
+ de:{"title":["Schnee am Meer?"],"teaser":"Ich wollte filmen, wie der letzte Tropfen verdunstet. Doch schon liegt Salz auf dem Rechen, während sich das Wasser noch kräuselt. Woher kommt es?","shots":["Letzter Tropfen","Rote Kerbe","Wo ist das Salz?","Kristallkante","Die Auswahl"],"question":"Was passiert mit den Kristallen, wenn du vor der Ernte bei 20 °C die Wassermenge von 50 auf 100 g erhöhst?","topic":"Kristallisation","labTitles":["Löslichkeit","Löslichkeitskurven"]}
 },{
  id:'018-angle',
  subject:"mathe",

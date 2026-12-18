@@ -298,4 +298,20 @@ small{font-size:12px}
 #lablinks svg{width:17px}
 .close{right:12px;top:12px;width:36px;height:36px}
 }
+/* 019 • keep the camera display and the red notch visible in the chapter crops. */
+.posters .still img[src*="/019-salt/cinema.jpg"]{object-position:center 60%}
+.strip .still img[src*="/019-salt/0062"]{object-position:center 56%}
+.strip .still img[src*="/019-salt/0841"]{object-position:center 76%}
+.strip .still img[src*="/019-salt/1545"]{object-position:center 2%}
+.strip .still img[src*="/019-salt/2099"]{object-position:center 63%}
+.strip .still img[src*="/019-salt/1157"]{object-position:center 48%}
+@media(min-width:741px){
+ #keyart[src*="019-salt"]{width:65%;height:32.5vw;max-height:100%;margin-block:auto;left:auto;object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 17%,#000 85%,transparent),linear-gradient(90deg,transparent,#000 15%);mask-composite:intersect}
+}
+@media(min-width:741px) and (max-width:980px){#keyart[src*="019-salt"]{width:59%;height:29.5vw}}
+@media(max-width:740px){
+ #keyart[src*="019-salt"]{height:54vw;object-position:center;margin-top:55px;mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+ .feature:has(#keyart[src*="019-salt"]) .intro{margin-top:-6px}
+ .posters .still:has(img[src*="/019-salt/cinema"]) time{inset:5px auto auto 5px}
+}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
