@@ -314,4 +314,20 @@ small{font-size:12px}
  .feature:has(#keyart[src*="019-salt"]) .intro{margin-top:-6px}
  .posters .still:has(img[src*="/019-salt/cinema"]) time{inset:5px auto auto 5px}
 }
+/* 023 • frame the recorder, gold marker and voltage trace in each crop. */
+.posters .still img[src*="/023-coil/cinema.jpg"]{object-position:center 60%}
+.strip .still img[src*="/023-coil/0056"]{object-position:center 47%}
+.strip .still img[src*="/023-coil/0525"]{object-position:center 54%}
+.strip .still img[src*="/023-coil/0810"]{object-position:center 13%}
+.strip .still img[src*="/023-coil/1194"]{object-position:center 65%}
+.strip .still img[src*="/023-coil/1897"]{object-position:center 38%}
+@media(min-width:741px){
+ #keyart[src*="023-coil"]{width:65%;height:32.5vw;max-height:100%;margin-block:auto;left:auto;object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 17%,#000 85%,transparent),linear-gradient(90deg,transparent,#000 15%);mask-composite:intersect}
+}
+@media(min-width:741px) and (max-width:980px){#keyart[src*="023-coil"]{width:59%;height:29.5vw}}
+@media(max-width:740px){
+ #keyart[src*="023-coil"]{height:54vw;object-position:center;margin-top:55px;mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+ .feature:has(#keyart[src*="023-coil"]) .intro{margin-top:-6px}
+ .posters .still:has(img[src*="/023-coil/cinema"]) time{inset:5px auto auto 5px}
+}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

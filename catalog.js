@@ -78,15 +78,16 @@ const films = [{
  id:'023-coil',
  subject:"physik",
  field:"elektrizitaet",
- duration:"00:44",
- file:"coil-v01-zh.mp4",
+ duration:"01:12",
+ file:"coil-v02-zh.mp4",
  poster:"cinema",
- stills:["0061","0247","0422","0736","1232"],
- at:[0,6,13,24,36],
+ artVersion:2,
+ stills:["0056","0525","0810","1194","1897"],
+ at:[0,16,20,33,60],
  labs:[["vSpace CC","E-C05","https://familywangwang.github.io/vSpace_CC/lesson.html?id=E-C05"],["vSpace ZCode","EM-C03","https://familywangwang.github.io/vSpace_ZCode/#/elektrizitaet/induktion"]],
- zh:{"title":["风没停，电压呢？"],"teaser":"把交流发电机的电压变成音量，为什么总有一瞬间听不到那个音？","shots":["海上风机","线圈","听音","最响时刻","回到海面"],"question":"磁场不变，转速加倍，电压峰值和频率会怎样变化？","topic":"电磁感应","labTitles":["电磁感应","发电机"]},
- en:{"title":["The missing beat"],"teaser":"A turbine spins steadily. Why does the tone tracking the voltage keep fading out?","shots":["Offshore","Coil","Listen","Peak","Back at sea"],"question":"What happens to peak voltage and frequency if the rotation speed doubles?","topic":"Induction","labTitles":["Electromagnetic induction","Generators"]},
- de:{"title":["Der fehlende Ton"],"teaser":"Das Windrad dreht sich gleichmäßig. Warum verstummt der Ton der Spannung immer wieder?","shots":["Windpark","Spule","Zuhören","Maximum","Auf See"],"question":"Was passiert bei doppelter Drehzahl mit Spitzenspannung und Frequenz?","topic":"Induktion","labTitles":["Elektromagnetische Induktion","Generatoren"]}
+ zh:{"title":["风没停，电压呢？"],"teaser":"风机一直在转，耳机里的音却每圈消失两次。跟着线圈上的金点，能猜到下一次吗？","shots":["海上听风","标出空拍","定格峰顶","四分之一圈","原速再听"],"question":"线圈转快一倍，两次空拍的间隔和电压峰值各会怎么变？","topic":"电磁感应","labTitles":["电磁感应","发电机"]},
+ en:{"title":["The missing beat"],"teaser":"The turbine keeps turning, but the tone cuts out twice per turn. Can you follow the gold dot on the coil and predict the next gap?","shots":["Offshore","Mark the gap","Freeze frame","Quarter turn","Play it back"],"question":"If the coil spins twice as fast, what happens to the time between gaps and to the peak voltage?","topic":"Induction","labTitles":["Electromagnetic induction","Generators"]},
+ de:{"title":["Der fehlende Ton"],"teaser":"Das Windrad dreht sich gleichmäßig, doch zweimal pro Umdrehung verstummt der Ton. Wann ist es wieder so weit? Achte auf den goldenen Punkt an der Spule.","shots":["Auf See","Tonlücke","Standbild","Vierteldrehung","Wiedergabe"],"question":"Die Spule dreht sich doppelt so schnell. Wie ändern sich der Abstand zwischen den Tonlücken und die Spitzenspannung?","topic":"Induktion","labTitles":["Elektromagnetische Induktion","Generatoren"]}
 },{
  id:'022-dipole',
  subject:"chemie",
