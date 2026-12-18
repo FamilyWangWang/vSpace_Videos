@@ -88,6 +88,11 @@ nav .back svg,#prev svg{transform:rotate(180deg)}
 .posters .still img{object-position:center 8%}
 .posters .still img[src*="/cinema.jpg"]{object-position:87% 51%}
 .posters .still img[src*="/014-ice/cinema"]{object-position:center}
+.posters .still img[src*="/016-exchange/cinema"]{object-position:58% 50%}
+@media(max-width:740px){.posters .still:has(img[src*="/016-exchange/cinema"]) time{inset:5px auto auto 5px}}
+.strip .still img[src*="/016-exchange/0238"]{object-position:center 63%}
+.strip .still img[src*="/016-exchange/1911"]{object-position:center 73%}
+@media(min-width:741px){#keyart[src*="016-exchange"]{object-position:33% center}}
 .strip .still img[src*="/014-ice/0695"]{object-position:center 14%}
 .strip .still img[src*="/014-ice/0047"]{object-position:center 42%}
 @media(min-width:741px){#keyart[src*="014-ice"]{object-position:left center}}
@@ -224,6 +229,8 @@ nav a{font-size:14px;gap:5px;min-height:40px}
 #keyart[src*="020-gap"]{height:71vw;object-position:37% center}
 .feature:has(#keyart:is([src*="020-gap"],[src*="022-dipole"])) .intro{margin-top:-15px}
 #keyart[src*="014-ice"]{height:63vw;object-position:center;margin-top:55px;mask-image:linear-gradient(transparent,#000 10%,#000 85%,transparent)}
+#keyart[src*="016-exchange"]{height:57vw;object-position:64% center;margin-top:55px;mask-image:linear-gradient(transparent,#000 8%,#000 91%,transparent)}
+.feature:has(#keyart[src*="016-exchange"]) .intro{margin-top:-10px}
 .feature:has(#keyart[src*="014-ice"]) .intro{margin-top:-15px}
 #keyart[src*="017-eclipse"]{height:61vw;object-position:46% center;margin-top:55px;mask-image:linear-gradient(transparent,#000 12%,#000 73%,transparent)}
 .feature:has(#keyart[src*="017-eclipse"]) .intro{margin-top:-15px}

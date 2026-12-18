@@ -156,15 +156,15 @@ const films = [{
  id:'016-exchange',
  subject:"chemie",
  field:"kinetik",
- duration:"00:44",
- file:"exchange-v01-zh.mp4",
+ duration:"01:32",
+ file:"exchange-v02-zh.mp4", artVersion:6,
  poster:"cinema",
- stills:["0054","0227","0384","0688","1023"],
- at:[0,5,10,20,33],
+ stills:["0238","0798","1290","1911","2385"],
+ at:[0,20,37,55,76],
  labs:[["vSpace CC","R-D01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=R-D01"],["vSpace ZCode","CK-D03","https://familywangwang.github.io/vSpace_ZCode/#/kinetik/dynamisches-gleichgewicht"]],
- zh:{"title":["没人下车？"],"teaser":"两列车进站，乘客数却没变。听两个音，找出分子世界里的同一条线索。","shots":["夜班车","橙线","蓝线","听音","计数"],"question":"两种物质的浓度相等，就能断定反应已达到平衡吗？","topic":"动态平衡","labTitles":["化学平衡","动态平衡"]},
- en:{"title":["No one got off?"],"teaser":"Two trains, unchanged passenger counts. Listen for the same clue among molecules.","shots":["Night train","Orange line","Blue line","Two tones","Count"],"question":"Do equal concentrations imply equilibrium?","topic":"Dynamic equilibrium","labTitles":["Chemical equilibrium","Dynamic equilibrium"]},
- de:{"title":["Niemand ausgestiegen?"],"teaser":"Zwei Züge, gleich viele Fahrgäste wie zuvor. Bei Molekülen verraten zwei Töne mehr.","shots":["Nachtzug","Orange Linie","Blaue Linie","Zwei Töne","Zählen"],"question":"Bedeuten gleiche Konzentrationen schon Gleichgewicht?","topic":"Dynamisches Gleichgewicht","labTitles":["Chemisches Gleichgewicht","Dynamisches Gleichgewicht"]}
+ zh:{"title":["没人下车？"],"teaser":"科学夜就缺吉他手了。车门开了又关，门外还是两个人。你听见那两个音了吗？","shots":["等吉他手","回看 3 号门","两个音","速率光带","开场了"],"question":"让正、逆反应的速率常数不同，达到平衡时，哪两个量仍会相等？","topic":"动态平衡","labTitles":["化学平衡","动态平衡"]},
+ en:{"title":["No one got off?"],"teaser":"We’re still missing our guitarist for Science Night. Two people outside the train before the doors opened. Still two after. Did you hear those notes?","shots":["Waiting","Replay at door 3","Two notes","Reaction rates","Showtime"],"question":"If the forward and reverse rate constants differ, which two quantities are still equal at equilibrium?","topic":"Dynamic equilibrium","labTitles":["Chemical equilibrium","Dynamic equilibrium"]},
+ de:{"title":["Niemand ausgestiegen?"],"teaser":"Für die Wissenschaftsnacht fehlt uns noch der Gitarrist. Vor der Zugtür stehen zwei Leute, nach dem Schließen wieder zwei. Hast du die beiden Töne gehört?","shots":["Warten","Rückblick an Tür 3","Zwei Töne","Reaktionstempo","Auftritt"],"question":"Welche zwei Größen sind im Gleichgewicht gleich, auch wenn Hin- und Rückreaktion unterschiedliche Geschwindigkeitskonstanten haben?","topic":"Dynamisches Gleichgewicht","labTitles":["Chemisches Gleichgewicht","Dynamisches Gleichgewicht"]}
 },{
  id:'015-arc',
  subject:"mathe",
