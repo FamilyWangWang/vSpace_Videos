@@ -52,15 +52,16 @@ const films = [{
  id:'025-chain',
  subject:"chemie",
  field:"organik",
- duration:"00:44",
- file:"chain-v01-zh.mp4",
+ duration:"01:10",
+ file:"chain-v02-zh.mp4",
  poster:"cinema",
- stills:["0085","0209","0452","0720","1171"],
- at:[0,5,15,23,36],
+ artVersion:2,
+ stills:["0045","0267","0822","1440","1901"],
+ at:[0,4,18,30,58],
  labs:[["vSpace CC","C-D03","https://familywangwang.github.io/vSpace_CC/lesson.html?id=C-D03"],["vSpace ZCode","CW-D02","https://familywangwang.github.io/vSpace_ZCode/#/organik/radikalische-polymerisation"]],
- zh:{"title":["气泡里的秘密"],"teaser":"快递到了。拆开杯子之前，我想先看看气泡膜里藏着什么。","shots":["拆箱","气泡","四个分子","长链","回到快递箱"],"question":"若只看链中间的十个乙烯重复单元，共有多少个碳和氢原子？","topic":"聚乙烯与聚合","labTitles":["单体与聚合物","自由基聚合"]},
- en:{"title":["Inside the wrap"],"teaser":"Before unpacking the cup, take a closer look at its bubble wrap.","shots":["Delivery","Pop","Four molecules","Chain","Back to the box"],"question":"How many carbon and hydrogen atoms are in ten repeat units inside the chain?","topic":"Polyethylene","labTitles":["Monomers and polymers","Radical polymerization"]},
- de:{"title":["Das Geheimnis der Folie"],"teaser":"Die Tasse muss warten. Was steckt in der Luftpolsterfolie?","shots":["Paket","Plopp","Vier Moleküle","Kette","Zurück zum Paket"],"question":"Wie viele C- und H-Atome enthalten zehn Wiederholungseinheiten im Inneren der Kette?","topic":"Polyethylen","labTitles":["Monomere und Polymere","Radikalische Polymerisation"]}
+ zh:{"title":["气泡里的秘密"],"teaser":"杯子还没拆，我先按破了杯柄旁的一颗气泡。空气跑了，手指间还捏着什么？","shots":["拆箱","一声脆响","从乙烯开始","再数一次","揭开包装"],"question":"若只看链中间的十个乙烯重复单元，共有多少个碳和氢原子？","topic":"聚乙烯与聚合","labTitles":["单体与聚合物","自由基聚合"]},
+ en:{"title":["Inside the wrap"],"teaser":"I popped a bubble next to the handle before I unwrapped the mug. The air escaped. What’s still between my fingers?","shots":["Unboxing","One pop","Ethene","Count again","The reveal"],"question":"How many carbon and hydrogen atoms are in ten repeat units inside the chain?","topic":"Polyethylene","labTitles":["Monomers and polymers","Radical polymerization"]},
+ de:{"title":["Das Geheimnis der Folie"],"teaser":"Noch bevor ich die Tasse auspacke, lasse ich eine Luftblase am Henkel platzen. Die Luft ist weg. Was halte ich noch zwischen den Fingern?","shots":["Das Paket","Ein Knall","Ethen","Nachzählen","Auspacken"],"question":"Wie viele C- und H-Atome enthalten zehn Wiederholungseinheiten im Inneren der Kette?","topic":"Polyethylen","labTitles":["Monomere und Polymere","Radikalische Polymerisation"]}
 },{
  id:'024-sprint',
  subject:"mathe",
