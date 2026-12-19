@@ -322,28 +322,28 @@ zh:{"title":["穿过光环的瞬间"],"teaser":"水每穿过一个环，就响�
    topic:'Entfernung durch Schall',labTitles:['Das Echo','Echo und Echolot']
  }
 },{
- id:'007-ink',subject:'chemie',field:'stoffe',duration:'00:42',file:'ink-v01-zh.mp4',poster:'0932',
- stills:['0025','0310','0500','0700','0932'],at:[0,8,12,22,32],
+ id:'007-ink',subject:'chemie',field:'stoffe',duration:"01:00",file:'ink-v02-zh.mp4',poster:"cinema",artVersion:2,
+ stills:["0156","0402","0575","0961","1470"],at:[0,10,15,27,42],
  labs:[
    ['vSpace CC','T-C01','https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-C01'],
    ['vSpace ZCode','CS-B03','https://familywangwang.github.io/vSpace_ZCode/#/stoffe/papierchromatografie']
  ],
  zh:{
-   title:['黑墨水里藏了','几种颜色？'],teaser:'同一支笔画下两个黑点。换一种溶剂，跑在最前面的染料也会换吗？',
-   shots:['两个黑点','润湿滤纸','色带分离','谁跑在前面','量一量'],
-   question:'同样的滤纸，换一种溶剂，黄色染料还能跑得最远吗？',
+   title:['黑墨水里藏了','几种颜色？'],teaser:"同一支笔，同样的黑点。第一张滤纸上黄色走得最远。换一种溶剂，你猜它还能排第一吗？",
+   shots:["两枚黑点","先看左边","押一种颜色","纸纤维之间","量一量"],
+   question:"把黑墨水换成绿色墨水，再换一次溶剂。哪条色带离起点最远？",
    topic:'纸色谱',labTitles:['色谱法','纸色谱与萃取']
  },
  en:{
-   title:['How many colours','hide in black ink?'],teaser:'One pen, two dots. Will the same dye lead the race in two different solvents?',
-   shots:['Two dots','Wetting the paper','Colours separate','The leaders','Measure the bands'],
-   question:'Will the yellow dye still travel furthest if we change the solvent?',
+   title:['How many colours','hide in black ink?'],teaser:"One pen leaves two black dots. Yellow travels farthest on the first strip. Will it still lead when we change the solvent?",
+   shots:["Two ink dots","The first strip","Make a guess","Paper fibres","Measure"],
+   question:"Try green ink with both solvents. Which band travels farthest in each case?",
    topic:'Paper chromatography',labTitles:['Chromatography','Paper chromatography and extraction']
  },
  de:{
-   title:['Was steckt in','schwarzer Tinte?'],teaser:'Ein Stift, zwei Punkte. Liegt in beiden Lösungsmitteln derselbe Farbstoff vorn?',
-   shots:['Zwei Punkte','Nasses Papier','Farbtrennung','Wer führt?','Laufstrecken'],
-   question:'Wandert Gelb auch in einem anderen Lösungsmittel am weitesten?',
+   title:['Was steckt in','schwarzer Tinte?'],teaser:"Ein Stift, zwei schwarze Punkte. Auf dem ersten Streifen wandert Gelb am weitesten. Bleibt es mit einem anderen Lösungsmittel vorn?",
+   shots:["Zwei Punkte","Erster Streifen","Dein Tipp","Papierfasern","Nachmessen"],
+   question:"Probiere grüne Tinte mit beiden Lösungsmitteln aus. Welche Farbe kommt jeweils am weitesten?",
    topic:'Papierchromatografie',labTitles:['Chromatografie','Papierchromatografie und Extraktion']
  }
 },{
