@@ -401,4 +401,30 @@ small{font-size:12px}
 }
 .strip .still img[src*="/004-indicator/1092"]{object-fit:contain;height:161%;width:115%;object-position:center}
 .strip .still img[src*="/004-indicator/1630"]{object-fit:contain;height:159%;width:110%;object-position:center 55%}
+/* 006 • preserve the focal point in each chapter crop. */
+.posters .still img[src*="/006-doors/cinema.jpg"]{object-position:center 52%}
+.strip .still img[src*="/006-doors/0072"]{object-position:center 50%}
+.strip .still img[src*="/006-doors/0377"]{object-position:center 50%}
+.strip .still img[src*="/006-doors/0547"]{object-position:center 53%}
+.strip .still img[src*="/006-doors/0729"]{object-position:center 49%}
+.strip .still img[src*="/006-doors/1065"]{object-position:center 60%}
+@media(min-width:741px){
+ #keyart[src*="006-doors"]{width:65%;height:32.5vw;max-height:100%;margin-block:auto;left:auto;object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 17%,#000 85%,transparent),linear-gradient(90deg,transparent,#000 15%);mask-composite:intersect}
+}
+@media(min-width:741px) and (max-width:980px){#keyart[src*="006-doors"]{width:59%;height:29.5vw}}
+@media(max-width:740px){
+ #keyart[src*="006-doors"]{height:54vw;object-position:center;margin-top:55px;mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+ .feature:has(#keyart[src*="006-doors"]) .intro{margin-top:-6px}
+ .posters .still:has(img[src*="/006-doors/cinema"]) time{inset:5px auto auto 5px}
+}
+@media(min-width:741px){
+ #keyart[src*="006-doors"]{width:65%;height:32.5vw;max-height:100%;margin-block:auto;left:auto;object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 17%,#000 85%,transparent),linear-gradient(90deg,transparent,#000 15%);mask-composite:intersect}
+}
+@media(min-width:741px) and (max-width:980px){#keyart[src*="006-doors"]{width:59%;height:29.5vw}}
+@media(max-width:740px){
+ #keyart[src*="006-doors"]{height:54vw;object-position:center;margin-top:55px;mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+ .feature:has(#keyart[src*="006-doors"]) .intro{margin-top:-6px}
+ .posters .still:has(img[src*="/006-doors/cinema"]) time{inset:5px auto auto 5px}
+}
+.strip .still img[src*="/006-doors/1065"]{object-fit:contain;height:123%;width:115%;object-position:center}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

@@ -347,28 +347,28 @@ zh:{"title":["穿过光环的瞬间"],"teaser":"水每穿过一个环，就响�
    topic:'Papierchromatografie',labTitles:['Chromatografie','Papierchromatografie und Extraktion']
  }
 },{
- id:'006-doors',subject:'mathe',field:'stochastik',duration:'00:44',file:'doors-v01-zh.mp4',poster:'0880',
- stills:['0055','0355','0735','0880','1025'],at:[0,8,20,25,30],
+ id:'006-doors',subject:'mathe',field:'stochastik',duration:"00:54",file:'doors-v02-zh.mp4',poster:"cinema",artVersion:2,
+ stills:["0072","0377","0547","0729","1065"],at:[0,8,16,20,41],
  labs:[
    ['vSpace CC','P-C03','https://familywangwang.github.io/vSpace_CC/lesson.html?id=P-C03'],
    ['vSpace ZCode','ST-B04','https://familywangwang.github.io/vSpace_ZCode/#/stochastik/simulationen']
  ],
  zh:{
-   title:['最后两扇门，','换吗？'],teaser:'你锁定了 A。知道答案的系统打开一扇空门。改选另一扇，胜率会变吗？',
-   shots:['锁定初选','系统开门','藏在 A','藏在 B','藏在 C'],
-   question:'如果系统不知道能量芯的位置，随机开门碰巧开到空门，换门还有优势吗？',
+   title:['最后两扇门，','换吗？'],teaser:"你选了 A。系统知道能量芯在哪儿，特意打开一扇空门。最后两扇门，机会一样吗？",
+   shots:["先选 A","空门开了","换不换","三种藏法","数数金框"],
+   question:"如果芯在 A，系统也可以开 B。这会改变坚持和换门的胜负吗？",
    topic:'三门问题',labTitles:['三门问题','概率模拟与三门问题']
  },
  en:{
-   title:['Two doors left.','Switch?'],teaser:'You chose A. The system knows the answer and opens an empty door. Should you switch?',
-   shots:['Pick a door','The system acts','Behind A','Behind B','Behind C'],
-   question:'What if the system picked a door at random and just happened to reveal an empty bay?',
+   title:['Two doors left.','Switch?'],teaser:"You pick A. The system knows where the core is and opens an empty bay. Are the two remaining doors equally likely to hide it?",
+   shots:["Pick A","An empty bay","Stay or switch?","Three hiding spots","Count the hits"],
+   question:"If the core is in A, the system could open B instead of C. Would that change which strategy wins?",
    topic:'The Monty Hall problem',labTitles:['The Monty Hall problem','Probability simulations']
  },
  de:{
-   title:['Zwei Türen übrig.','Wechseln?'],teaser:'Du wählst A. Das System kennt die Lösung und öffnet eine leere Kammer. Lohnt sich der Wechsel?',
-   shots:['Erste Wahl','Eine Tür öffnet sich','Hinter A','Hinter B','Hinter C'],
-   question:'Was ändert sich, wenn das System zufällig eine leere Kammer öffnet, ohne die Lösung zu kennen?',
+   title:['Zwei Türen übrig.','Wechseln?'],teaser:"Du wählst A. Das System weiß, wo der Kern steckt, und öffnet eine leere Kammer. Sind beide übrigen Türen gleich wahrscheinlich?",
+   shots:["Wahl von A","Leere Kammer","Wechseln?","Drei Verstecke","Treffer zählen"],
+   question:"Der Kern liegt in A. Was ändert sich für die beiden Strategien, wenn das System B statt C öffnet?",
    topic:'Das Ziegenproblem',labTitles:['Das Ziegenproblem','Simulationen zum Zufall']
  }
 },{
