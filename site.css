@@ -454,4 +454,30 @@ small{font-size:12px}
 }
 .strip .still img[src*="/012-cone/0452"]{object-fit:contain;height:146%;width:115%;object-position:center}
 .strip .still img[src*="/012-cone/0060"]{object-fit:contain;height:139%;width:115%;object-position:center}
+/* 021 • preserve the focal point in each chapter crop. */
+.posters .still img[src*="/021-stage/cinema.jpg"]{object-position:center 52%}
+.strip .still img[src*="/021-stage/0075"]{object-position:center 49%}
+.strip .still img[src*="/021-stage/0353"]{object-position:center 50%}
+.strip .still img[src*="/021-stage/0506"]{object-position:center 50%}
+.strip .still img[src*="/021-stage/0741"]{object-position:center 50%}
+.strip .still img[src*="/021-stage/1248"]{object-position:center 50%}
+@media(min-width:741px){
+ #keyart[src*="021-stage"]{width:65%;height:32.5vw;max-height:100%;margin-block:auto;left:auto;object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 17%,#000 85%,transparent),linear-gradient(90deg,transparent,#000 15%);mask-composite:intersect}
+}
+@media(min-width:741px) and (max-width:980px){#keyart[src*="021-stage"]{width:59%;height:29.5vw}}
+@media(max-width:740px){
+ #keyart[src*="021-stage"]{height:54vw;object-position:center;margin-top:55px;mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+ .feature:has(#keyart[src*="021-stage"]) .intro{margin-top:-6px}
+ .posters .still:has(img[src*="/021-stage/cinema"]) time{inset:5px auto auto 5px}
+}
+@media(min-width:741px){
+ #keyart[src*="021-stage"]{width:65%;height:32.5vw;max-height:100%;margin-block:auto;left:auto;object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 17%,#000 85%,transparent),linear-gradient(90deg,transparent,#000 15%);mask-composite:intersect}
+}
+@media(min-width:741px) and (max-width:980px){#keyart[src*="021-stage"]{width:59%;height:29.5vw}}
+@media(max-width:740px){
+ #keyart[src*="021-stage"]{height:54vw;object-position:center;margin-top:55px;mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+ .feature:has(#keyart[src*="021-stage"]) .intro{margin-top:-6px}
+ .posters .still:has(img[src*="/021-stage/cinema"]) time{inset:5px auto auto 5px}
+}
+.strip .still img[src*="/021-stage/0353"],.strip .still img[src*="/021-stage/0741"]{object-fit:contain;height:190%;width:115%;object-position:center}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

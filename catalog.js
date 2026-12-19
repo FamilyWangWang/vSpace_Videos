@@ -106,15 +106,15 @@ const films = [{
  id:'021-stage',
  subject:"mathe",
  field:"groessen",
- duration:"00:44",
- file:"stage-v01-zh.mp4",
- poster:"cinema",
- stills:["0084","0211","0438","0774","1188"],
- at:[0,5,13,24,37],
+ duration:"01:02",
+ file:"stage-v02-zh.mp4",
+ poster:"cinema",artVersion:2,
+ stills:["0075","0353","0506","0741","1248"],
+ at:[0,9,13,22,35],
  labs:[["vSpace CC","I-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=I-C02"],["vSpace ZCode","GM-C01","https://familywangwang.github.io/vSpace_ZCode/#/groessen/kreisflaeche-sektoren"]],
- zh:{"title":["圆舞台，长走秀台"],"teaser":"演出临时改了。能把圆舞台铺成长台，一块地板都不多用吗？","shots":["后台","八块","交错排","两条边","走秀台"],"question":"半径加倍，新舞台要用几倍的地板？","topic":"圆的面积","labTitles":["圆面积公式","扇形重排"]},
- en:{"title":["Stage to runway"],"teaser":"Can a round stage become a runway without adding a single tile?","shots":["Backstage","Eight pieces","Alternating","Two edges","Runway"],"question":"How much flooring is needed if the radius doubles?","topic":"Area of a circle","labTitles":["Circle area","Rearranging sectors"]},
- de:{"title":["Bühne wird Laufsteg"],"teaser":"Wie wird die runde Bühne ohne zusätzliche Platten zum Laufsteg?","shots":["Backstage","Acht Teile","Anordnen","Zwei Kanten","Laufsteg"],"question":"Wie viel Boden braucht man bei doppeltem Radius?","topic":"Kreisfläche","labTitles":["Kreisfläche","Kreissektoren"]}
+ zh:{"title":["圆舞台，长走秀台"],"teaser":"开演前，圆舞台得改成长走秀台。跟住地板上的七颗金灯，看半径最后落在哪儿。","shots":["临时换台","一条半径","搬动灯带","两个半圆","八十块"],"question":"金灯排成的斜边和台面的竖直宽度，哪一个会随分块数改变？","topic":"圆的面积","labTitles":["圆面积公式","扇形重排"]},
+ en:{"title":["Stage to runway"],"teaser":"The show needs a runway. Follow seven golden lights as the crew rearranges a round stage. Where does its radius end up?","shots":["Change of plan","One radius","Moving the lights","Two semicircles","Eighty pieces"],"question":"As the number of pieces increases, which changes length, the gold strip or the vertical width of the runway?","topic":"Area of a circle","labTitles":["Circle area","Rearranging sectors"]},
+ de:{"title":["Bühne wird Laufsteg"],"teaser":"Kurz vor der Show wird die runde Bühne zum Laufsteg. Folge den sieben goldenen Lichtern. Wo landet der Radius?","shots":["Planänderung","Ein Radius","Leuchtspur","Zwei Halbkreise","Achtzig Teile"],"question":"Was verändert sich bei feinerer Teilung, die Länge der goldenen Leiste oder die senkrechte Breite der Bühne?","topic":"Kreisfläche","labTitles":["Kreisfläche","Kreissektoren"]}
 },{
  id:'020-gap',
  subject:"physik",
