@@ -66,15 +66,15 @@ const films = [{
  id:'024-sprint',
  subject:"mathe",
  field:"analysis",
- duration:"00:44",
- file:"sprint-v01-zh.mp4",
- poster:"cinema",
- stills:["0089","0240","0462","0745","1207"],
- at:[0,6,15,26,36],
+ duration:"01:02",
+ file:"sprint-v02-zh.mp4",
+ poster:"cinema",artVersion:2,
+ stills:["0072","0229","0504","0920","1495"],
+ at:[0,6,10,28,46],
  labs:[["vSpace CC","A-D01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=A-D01"],["vSpace ZCode","AN-D01","https://familywangwang.github.io/vSpace_ZCode/#/analysis/aenderungsraten"]],
- zh:{"title":["过线那一刻"],"teaser":"一张定格照，能告诉我赛车过线时有多快吗？","shots":["起跑","定格","路程曲线","缩短间隔","重放"],"question":"如果改用过线前的一小段时间，平均速度会从哪边逼近瞬时速度？","topic":"瞬时变化率","labTitles":["割线与切线","平均与瞬时变化率"]},
- en:{"title":["At the line"],"teaser":"How fast was the car at the exact moment it crossed the line?","shots":["Start","Freeze frame","Distance curve","Zoom in","Replay"],"question":"How would estimates from just before the crossing approach the speed?","topic":"Instantaneous speed","labTitles":["Secants and tangents","Rates of change"]},
- de:{"title":["Genau auf der Linie"],"teaser":"Wie schnell war der Wagen genau beim Überqueren der Linie?","shots":["Start","Standbild","Wegkurve","Zeitfenster","Wiederholung"],"question":"Wie nähert sich der Mittelwert vor der Überfahrt der Momentangeschwindigkeit?","topic":"Momentangeschwindigkeit","labTitles":["Sekante und Tangente","Änderungsraten"]}
+ zh:{"title":["过线那一刻"],"teaser":"车身中点对准白线，画面定格。手上只有时间和路程，怎么知道赛车那一刻有多快？","shots":["跟车","白线定格","找到白点","两点连线","逼近切线"],"question":"如果改用过线前的一小段时间，平均速度会从哪一侧接近过线速度？","topic":"瞬时变化率","labTitles":["割线与切线","平均与瞬时变化率"]},
+ en:{"title":["At the line"],"teaser":"Freeze the frame as the centre of the car crosses the line. How can two readings, time and distance, help us find its speed at that instant?","shots":["On track","Freeze frame","The white dot","Join the dots","The tangent"],"question":"If we used a short interval before the crossing, would the average approach the speed at the line from above or below?","topic":"Instantaneous speed","labTitles":["Secants and tangents","Rates of change"]},
+ de:{"title":["Genau auf der Linie"],"teaser":"Standbild beim Überqueren der Linie. Wie lässt sich aus Zeit und Strecke herausfinden, wie schnell der Wagen in diesem Augenblick war?","shots":["Auf der Strecke","Standbild","Der weiße Punkt","Die Sekante","Zur Tangente"],"question":"Wie nähert sich das Durchschnittstempo der Momentangeschwindigkeit, wenn du ein kurzes Intervall vor der Linie betrachtest?","topic":"Momentangeschwindigkeit","labTitles":["Sekante und Tangente","Änderungsraten"]}
 },{
  id:'023-coil',
  subject:"physik",
