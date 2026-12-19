@@ -397,28 +397,28 @@ zh:{"title":["穿过光环的瞬间"],"teaser":"水每穿过一个环，就响�
    topic:'Totalreflexion',labTitles:['Totalreflexion','Totalreflexion und Grenzwinkel']
  }
 },{
- id:'004-indicator',subject:'chemie',field:'saeuren',duration:'00:43',file:'indicator-v01-zh.mp4',poster:'0245',
- stills:['0144','0245','0495','0680','1050'],at:[0,5,11,19,30],
+ id:'004-indicator',subject:'chemie',field:'saeuren',duration:"01:04",file:'indicator-v02-zh.mp4',poster:"cinema",artVersion:2,
+ stills:["0242","0514","0728","1092","1630"],at:[0,11,19,29,49],
  labs:[
    ['vSpace CC','H-C01','https://familywangwang.github.io/vSpace_CC/lesson.html?id=H-C01'],
    ['vSpace ZCode','CB-C01','https://familywangwang.github.io/vSpace_ZCode/#/saeuren/saeuren-basen-alltag']
  ],
  zh:{
-   title:['同一滴，','三种颜色？'],teaser:'三滴液体同时落下，三支试管却显出不同的颜色。倒放镜头，追查滴液的来源。',
-   shots:['三滴待落','入水显色','倒放追踪','微距看扩散','对照色卡'],
-   question:'两份样品都显橙色，就能确定它们是同一种物质吗？',
+   title:['同一滴，','三种颜色？'],teaser:"三滴液体同时落下，管里却出现了三种颜色。把画面倒回去，看看它们到底来自哪一瓶。",
+   shots:["三滴落下","倒放追踪","橙色羽流","光去了哪儿","比色"],
+   question:"两份样品都让通用指示剂变成橙色。只凭这个现象，能认定它们是同一种物质吗？",
    topic:'通用指示剂与 pH',labTitles:['指示剂和 pH 值','日常生活中的酸和碱']
  },
  en:{
-   title:['Same liquid,','three colours?'],teaser:'Three drops fall together. Three colours bloom. Rewind to find out where the drops came from.',
-   shots:['Three drops','First colour','Trace the source','Diffusion up close','Read the chart'],
-   question:'If two samples turn orange, must they be the same substance?',
+   title:['Same liquid,','three colours?'],teaser:"Three drops fall together and three colours appear. Rewind to find where the drops came from, then follow the light through each sample.",
+   shots:["Three drops","Rewind","Orange plume","Light and dye","Compare"],
+   question:"Two samples turn the indicator orange. Is that enough to identify them as the same substance?",
    topic:'Universal indicator and pH',labTitles:['Indicators and pH','Everyday acids and bases']
  },
  de:{
-   title:['Eine Lösung,','drei Farben?'],teaser:'Drei Tropfen fallen gleichzeitig. Drei Farben erscheinen. Spule zurück und finde heraus, woher die Tropfen kommen.',
-   shots:['Drei Tropfen','Farbumschlag','Rückblick','Diffusion im Detail','Farbskala'],
-   question:'Zwei Proben färben sich orange. Enthalten sie denselben Stoff?',
+   title:['Eine Lösung,','drei Farben?'],teaser:"Drei Tropfen fallen gleichzeitig. Drei Farben erscheinen. Spule zurück und finde heraus, aus welcher Flasche die Tropfen kommen.",
+   shots:["Drei Tropfen","Rücklauf","Orange Spur","Licht und Farbe","Farbvergleich"],
+   question:"Zwei Proben färben den Indikator orange. Reicht das, um in beiden denselben Stoff zu erkennen?",
    topic:'Universalindikator und pH-Wert',labTitles:['Indikatoren und pH-Wert','Säuren und Basen im Alltag']
  }
 },{
