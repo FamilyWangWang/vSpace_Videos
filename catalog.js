@@ -223,15 +223,15 @@ zh:{"title":["穿过光环的瞬间"],"teaser":"水每穿过一个环，就响�
  id:'012-cone',
  subject:"mathe",
  field:"koerper",
- duration:"00:46",
- file:"cone-v01-zh.mp4",
- poster:"0050",
- stills:["0050","0210","0312","0498","0668"],
- at:[0,6,9,16,21],
+ duration:"00:48",
+ file:"cone-v02-zh.mp4",
+ poster:"cinema",artVersion:2,
+ stills:["0060","0234","0329","0452","0684"],
+ at:[0,6,9,12,21],
  labs:[["vSpace CC","G-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-C02"],["vSpace ZCode","KO-C01","https://familywangwang.github.io/vSpace_ZCode/#/koerper/pyramide-kegel"]],
- zh:{"title":["半箱水？"],"teaser":"飞艇的水位只用三秒就升到一半。还要多久才能出发？","shots":["云海上空","开阀","金线","切开水箱","重新计时"],"question":"如果水位只有总高度的三分之一，水量占满箱的多少？","topic":"相似圆锥的体积","labTitles":["圆锥体积","棱锥与圆锥"]},
- en:{"title":["Half a tank?"],"teaser":"Three seconds to reach the halfway mark. How long until the airship can depart?","shots":["Above the clouds","Valve open","Gold line","Cross section","Clock restarted"],"question":"What fraction is full at one third of the height?","topic":"Similar cones","labTitles":["Cone volume","Pyramids and cones"]},
- de:{"title":["Halb voll?"],"teaser":"Drei Sekunden bis zur halben Höhe. Wann kann das Luftschiff starten?","shots":["Über den Wolken","Ventil auf","Goldene Linie","Querschnitt","Weiter geht’s"],"question":"Welcher Volumenanteil ist bei einem Drittel der Höhe erreicht?","topic":"Ähnliche Kegel","labTitles":["Kegelvolumen","Pyramiden und Kegel"]}
+ zh:{"title":["半箱水？"],"teaser":"三秒就到了半高金线。再接三秒，飞艇就能带着满箱水出发吗？","shots":["云海飞艇","开始进水","停在金线","剖开水箱","接着计时"],"question":"水位到总高度的三分之一时，进水表上会显示几秒？","topic":"相似圆锥的体积","labTitles":["圆锥体积","棱锥与圆锥"]},
+ en:{"title":["Half a tank?"],"teaser":"Three seconds to reach the halfway mark. Will another three fill the tank and send the airship on its way?","shots":["Above the clouds","Water flows","At the gold ring","A smaller cone","Clock resumes"],"question":"What time will the meter show when the water reaches a third of the height?","topic":"Similar cones","labTitles":["Cone volume","Pyramids and cones"]},
+ de:{"title":["Halb voll?"],"teaser":"Nach drei Sekunden steht das Wasser auf halber Höhe. Kann das Luftschiff nach weiteren drei Sekunden mit vollem Tank starten?","shots":["Über den Wolken","Ventil auf","Am Goldring","Der kleine Kegel","Die Uhr läuft weiter"],"question":"Welche Zeit zeigt die Uhr bei einem Drittel der Füllhöhe an?","topic":"Ähnliche Kegel","labTitles":["Kegelvolumen","Pyramiden und Kegel"]}
 },{
  id:'011-wave',
  subject:"physik",
