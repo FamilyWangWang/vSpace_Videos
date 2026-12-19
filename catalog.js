@@ -372,28 +372,28 @@ zh:{"title":["穿过光环的瞬间"],"teaser":"水每穿过一个环，就响�
    topic:'Das Ziegenproblem',labTitles:['Das Ziegenproblem','Simulationen zum Zufall']
  }
 },{
- id:'005-prism',subject:'physik',field:'optik',duration:'00:42',file:'prism-v01-zh.mp4',poster:'0307',
- stills:['0019','0307','0542','0765','1055'],at:[0,8,17,25,34],
+ id:'005-prism',subject:'physik',field:'optik',duration:"01:20",file:'prism-v02-zh.mp4',poster:"cinema",artVersion:2,
+ stills:["0072","0680","1200","1710","2188"],at:[0,13,24,55,64],
  labs:[
    ['vSpace CC','O-B05','https://familywangwang.github.io/vSpace_CC/lesson.html?id=O-B05'],
    ['vSpace ZCode','OP-B08','https://familywangwang.github.io/vSpace_ZCode/#/optik/totalreflexion']
  ],
  zh:{
-   title:['光去哪儿了？'],teaser:'只转一度，上半圈的光点就消失了。看看光学台的另一侧。',
-   shots:['消失的光点','两条光路','逼近临界角','全反射','反向转动'],
-   question:'把有机玻璃换成水，射向空气时的临界角会怎样变？',
+   title:['光去哪儿了？'],teaser:"水下相机对准岸上的 5 号牌。镜头还朝着水面，怎么拍到了池底的橙色灯环？",
+   shots:["水下取景","追踪橙光","只转一度","换成水","找回号码牌"],
+   question:"把入射角固定在 45°，分别让光从水和有机玻璃射向空气。哪一次还有光透出？",
    topic:'全反射',labTitles:['全反射','全反射与临界角']
  },
  en:{
-   title:['Where did','the light go?'],teaser:'One more degree and the upper spot disappears. Watch the other side of the optical bench.',
-   shots:['Vanishing spot','Two rays','Critical angle','Total reflection','Turn back'],
-   question:'How does the critical angle change if light enters air from water instead of acrylic?',
+   title:['Where did','the light go?'],teaser:"I aim my underwater camera at the number 5 above the pool. Why can I see the orange ring on the bottom when I’m still looking up?",
+   shots:["Underwater","Follow the light","One degree","Try water","Back to 5"],
+   question:"Set the angle of incidence to 45°. When does light still pass into the air, from water or from acrylic?",
    topic:'Total internal reflection',labTitles:['Total internal reflection','The critical angle']
  },
  de:{
-   title:['Wo bleibt','das Licht?'],teaser:'Ein Grad mehr und der obere Lichtpunkt verschwindet. Schau auf die andere Seite.',
-   shots:['Der Lichtpunkt','Zwei Strahlen','Grenzwinkel','Totalreflexion','Zurückdrehen'],
-   question:'Wie ändert sich der Grenzwinkel zur Luft, wenn Wasser das Plexiglas ersetzt?',
+   title:['Wo bleibt','das Licht?'],teaser:"Unter Wasser richte ich die Kamera auf die 5 am Beckenrand. Wie kommt der orange Leuchtring vom Boden ins Bild, obwohl ich nach oben schaue?",
+   shots:["Unter Wasser","Dem Licht nach","Ein Grad mehr","Mit Wasser","Zurück zur 5"],
+   question:"Stell den Einfallswinkel auf 45°. Aus welchem Stoff gelangt noch Licht in die Luft, aus Wasser oder aus Plexiglas?",
    topic:'Totalreflexion',labTitles:['Totalreflexion','Totalreflexion und Grenzwinkel']
  }
 },{

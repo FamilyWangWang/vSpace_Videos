@@ -347,4 +347,22 @@ small{font-size:12px}
  .feature:has(#keyart[src*="025-chain"]) .intro{margin-top:-6px}
  .posters .still:has(img[src*="/025-chain/cinema"]) time{inset:5px auto auto 5px}
 }
+/* 005 • preserve the focal point in each chapter crop. */
+.posters .still img[src*="/005-prism/cinema.jpg"]{object-position:center 52%}
+.strip .still img[src*="/005-prism/0072"]{object-position:center 50%}
+.strip .still img[src*="/005-prism/0680"]{object-position:center 46%}
+.strip .still img[src*="/005-prism/1200"]{object-position:center 50%}
+.strip .still img[src*="/005-prism/1710"]{object-position:center 50%}
+.strip .still img[src*="/005-prism/2188"]{object-position:center 46%}
+@media(min-width:741px){
+ #keyart[src*="005-prism"]{width:65%;height:32.5vw;max-height:100%;margin-block:auto;left:auto;object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 17%,#000 85%,transparent),linear-gradient(90deg,transparent,#000 15%);mask-composite:intersect}
+}
+@media(min-width:741px) and (max-width:980px){#keyart[src*="005-prism"]{width:59%;height:29.5vw}}
+@media(max-width:740px){
+ #keyart[src*="005-prism"]{height:54vw;object-position:center;margin-top:55px;mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+ .feature:has(#keyart[src*="005-prism"]) .intro{margin-top:-6px}
+ .posters .still:has(img[src*="/005-prism/cinema"]) time{inset:5px auto auto 5px}
+}
+.strip .still:has(img[src*="/005-prism/0680"]) time,.strip .still:has(img[src*="/005-prism/2188"]) time{left:auto;right:5px;bottom:4px}
+.strip .still img[src*="/005-prism/1200"],.strip .still img[src*="/005-prism/1710"]{object-fit:contain;height:170%;width:125%;mask-image:none}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
