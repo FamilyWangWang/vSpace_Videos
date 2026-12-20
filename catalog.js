@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'037-zinc',
+ subject:"chemie",
+ field:"elektrochemie",
+ duration:"01:26",
+ file:"zinc-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0095","0472","1161","1584","2281"],
+ at:[0,11,21,41,69],
+ labs:[["vSpace ZCode","CE-D03","https://familywangwang.github.io/vSpace_ZCode/#/elektrochemie/korrosion"],["vSpace CC","Z-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=Z-C02"],["vSpace CC","Z-C01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=Z-C01"]],
+ zh:{"title":["码头上那块","失踪的金属"],"teaser":"对准同一颗螺栓，旧照片里的一整块锌只剩薄边。为什么紧挨着的钢桩还看得清刻号？","shots":["潜灯扫过七号桩","倒放旧记录","只差一片垫片","沿金属追电子","圈出要换的锌"],"question":"在锌与钢之间垫一片绝缘材料，还能靠这块锌保护钢吗？","topic":"腐蚀与牺牲阳极","labTitles":["腐蚀与防腐","金属的氧化还原顺序","氧化还原反应：电子的转移"]},
+ de:{"title":["Das verschwundene","Metall am Kai"],"teaser":"Am selben Bolzen hängt nur noch ein schmaler Rest Zink. Warum ist die Nummer am Stahlpfahl noch so gut zu lesen?","shots":["Tauchgang zu K7","Im Rücklauf","Eine Trennschicht","Weg der Elektronen","Zink markieren"],"question":"Kann das Zink den Stahl auch schützen, wenn die Metallverbindung unterbrochen ist?","topic":"Korrosion und Opferanode","labTitles":["Korrosion und Korrosionsschutz","Die Redoxreihe der Metalle","Redoxreaktionen: Elektronen wandern"]},
+ en:{"title":["The missing metal","at the pier"],"teaser":"The bolt is still there, but the zinc block is almost gone. How come the number on the steel piling is still easy to read?","shots":["Diving to K7","Old footage","One insulating pad","Tracing electrons","Marking the zinc"],"question":"Can the zinc still protect the steel if a pad interrupts their electrical connection?","topic":"Corrosion and sacrificial anodes","labTitles":["Corrosion and protection","The redox series of metals","Redox reactions and electron transfer"]}
+},{
+ id:'036-median',
+ subject:"mathe",
+ field:"stochastik",
+ duration:"01:18",
+ file:"median-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0191","0386","0919","1263","1791"],
+ at:[0,9,23,36,55],
+ labs:[["vSpace CC","P-B07","https://familywangwang.github.io/vSpace_CC/lesson.html?id=P-B07"],["vSpace ZCode","ME-B09","https://familywangwang.github.io/vSpace_ZCode/#/mechanik/hebelgesetz"]],
+ zh:{"title":["没快一秒，","怎么就领先了？"],"teaser":"三号机仍用 14 秒，却亮起了快于平均的灯。剪辑师从一张计时纸上找到了线索。","shots":["三号机的用时","错记的数字","五枚等重盘","推远五号盘","谁在正中间"],"question":"如果五号机再多用 5 秒，这组的平均用时和中位数各会怎样？","topic":"平均数与中位数","labTitles":["跷跷板上的平均数和中位数","杠杆原理"]},
+ de:{"title":["Plötzlich schneller","als der Schnitt?"],"teaser":"Rechner 3 braucht immer noch 14 Sekunden. Warum ist er jetzt schneller als der Durchschnitt? Der Ausdruck liefert den ersten Hinweis.","shots":["Rechner drei","Ein Tippfehler","Fünf Laufwerke","Mehr Abstand","Die Mitte"],"question":"Was passiert mit Mittelwert und Median, wenn Rechner 5 weitere fünf Sekunden braucht?","topic":"Mittelwert und Median","labTitles":["Mittelwert und Median auf der Wippe","Das Hebelgesetz"]},
+ en:{"title":["Suddenly faster","than average?"],"teaser":"Computer 3 still takes 14 seconds. Why is it suddenly faster than average? The editor finds a clue on a printout.","shots":["Computer 3","The typo","Five equal weights","A longer arm","The middle time"],"question":"If computer 5 takes another five seconds, how do the mean and median change?","topic":"Mean and median","labTitles":["Mean and median on a seesaw","The law of the lever"]}
+},{
+ id:'035-blackout',
+ subject:"physik",
+ field:"elektrizitaet",
+ duration:"01:18",
+ file:"blackout-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0120","0296","0816","1288","2107"],
+ at:[0,9,21,35,54],
+ labs:[["vSpace CC","E-B03","https://familywangwang.github.io/vSpace_CC/lesson.html?id=E-B03"],["vSpace ZCode","EM-B03","https://familywangwang.github.io/vSpace_ZCode/#/elektrizitaet/stromstaerke"]],
+ zh:{"title":["只许熄","一盏灯"],"teaser":"夜车进站，只该熄掉红框里的灯。换了一颗新灯，怎么还是整排都黑了？","shots":["夜车进站","换一颗灯","追到背面","重接三条路","只断中间"],"question":"把开关移到三路分开之前，按下去会有几盏灯熄灭？","topic":"串联与并联","labTitles":["串联与并联","电流"]},
+ de:{"title":["Nur ein Licht","soll ausgehen"],"teaser":"Der Nachtzug fährt ein. Nur das rote Fenster soll dunkel werden. Warum geht trotz neuer Lampe die ganze Reihe aus?","shots":["Der Nachtzug","Lampentausch","Die Rückseite","Drei Wege","Nur die Mitte"],"question":"Welche Lampen gehen aus, wenn der Schalter vor der Verzweigung sitzt?","topic":"Reihe und Parallelschaltung","labTitles":["Reihen- und Parallelschaltung","Die Stromstärke"]},
+ en:{"title":["Just one light","should go out"],"teaser":"The night train pulls in. Only the red window should go dark. Why does the whole row go out even after a bulb swap?","shots":["The night train","A new bulb","Behind the set","Three paths","The middle switch"],"question":"How many lights go out if the switch sits before the wires branch?","topic":"Series and parallel circuits","labTitles":["Series and parallel circuits","Electric current"]}
+},{
  id:'034-lines',
  subject:"chemie",
  field:"stoffe",

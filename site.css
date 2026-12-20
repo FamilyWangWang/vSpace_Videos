@@ -568,7 +568,18 @@ small{font-size:12px}
  .posters .still:has(img[src*="/032-thaw/cinema"]) time{inset:5px auto auto 5px}
 }
 @media (min-width:741px) and (max-width:1100px){
- .feature:has(#keyart:is([src*="032-thaw"],[src*="033-wheel"],[src*="034-lines"]))::before{
+ .feature:has(#keyart:is([src*="032-thaw"],[src*="033-wheel"],[src*="034-lines"],[src*="035-blackout"],[src*="036-median"],[src*="037-zinc"]))::before{
   background:linear-gradient(to top,var(--ink),transparent 25%,transparent 77%,#030916cf),linear-gradient(90deg,#050b16 2%,#070f20ef 20%,#071021b8 45%,transparent 69%)
  }
+}
+
+@media (max-width:740px){
+ .feature:has(#keyart:is([src*="035-blackout"],[src*="036-median"],[src*="037-zinc"])) h1 span{display:block}
+ #keyart:is([src*="035-blackout"],[src*="036-median"],[src*="037-zinc"]){object-position:72% center}
+ #keyart[src*="036-median"]{height:min(91vw,380px);margin-top:48px;mask-image:linear-gradient(transparent,#000 9%,#000 84%,transparent)}
+ .feature:has(#keyart[src*="036-median"])::before{background:linear-gradient(180deg,#040911c9,transparent 14%)}
+ .feature:has(#keyart[src*="036-median"]) .intro{margin-top:-8px}
+ #spotlight:has(#panorama:is([src*="035-blackout"],[src*="036-median"],[src*="037-zinc"])) .summary{max-width:53%}
+ #spotlight:has(#panorama:is([src*="035-blackout"],[src*="036-median"],[src*="037-zinc"])) #highlight-title{font-size:clamp(18px,5.1vw,30px)}
+ .posters .still:has(img:is([src*="035-blackout"],[src*="036-median"],[src*="037-zinc"])) time{inset:5px auto auto 5px}
 }
