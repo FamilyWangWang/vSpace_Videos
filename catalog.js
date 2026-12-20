@@ -36,6 +36,32 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'027-stagger',
+ subject:"mathe",
+ field:"groessen",
+ duration:"01:10",
+ file:"stagger-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0052","0390","0630","1219","1945"],
+ at:[0,7,20,30,48],
+ labs:[["vSpace ZCode","GM-B02","https://familywangwang.github.io/vSpace_ZCode/#/groessen/kreiszahl-pi"],["vSpace CC","G-B19","https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-B19"]],
+ zh:{"title":["谁把起跑线","画歪了？"],"teaser":"夜跑前，我把两条起跑线挪到同一排。两辆同速小车跑完一圈，终点相机却没拍到它们并排。","shots":["两条白线","同速试跑","轮子当尺","拆开两圈","还原起点"],"question":"如果只跑一个弯，外道的起点该往前移多远？","topic":"弧长与起跑线前伸","labTitles":["圆周率 π：周长与直径","跑道上的前伸距离"]},
+ en:{"title":["Who moved ","the start line?"],"teaser":"I lined up the starts for the night race. Two cars drove at the same speed. Why did only one reach the finish in time?","shots":["Out of line","Same speed","Measuring wheel","Unroll the laps","Restore the stagger"],"question":"How far should the outer car start ahead for a race with just one bend?","topic":"Arc length and staggered starts","labTitles":["Pi, circumference and diameter","Staggered starts on a running track"]},
+ de:{"title":["Wer hat die Startlinie ","verschoben?"],"teaser":"Vor dem Nachtlauf lege ich beide Starts auf eine Höhe. Beide Wagen fahren gleich schnell. Warum kommt einer später an?","shots":["Zwei Linien","Probefahrt","Das Messrad","Zwei Runden auslegen","Start mit Vorgabe"],"question":"Wie weit vorn sollte der äußere Wagen bei nur einer Kurve starten?","topic":"Bogenlänge und Vorgabe","labTitles":["Kreiszahl π, Umfang und Durchmesser","Die Vorgabe auf der Laufbahn"]}
+},{
+ id:'026-beats',
+ subject:"physik",
+ field:"schwingungen",
+ duration:"01:06",
+ file:"beats-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0046","0543","0684","1355","1830"],
+ at:[0,9,25,37,55],
+ labs:[["vSpace ZCode","SW-B01","https://familywangwang.github.io/vSpace_ZCode/#/schwingungen/tonhoehe"],["vSpace CC","S-D03","https://familywangwang.github.io/vSpace_CC/lesson.html?id=S-D03"],["vSpace CC","S-D10","https://familywangwang.github.io/vSpace_CC/lesson.html?id=S-D10"]],
+ zh:{"title":["鼓手没来，","谁在打拍子？"],"teaser":"空场试音。鼓轨已经静音，摄影师的鞋尖却还跟着一阵忽强忽弱的声音。","shots":["空着的鼓凳","逐路独听","追回半秒","拧低一格","找回入场拍"],"question":"如果把第二路从 442 Hz 调到 438 Hz，在哪一刻拍会消失？最后每秒又有几拍？","topic":"两个近频音的拍","labTitles":["音调与频率","波的叠加与驻波","拍：当两个音几乎相同时"]},
+ en:{"title":["No drummer, ","so who keeps time?"],"teaser":"The drum track is muted at soundcheck. The photographer’s foot still taps along to a swelling note.","shots":["The empty stool","Solo each track","Half a second","One step down","A cue for the band"],"question":"Turn the second tone from 442 Hz down to 438 Hz. Where do the beats stop, and how fast do they return?","topic":"Acoustic beats","labTitles":["Pitch and frequency","Superposition and standing waves","Beats between two similar tones"]},
+ de:{"title":["Kein Schlagzeuger. ","Wer gibt den Takt an?"],"teaser":"Die Schlagzeugspur ist stumm. Beim Soundcheck wippt der Fuß des Fotografen trotzdem im Takt.","shots":["Der leere Hocker","Spuren einzeln hören","Eine halbe Sekunde","Ein Schritt tiefer","Einsatz für die Band"],"question":"Du senkst den zweiten Ton von 442 Hz auf 438 Hz. Wann verschwindet die Schwebung? Wie schnell ist sie am Ende?","topic":"Schwebung","labTitles":["Tonhöhe und Frequenz","Überlagerung und stehende Wellen","Schwebung bei fast gleichen Tönen"]}
+},{
  id:'028-flakes',
  subject:"chemie",
  field:"stoffe",

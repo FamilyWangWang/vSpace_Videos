@@ -498,3 +498,19 @@ small{font-size:12px}
 }
 .strip .still img:is([src*="/024-sprint/0504"],[src*="/024-sprint/0920"],[src*="/024-sprint/1495"]){object-fit:contain;height:161%;width:115%;object-position:center}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+@media (max-width:740px){
+ .feature:has(#keyart[src*="027-stagger"]) h1 span{display:block}
+ #keyart[src*="027-stagger"]{object-position:72% center}
+ #spotlight:has(#panorama[src*="027-stagger"]) .summary{max-width:53%}
+ #spotlight:has(#panorama[src*="027-stagger"]) #highlight-title{font-size:clamp(18px,5.1vw,30px)}
+ .posters .still:has(img[src*="/027-stagger/cinema"]) time{inset:5px auto auto 5px}
+}
+
+@media (max-width:740px){
+ .feature:has(#keyart[src*="026-beats"]) h1 span{display:block}
+ #keyart[src*="026-beats"]{object-position:72% center}
+ #spotlight:has(#panorama[src*="026-beats"]) .summary{max-width:53%}
+ #spotlight:has(#panorama[src*="026-beats"]) #highlight-title{font-size:clamp(18px,5.1vw,30px)}
+ .posters .still:has(img[src*="/026-beats/cinema"]) time{inset:5px auto auto 5px}
+}
