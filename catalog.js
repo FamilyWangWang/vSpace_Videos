@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'031-pocket',
+ subject:"chemie",
+ field:"reaktionen",
+ duration:"01:12",
+ file:"pocket-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0087","0400","0843","1373","1992"],
+ at:[0,10,20,34,52],
+ labs:[["vSpace CC","R-C11","https://familywangwang.github.io/vSpace_CC/lesson.html?id=R-C11"],["vSpace ZCode","CR-B02","https://familywangwang.github.io/vSpace_ZCode/#/reaktionen/massenerhaltung"]],
+ zh:{"title":["暖手包","多出来的重量"],"teaser":"同一只暖手包，两条记录。一个读数增加，另一个纹丝不动。","shots":["两份称量记录","热像里的暖斑","只看橙色缝线","倒回去称整舱","那份氧去了哪里"],"question":"如果把舱里的空气也放上秤，哪些东西穿过了称量范围的外边界？","topic":"铁的氧化与质量守恒","labTitles":["暖手包与铁的氧化放热","质量守恒定律"]},
+ de:{"title":["Mehr Gewicht","im Handwärmer"],"teaser":"Zwei Aufzeichnungen vom selben Handwärmer. Ein Messwert steigt, der andere bleibt gleich.","shots":["Zwei Messwerte","Das Wärmebild","Die orange Naht","Die ganze Kammer","Wo ist der Sauerstoff?"],"question":"Was überquert die Systemgrenze, wenn die Luft in der Kammer mitgewogen wird?","topic":"Oxidation und Massenerhaltung","labTitles":["Wärme aus rostendem Eisen","Gesetz der Massenerhaltung"]},
+ en:{"title":["The extra weight","in a hand warmer"],"teaser":"Two readings for the same hand warmer. One rises. The other never moves.","shots":["Two records","A thermal image","The orange seam","Weigh the chamber","Where the oxygen went"],"question":"If the air inside the chamber is on the scale too, what crosses the outer boundary?","topic":"Iron oxidation and mass conservation","labTitles":["Heat from rusting iron","Conservation of mass"]}
+},{
+ id:'030-pinhole',
+ subject:"mathe",
+ field:"pythagoras",
+ duration:"01:08",
+ file:"pinhole-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0159","0435","0929","1331","1944"],
+ at:[0,12,22,36,53],
+ labs:[["vSpace CC","O-B09","https://familywangwang.github.io/vSpace_CC/lesson.html?id=O-B09"],["vSpace ZCode","PY-B01","https://familywangwang.github.io/vSpace_ZCode/#/pythagoras/zentrische-streckung"]],
+ zh:{"title":["把整栋楼","装进暗箱"],"teaser":"楼顶的双闪灯被裁掉了。暗箱不能后退，纸该往哪边推？","shots":["少了两盏灯","连招牌也不见了","两束光穿过一个孔","推近一半","把照片转正"],"question":"如果纸再矮一点，该把纸推向小孔，还是拉远？","topic":"小孔成像与位似","labTitles":["小孔照相机","位似（中心缩放）"]},
+ en:{"title":["Fit a tower","in a box"],"teaser":"The rooftop beacon is missing. The camera has to stay put. Which way should the screen move?","shots":["Two missing lights","The sign slips out","Two rays, one hole","Half the distance","Turn the print upright"],"question":"With a shorter sheet, would you move it closer to the hole or farther away?","topic":"Pinhole projection and dilation","labTitles":["Pinhole camera","Dilation from a centre"]},
+ de:{"title":["Ein Turm","im Kasten"],"teaser":"Das Blinklicht auf dem Dach fehlt. Die Kamera steht fest. Wohin muss der Schirm?","shots":["Zwei Lichter fehlen","Auch das Schild fehlt","Zwei Strahlen, ein Loch","Der halbe Abstand","Das Foto umdrehen"],"question":"Muss ein niedrigeres Blatt näher ans Loch oder weiter weg?","topic":"Lochkamera und zentrische Streckung","labTitles":["Lochkamera","Zentrische Streckung"]}
+},{
+ id:'029-delay',
+ subject:"physik",
+ field:"astronomie",
+ duration:"01:12",
+ file:"delay-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0057","0438","0639","1098","1999"],
+ at:[0,10,19,32,55],
+ labs:[["vSpace CC","U-C04","https://familywangwang.github.io/vSpace_CC/lesson.html?id=U-C04"],["vSpace ZCode","ME-B01","https://familywangwang.github.io/vSpace_ZCode/#/mechanik/geschwindigkeit"]],
+ zh:{"title":["火星为什么","拍了两张？"],"teaser":"模拟值班，我只想拍一张。收件箱里两张照片的岩石一模一样，尘卷风却换了地方。","shots":["两张照片","我按了什么","还在路上","照片要回来","只按一次"],"question":"地火距离加倍，第一张要等多久？两张照片到达的间隔会变吗？","topic":"地火通信与光行时","labTitles":["与火星通信：光也需要时间","速度"]},
+ en:{"title":["Why did Mars ","take two pictures?"],"teaser":"I wanted one picture from the rover. The rocks in my two images match, but the dust devil has moved.","shots":["Two pictures","The retry key","Still in flight","Journey back","Press once"],"question":"If the distance doubles, when does the first picture arrive? How far apart are the two arrivals?","topic":"Radio delay to Mars","labTitles":["Radio signals to Mars","Speed"]},
+ de:{"title":["Warum macht der Rover ","zwei Fotos?"],"teaser":"Ein Foto war geplant. Die Felsen auf den zwei Bildern sind dieselben. Aber der Staubteufel ist weitergezogen.","shots":["Zwei Fotos","Erneut senden","Noch unterwegs","Der Rückweg","Einmal drücken"],"question":"Was ändert sich bei doppelter Entfernung an der Wartezeit und am Abstand zwischen den Bildern?","topic":"Signallaufzeit zum Mars","labTitles":["Funkkontakt zum Mars","Geschwindigkeit"]}
+},{
  id:'027-stagger',
  subject:"mathe",
  field:"groessen",

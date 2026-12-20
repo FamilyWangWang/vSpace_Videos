@@ -514,3 +514,32 @@ small{font-size:12px}
  #spotlight:has(#panorama[src*="026-beats"]) #highlight-title{font-size:clamp(18px,5.1vw,30px)}
  .posters .still:has(img[src*="/026-beats/cinema"]) time{inset:5px auto auto 5px}
 }
+
+@media (max-width:740px){
+ .feature:has(#keyart[src*="031-pocket"]) h1 span{display:block}
+ #keyart[src*="031-pocket"]{object-position:72% center}
+ #spotlight:has(#panorama[src*="031-pocket"]) .summary{max-width:53%}
+ #spotlight:has(#panorama[src*="031-pocket"]) #highlight-title{font-size:clamp(18px,5.1vw,30px)}
+ .posters .still:has(img[src*="/031-pocket/cinema"]) time{inset:5px auto auto 5px}
+}
+
+@media (max-width:740px){
+ .feature:has(#keyart[src*="030-pinhole"]) h1 span{display:block}
+ #keyart[src*="030-pinhole"]{object-position:72% center}
+ #spotlight:has(#panorama[src*="030-pinhole"]) .summary{max-width:53%}
+ #spotlight:has(#panorama[src*="030-pinhole"]) #highlight-title{font-size:clamp(18px,5.1vw,30px)}
+ .posters .still:has(img[src*="/030-pinhole/cinema"]) time{inset:5px auto auto 5px}
+}
+
+@media (max-width:740px){
+ .feature:has(#keyart[src*="029-delay"]) h1 span{display:block}
+ #keyart[src*="029-delay"]{object-position:72% center}
+ #spotlight:has(#panorama[src*="029-delay"]) .summary{max-width:53%}
+ #spotlight:has(#panorama[src*="029-delay"]) #highlight-title{font-size:clamp(18px,5.1vw,30px)}
+ .posters .still:has(img[src*="/029-delay/cinema"]) time{inset:5px auto auto 5px}
+}
+@media (min-width:741px) and (max-width:1100px){
+ .feature:has(#keyart:is([src*="029-delay"],[src*="030-pinhole"],[src*="031-pocket"]))::before{
+  background:linear-gradient(to top,var(--ink),transparent 25%,transparent 77%,#030916cf),linear-gradient(90deg,#050b16 2%,#070f20ef 20%,#071021b8 45%,transparent 69%)
+ }
+}
