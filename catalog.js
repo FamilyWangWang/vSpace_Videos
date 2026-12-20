@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'034-lines',
+ subject:"chemie",
+ field:"stoffe",
+ duration:"01:16",
+ file:"lines-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0080","0550","0744","1466","1875"],
+ at:[0,9,24,42,56],
+ labs:[["vSpace ZCode","OP-B12","https://familywangwang.github.io/vSpace_ZCode/#/optik/farben"],["vSpace CC","T-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-C02"]],
+ zh:{"title":["两盏黄灯，","哪盏藏着钠？"],"teaser":"老站台的钠灯和红绿混光的替身弄混了。只看黄色，你分得清吗？","shots":["雨窗后的两盏灯","认准铆钉","同一把波长尺","对齐钠参考","关掉红路"],"question":"如果关掉替身的红光，哪个峰会消失？原灯的记录会变吗？","topic":"混光与钠的特征光谱","labTitles":["颜色与光谱","焰色反应与线状光谱"]},
+ en:{"title":["Two yellow lamps,","which has sodium?"],"teaser":"A sodium lamp and its red-green stand-in look alike. Which one belongs on the old platform?","shots":["Two lamps in the rain","Watch the rivets","One wavelength scale","Match the sodium peak","Switch off red"],"question":"Which peak disappears when you turn off the red channel? What happens to the original lamp?","topic":"Light mixing and the sodium spectrum","labTitles":["Colours and spectra","Flame tests and line spectra"]},
+ de:{"title":["Zwei gelbe Lampen,","wo ist Natrium?"],"teaser":"Eine Natriumlampe und ihr rot-grünes Double leuchten fast gleich. Welche gehört auf den alten Bahnsteig?","shots":["Zwei Lampen im Regen","Die Nieten","Eine gemeinsame Skala","Natrium als Referenz","Rot ausschalten"],"question":"Welcher Peak verschwindet ohne den roten Kanal? Ändert sich das Spektrum der Originallampe?","topic":"Lichtmischung und Natriumspektrum","labTitles":["Farben und Spektren","Flammenfärbung und Linienspektren"]}
+},{
+ id:'033-wheel',
+ subject:"mathe",
+ field:"funktionen",
+ duration:"01:16",
+ file:"wheel-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0184","0434","0852","1515","1897"],
+ at:[0,13,22,44,59],
+ labs:[["vSpace CC","F-C01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=F-C01"],["vSpace ZCode","AN-D02","https://familywangwang.github.io/vSpace_ZCode/#/analysis/ableitungsfunktion"]],
+ zh:{"title":["照片拍对了，","方向却反了"],"teaser":"让纸灯笼接上摩天轮的灯。两张照片都对齐了屋顶，为什么只有一张能用？","shots":["灯笼突然掉头","两张同高截图","追踪缺角星","退两帧找线索","重剪上升镜头"],"question":"把亮线升到最高点，轮子一圈还能拍到两张方向不同的照片吗？","topic":"圆周高度与变化方向","labTitles":["摩天轮与正弦函数","导函数与局部斜率"]},
+ en:{"title":["Right frame,","wrong direction"],"teaser":"A paper lantern rises into a Ferris wheel light. Two frames line up with the roof. Which one fits the cut?","shots":["An abrupt turn","Two matching stills","Follow the star","Back two frames","Try the cut again"],"question":"If the line touches the very top, can one turn still give you two different directions there?","topic":"Height and direction of change","labTitles":["Ferris wheel and the sine function","The derivative and local slope"]},
+ de:{"title":["Richtiges Bild,","falsche Richtung"],"teaser":"Eine Papierlaterne soll in ein Riesenradlicht übergehen. Zwei Bilder passen zur Dachkante. Welches passt zum Schnitt?","shots":["Ein Richtungswechsel","Auf gleicher Höhe","Dem Stern folgen","Zwei Bilder zurück","Der neue Schnitt"],"question":"Gibt es am höchsten Punkt noch zwei Aufnahmen mit verschiedenen Bewegungsrichtungen pro Runde?","topic":"Höhe und Änderungsrichtung","labTitles":["Riesenrad und Sinusfunktion","Ableitungsfunktion und lokale Steigung"]}
+},{
+ id:'032-thaw',
+ subject:"physik",
+ field:"waerme",
+ duration:"01:14",
+ file:"thaw-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0067","0374","1024","1338","2135"],
+ at:[0,10,22,40,56],
+ labs:[["vSpace CC","W-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=W-C02"],["vSpace CC","W-C10","https://familywangwang.github.io/vSpace_CC/lesson.html?id=W-C10"]],
+ zh:{"title":["摸着更凉，","冰却化得更快？"],"teaser":"冰唱片的外圈刻纹糊了。摸上去更凉的铝板，真的更适合放冰吗？","shots":["冰唱片失焦","互换温度探头","同样的两片冰","热往哪边走","消失的刻纹"],"question":"冰还在 0 °C，边缘却越来越薄。传进来的热去了哪里？","topic":"热传导与熔化吸热","labTitles":["热传导","饮料中的冰块与熔化热"]},
+ en:{"title":["Colder to touch,","quicker to melt?"],"teaser":"The grooves in an ice record are vanishing. Did the photographer pick the wrong surface?","shots":["An icy record","Swap the probes","Identical samples","Follow the heat","Save the grooves"],"question":"How can the ice get thinner when its temperature stays at 0 °C?","topic":"Heat transfer and melting","labTitles":["Conduction","Ice cubes and the heat of fusion"]},
+ de:{"title":["Fühlt sich kälter an,","schmilzt schneller?"],"teaser":"Die Rillen der Eisplatte verschwimmen. War das kühle Aluminium die richtige Wahl?","shots":["Eine Platte aus Eis","Fühler tauschen","Zwei gleiche Eisstücke","Wohin fließt Wärme?","Die Rillen retten"],"question":"Wie kann das Eis dünner werden, wenn seine Temperatur bei 0 °C bleibt?","topic":"Wärmeleitung und Schmelzen","labTitles":["Wärmeleitung","Eiswürfel im Getränk und Schmelzwärme"]}
+},{
  id:'031-pocket',
  subject:"chemie",
  field:"reaktionen",
