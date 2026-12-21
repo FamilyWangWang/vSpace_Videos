@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'046-extract',
+ subject:"chemie",
+ field:"stoffe",
+ duration:"01:20",
+ file:"extract-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0087","0633","1010","1430","1870"],
+ at:[0,15,32,43,59],
+ labs:[["vSpace CC","T-D06","https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-D06"]],
+ zh:{"title":["分两次，","紫色走得更多？"],"teaser":"调色室的溶剂配额一模一样，右边的水却更淡。跟着紫色染料，查一查两份账。","shots":["两扇水窗","一样大的观察窗","一次用完","封存第一份","染料对账"],"question":"第一份达到平衡后，一直留在原处能代替换上新的一份吗？","topic":"萃取与分配系数","labTitles":["用分液漏斗萃取"]},
+ de:{"title":["Zweimal extrahiert,","weniger Violett?"],"teaser":"Gleich viel Lösungsmittel, aber rechts ist das Wasser heller. Wo ist der Farbstoff geblieben?","shots":["Farbvergleich","Gleiche Volumina","Alles auf einmal","Die erste Portion","Farbstoffbilanz"],"question":"Kann längeres Warten nach Erreichen des Gleichgewichts eine frische Portion ersetzen?","topic":"Extraktion und Verteilung","labTitles":["Extraktion mit dem Scheidetrichter"]},
+ en:{"title":["Two portions,","less purple?"],"teaser":"Both samples get the same amount of solvent. Follow the dye to find out why the water on the right is paler.","shots":["Compare the water","Equal volumes","All at once","Set aside the first portion","Account for the dye"],"question":"Once equilibrium is reached, can waiting longer replace a fresh portion of solvent?","topic":"Extraction and partitioning","labTitles":["Extraction with a separating funnel"]}
+},{
+ id:'045-detour',
+ subject:"mathe",
+ field:"stochastik",
+ duration:"01:17",
+ file:"detour-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0087","0238","0617","1370","2220"],
+ at:[0,5,20,41,66],
+ labs:[["vSpace CC","P-C05","https://familywangwang.github.io/vSpace_CC/lesson.html?id=P-C05"]],
+ zh:{"title":["封一个路口，","少了几条路？"],"teaser":"夜班调度员只封了一个路口，手里的派车单怎么就少了一大半？","shots":["末班配送","五步到站","倒查发车单","第二排车票","验算后换个路口"],"question":"同样只封一个路口，换到西北角会怎样？","topic":"格网中的最短路线","labTitles":["数一数城市中的路线"]},
+ de:{"title":["Eine Kreuzung zu,","wie viele Wege weg?"],"teaser":"Nur eine Kreuzung ist gesperrt. Wieso muss die Disponentin über die Hälfte der Fahrten streichen?","shots":["Nachtschicht","Fünf Schritte","Die Fahrt prüfen","Zweite Reihe","Gegenprobe und Ortswechsel"],"question":"Wie viele kürzeste Wege entfallen, wenn die Nordwestecke gesperrt ist?","topic":"Kürzeste Wege im Gitter","labTitles":["Wege durch die Stadt zählen"]},
+ en:{"title":["One junction shut.","How many routes lost?"],"teaser":"A dispatcher closes one junction and loses more than half the delivery routes. Where did they go?","shots":["Night shift","Five moves","Retrace the trip","The second row","Check and move the closure"],"question":"What if the closure moves to the northwest corner?","topic":"Shortest paths on a grid","labTitles":["Counting routes through a city"]}
+},{
+ id:'044-hoist',
+ subject:"physik",
+ field:"mechanik",
+ duration:"01:15",
+ file:"hoist-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0075","0396","1100","1410","1960"],
+ at:[0,10,32,43,64],
+ labs:[["vSpace CC","M-B06","https://familywangwang.github.io/vSpace_CC/lesson.html?id=M-B06"],["vSpace ZCode","ME-C04","https://familywangwang.github.io/vSpace_ZCode/#/mechanik/arbeit-energie"]],
+ zh:{"title":["省下的力，","花在哪儿了？"],"teaser":"剧场换了个滑轮。拉手已经顶到墙，布景月亮怎么还差半米？","shots":["排练卡住了","第一次升月","两段绳子","数白环","屋脊上的月亮"],"question":"动滑轮跟着月亮升高半米，两边的绳子各短了多少？","topic":"滑轮与功","labTitles":["滑轮与滑轮组","功与能量"]},
+ de:{"title":["Weniger Kraft,","welcher Preis?"],"teaser":"Der Griff stößt an die Wand. Warum hängt der Bühnenmond nach dem Umbau einen halben Meter zu tief?","shots":["Die Probe stockt","Der erste Aufstieg","Zwei Seilstücke","Weiße Ringe","Über dem Dach"],"question":"Bewegt sich die lose Rolle einen halben Meter nach oben, wie viel kürzer wird jedes tragende Seilstück?","topic":"Rollen und Arbeit","labTitles":["Rollen und Flaschenzug","Arbeit und Energie"]},
+ en:{"title":["Less force,","but at what cost?"],"teaser":"The grip hits the wall. Why is the stage moon still half a metre short after a pulley change?","shots":["A stalled rehearsal","First lift","Two strands","Count the rings","At the rooftop"],"question":"If the moving pulley rises half a metre, how much shorter does each supporting strand get?","topic":"Pulleys and work","labTitles":["Pulleys and pulley systems","Work and energy"]}
+},{
  id:'043-beam',
  subject:"chemie",
  field:"stoffe",
