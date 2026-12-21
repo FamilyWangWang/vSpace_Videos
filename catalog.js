@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'043-beam',
+ subject:"chemie",
+ field:"stoffe",
+ duration:"01:15",
+ file:"beam-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0096","0379","0697","0960","1458"],
+ at:[0,10,20,30,40],
+ labs:[["vSpace CC","T-D05","https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-D05"],["vSpace ZCode","OP-B01","https://familywangwang.github.io/vSpace_ZCode/#/optik/ausbreitung"]],
+ zh:{"title":["光束断在了","半路？"],"teaser":"我只拍到了半截红线。换个位置，红线跟着盒子走，尽头的红点还在。","shots":["失踪的半截","开关和白卡","对调密封盒","跟着三角标","转向镜头的光"],"question":"光点还在，为什么从侧面看不见整条光路？","topic":"胶体与丁达尔效应","labTitles":["胶体与丁达尔效应","光的传播"]},
+ de:{"title":["Wo bleibt","der Lichtstrahl?"],"teaser":"Auf der Bühne ist nur ein halber Strahl zu sehen. Nach dem Tausch der Gefäße wandert der rote Strich mit. Der Lichtfleck bleibt.","shots":["Ein halber Strahl","Die weiße Karte","Plätze tauschen","Das Dreieck","Licht zur Kamera"],"question":"Warum sehe ich den Lichtfleck, aber von der Seite nur einen Teil des Lichtwegs?","topic":"Kolloide und Tyndall-Effekt","labTitles":["Kolloide und Tyndall-Effekt","Die Ausbreitung des Lichts"]},
+ en:{"title":["A beam that","stops halfway?"],"teaser":"Only half a red line shows up on camera. When I swap the cells the line moves, but the spot on the card stays put.","shots":["Half a beam","A spot on a card","Swap the cells","The triangle","Light turns towards us"],"question":"Why can I see the spot at the end but only part of the path from the side?","topic":"Colloids and the Tyndall effect","labTitles":["Colloids and the Tyndall effect","The propagation of light"]}
+},{
+ id:'042-slice',
+ subject:"mathe",
+ field:"koerper",
+ duration:"01:15",
+ file:"slice-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0086","0674","0852","1194","1550"],
+ at:[0,15,25,35,50],
+ labs:[["vSpace CC","G-C05","https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-C05"],["vSpace CC","V-C01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=V-C01"]],
+ zh:{"title":["方块里藏着","一枚六角章"],"teaser":"方晶体的扫描台吐出一枚六角章。我沿着一条红棱，追查三个角怎么变成了六个。","shots":["奇怪的印样","从尖角进去","三个新短边","六枚铜夹","再推一点"],"question":"光片正对体对角线，离开中心后，六条边还会一样长吗？","topic":"正方体的截面","labTitles":["正方体的截面","空间直角坐标系中的点"]},
+ de:{"title":["Ein Sechseck","im Würfel"],"teaser":"Der Scanner druckt ein Sechseck für einen Würfel. An einer roten Kante verfolge ich, wie aus drei Ecken sechs werden.","shots":["Der Abdruck","Von der Ecke aus","Drei neue Seiten","Sechs Klammern","Ein Stück weiter"],"question":"Die Ebene steht senkrecht zur Raumdiagonalen. Bleiben die Seiten gleich lang, wenn sie die Mitte verlässt?","topic":"Würfelschnitte","labTitles":["Würfelschnitte","Punkte im räumlichen Koordinatensystem"]},
+ en:{"title":["A hexagon","inside a cube"],"teaser":"The scanner prints a hexagon for a cube. I follow one red edge to see how three corners turn into six.","shots":["The print","Starting at a corner","Three short sides","Six brass clips","Past the centre"],"question":"Slide the plane along the body diagonal, keeping it perpendicular. Do the six sides stay equal past the centre?","topic":"Cross-sections of a cube","labTitles":["Cross-sections of a cube","Points in a 3D coordinate system"]}
+},{
+ id:'041-ridges',
+ subject:"physik",
+ field:"schwingungen",
+ duration:"01:14",
+ file:"ridges-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0096","0391","0830","1590","1910"],
+ at:[0,10,20,45,60],
+ labs:[["vSpace CC","S-D07","https://familywangwang.github.io/vSpace_CC/lesson.html?id=S-D07"],["vSpace CC","S-C01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=S-C01"]],
+ zh:{"title":["沙子为什么","排成了十字？"],"teaser":"一声长音把金砂排成十字。要拍下跳得最高的地方，我把镜头降到和膜面一样低。","shots":["长音的照片","跟紧一粒砂","贴着膜面回放","换个低音","叠起两张底片"],"question":"三个点排成直线时，怎么认出哪一个从没动过？","topic":"方膜上的节线","labTitles":["克拉德尼图形与方膜振动","描述振动"]},
+ de:{"title":["Warum bildet der Sand","ein Kreuz?"],"teaser":"Ein langer Ton ordnet den Sand zu einem Kreuz. Wo hüpfen die Körner am höchsten? Ich senke die Kamera bis zur Membran.","shots":["Ein Foto vom Ton","Ein einzelnes Korn","In Zeitlupe von der Seite","Ein tieferer Ton","Zwei Negative"],"question":"Woran erkennt man beim Nulldurchgang den Punkt, der immer in Ruhe bleibt?","topic":"Knotenlinien einer Membran","labTitles":["Chladni-Figuren","Schwingungen beschreiben"]},
+ en:{"title":["Why does sand","form a cross?"],"teaser":"A sustained note draws a cross in gold sand. To find the biggest bounce, I lower the camera to the edge of the membrane.","shots":["A photo of a note","One grain","The side view","A lower note","Two negatives"],"question":"When all three dots line up, how can you tell which one never moves?","topic":"Nodal lines on a membrane","labTitles":["Chladni figures","Describing oscillations"]}
+},{
  id:'040-blue',
  subject:"chemie",
  field:"stoffe",
