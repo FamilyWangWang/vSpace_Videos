@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'040-blue',
+ subject:"chemie",
+ field:"stoffe",
+ duration:"01:17",
+ file:"blue-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0087","0510","1011","1200","1890"],
+ at:[0,10,31,37,48],
+ labs:[["vSpace CC","T-C03","https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-C03"],["vSpace CC","R-C05","https://familywangwang.github.io/vSpace_CC/lesson.html?id=R-C05"]],
+ zh:{"title":["稀了一半，","怎么还是一样蓝？"],"teaser":"同一张海报的两半蓝得不一样。我把右边的色盒转了个直角，海面上的接缝消失了。","shots":["两种蓝","补到两倍体积","只转右盒","海面合上了","比较透过的绿光"],"question":"稀释到一半后，光走多远才能得到原来的吸光度？","topic":"浓度与光程","labTitles":["朗伯–比尔定律","浓度与稀释"]},
+ de:{"title":["Halb so konzentriert,","genauso blau?"],"teaser":"Die beiden Hälften des Meeres haben verschiedene Blautöne. Eine Vierteldrehung der rechten Küvette lässt die Trennlinie verschwinden.","shots":["Zwei Blautöne","Doppeltes Volumen","Nur rechts drehen","Ein Meer","Grünes Licht messen"],"question":"Wie weit muss das Licht bei halber Konzentration für dieselbe Absorbanz laufen?","topic":"Konzentration und Lichtweg","labTitles":["Lambert-Beer-Gesetz","Konzentration und Verdünnen"]},
+ en:{"title":["Half as concentrated,","just as blue?"],"teaser":"The sea on a stage poster has two shades of blue. One quarter turn of the right cell makes the seam disappear.","shots":["Two blues","Twice the volume","Turn the right cell","One sea","Measuring green light"],"question":"At half the concentration, how long must the light path be for the same absorbance?","topic":"Concentration and path length","labTitles":["The Beer–Lambert law","Concentration and dilution"]}
+},{
+ id:'039-stars',
+ subject:"mathe",
+ field:"figuren",
+ duration:"01:16",
+ file:"stars-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0090","0560","1011","1401","2040"],
+ at:[0,10,20,36,65],
+ labs:[["vSpace CC","V-D12","https://familywangwang.github.io/vSpace_CC/lesson.html?id=V-D12"],["vSpace CC","U-C03","https://familywangwang.github.io/vSpace_CC/lesson.html?id=U-C03"],["vSpace CC","U-D02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=U-D02"]],
+ zh:{"title":["星座的","最佳座位"],"teaser":"朋友拍下的三颗星排成一线。我坐到隔壁，金色那颗偏偏跑了出去。","shots":["一张照片","挪一个座位","展厅上空","视线穿过取景面","等一次双闪"],"question":"如果三盏灯排成斜线，离取景平面一样远，平移相机会怎样？","topic":"中心投影与视差","labTitles":["中心投影与灯影","星座其实是立体的","恒星视差"]},
+ de:{"title":["Der beste Platz","für drei Sterne"],"teaser":"Auf dem Foto liegen drei Sterne auf einer Linie. Vom Nachbarsitz aus tanzt der goldene aus der Reihe.","shots":["Ein Foto","Ein Platz weiter","Blick von oben","Die Bildebene","Zweimal blinken"],"question":"Was passiert beim Platzwechsel, wenn alle drei Lampen gleich weit von der Bildebene entfernt sind?","topic":"Zentralprojektion und Parallaxe","labTitles":["Zentralprojektion","Sternbilder sind räumlich","Die Sternparallaxe"]},
+ en:{"title":["The best seat","for three stars"],"teaser":"Three stars line up in a photo. One seat over, the gold one slips out of line.","shots":["A photograph","One seat over","Above the hall","The image plane","Two flashes"],"question":"What if all three lamps are the same distance from the image plane when you move sideways?","topic":"Central projection and parallax","labTitles":["Central projection","Constellations in 3D","Stellar parallax"]}
+},{
+ id:'038-third',
+ subject:"physik",
+ field:"optik",
+ duration:"01:14",
+ file:"third-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0090","0657","0795","1470","1896"],
+ at:[0,10,20,30,58],
+ labs:[["vSpace CC","O-D05","https://familywangwang.github.io/vSpace_CC/lesson.html?id=O-D05"],["vSpace ZCode","AN-D06","https://familywangwang.github.io/vSpace_ZCode/#/analysis/vektoren-skalarprodukt"]],
+ zh:{"title":["多挡一层，","灯却亮了"],"teaser":"灯牌黑了。金色片放在最外面，什么也没变。挪到两片中间，一个字亮了起来。","shots":["开幕前的黑灯","加在最外面","移到中间","两次投影","只转金色片"],"question":"固定两端的偏振片，怎样只靠中间那片让字重新变暗？","topic":"偏振与投影","labTitles":["偏振","空间向量与数量积"]},
+ de:{"title":["Ein Filter mehr,","und es wird hell"],"teaser":"Das Schild bleibt dunkel. Erst als ich den goldenen Filter zwischen die beiden anderen schiebe, leuchtet das Zeichen auf.","shots":["Vor der Eröffnung","Außen am Schild","Zwischen die Filter","Zwei Projektionen","Nur den goldenen drehen"],"question":"Wie lässt sich das Licht allein mit dem mittleren Filter wieder ausblenden?","topic":"Polarisation und Projektion","labTitles":["Polarisation","Vektoren und Skalarprodukt"]},
+ en:{"title":["One more filter,","and the sign lights up"],"teaser":"A third filter makes no difference out front. Slide it between the other two and a glowing character appears.","shots":["Before opening night","Out in front","Between the filters","Two projections","Turn the gold filter"],"question":"Can you make the sign go dark again by turning just the middle filter?","topic":"Polarization and projection","labTitles":["Polarization","Vectors and the dot product"]}
+},{
  id:'037-zinc',
  subject:"chemie",
  field:"elektrochemie",
