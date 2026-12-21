@@ -18,13 +18,18 @@ const recommendations=item=>{
  const rank=f=>f.subject!==item.subject?2:f.field===item.field?0:1
  return films.filter(f=>f!==item).sort((a,b)=>rank(a)-rank(b)).slice(0,3)
 }
+// The two Pages projects are siblings, as are their local working copies.
+function mediaDirectory(item){
+ const base=Number(item.id.slice(0,3))>=44?'../vSpace_Videos_02/':''
+ return base+'media/'+item.id+'/'
+}
 const another=()=>recommendations(film)[0]||film
 function posters(container,items){
  container.replaceChildren(...items.map(item=>{
    const a=document.createElement('a')
    a.href='#/'+item.id
    a.innerHTML='<span class="still"><img alt="" loading="lazy"><time></time><svg><use href="#play"/></svg></span><strong></strong><small></small>'
-   a.querySelector('img').src='media/'+item.id+'/'+(item.poster||item.stills[0])+'.jpg'+(item.artVersion?'?v='+item.artVersion:'')
+   a.querySelector('img').src=mediaDirectory(item)+(item.poster||item.stills[0])+'.jpg'+(item.artVersion?'?v='+item.artVersion:'')
    a.querySelector('time').textContent=item.duration
    a.querySelector('strong').textContent=title(item)
    a.querySelector('small').textContent=number(item)+'  /  '+subjects[item.subject].name[lang]+' · '+category(item)
@@ -34,7 +39,7 @@ function posters(container,items){
 function spotlight(index){
  slide=(index+picks.length)%picks.length
  const item=picks[slide], s=strings[lang]
- $('#panorama').src='media/'+item.id+'/cinema.jpg?v='+(item.artVersion||5)
+ $('#panorama').src=mediaDirectory(item)+'cinema.jpg?v='+(item.artVersion||5)
  $('#highlight-title').textContent=title(item)
  $('#hook').textContent=item[lang].teaser
  $('#open-film').href='#/'+item.id
@@ -108,7 +113,7 @@ function render(){
    library(selectedSubject,selectedField,slide)
    return
  }
- const f=film[lang], assets='media/'+film.id+'/'
+ const f=film[lang], assets=mediaDirectory(film)
  for(const a of document.querySelectorAll('.back'))a.href=returnTo
  $('#related').hidden=films.length<2
  posters($('#related .posters'),recommendations(film))
@@ -188,7 +193,7 @@ function route(){
 function watch(at){
  if(!modal.open)modal.showModal()
  end.hidden=true
- const src='media/'+film.id+'/'+film.file
+ const src=mediaDirectory(film)+film.file
  if(video.getAttribute('src')!==src||video.error)video.src=src
  video.currentTime=at
  video.play().catch(()=>{if(video.error&&modal.open)failed()})
