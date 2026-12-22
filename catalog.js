@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'049-bronze',
+ subject:"chemie",
+ field:"stoffe",
+ duration:"01:19",
+ file:"bronze-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0075","0251","0690","1047","1460"],
+ at:[0,5,20,31,46],
+ labs:[["vSpace CC","T-C06","https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-C06"],["vSpace CC","M-B04","https://familywangwang.github.io/vSpace_CC/lesson.html?id=M-B04"]],
+ zh:{"title":["哪枚徽章","换了配方？"],"teaser":"道具库里多出一枚青铜复制品。两枚徽章一样重，只有一边的水越过了金线。","shots":["混进来的徽章","称重","同时入水","放大液面","看侧边"],"question":"如果其中一枚背后有空腔，排水量还能直接告诉我们它的配方吗？","topic":"合金密度与排水法","labTitles":["青铜与合金密度","密度"]},
+ de:{"title":["Welche Plakette","ist aus Bronze?"],"teaser":"Zwei gleich schwere Plaketten, eine davon aus Bronze. Nur auf einer Seite steigt der Wasserspiegel über den Goldstrich.","shots":["Das Duplikat","Auf der Waage","Unter Wasser","Die Lupe","Von der Seite"],"question":"Wäre der Wasserstand noch eindeutig, wenn eine Plakette einen Hohlraum hätte?","topic":"Dichte von Legierungen und Wasserverdrängung","labTitles":["Bronze und die Dichte von Legierungen","Die Dichte"]},
+ en:{"title":["Which badge","is bronze?"],"teaser":"One badge is a bronze replica. They weigh the same, yet the water crosses the gold line on only one side.","shots":["A spare badge","On the balance","Into the water","Zoom in","The edge"],"question":"Could you still identify the alloy from the displaced water if a badge had a hollow inside?","topic":"Alloy density and water displacement","labTitles":["Bronze and alloy density","Density"]}
+},{
+ id:'048-reject',
+ subject:"mathe",
+ field:"stochastik",
+ duration:"01:17",
+ file:"reject-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0043","0384","0846","1260","2055"],
+ at:[0,10,25,40,66],
+ labs:[["vSpace CC","P-C02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=P-C02"],["vSpace ZCode","ST-C02","https://familywangwang.github.io/vSpace_ZCode/#/stochastik/vierfeldertafel"]],
+ zh:{"title":["红灯挑出的，","几张真有错？"],"teaser":"首演前，印票机亮了 108 次红灯。质检员拉开夹层，发现这批票还能救回来。","shots":["印票警报","叠上底片","九张错票","打开红箱","绿箱漏掉的票"],"question":"错票数不变，好票多一倍，两种识别率不变。红箱里错票的占比会怎样？","topic":"四格表与条件概率","labTitles":["四格表与条件概率","条件概率与四格表"]},
+ de:{"title":["Rot markiert,","wirklich fehlerhaft?"],"teaser":"Vor der Premiere sortiert die Maschine 108 Karten aus. Ein Blick unter den Zwischenboden ändert alles.","shots":["Alarm in der Druckerei","Die Vorlage","Neun Fehldrucke","Das rote Fach","Eine Karte im grünen Fach"],"question":"Wie ändert sich der Fehleranteil im roten Fach bei doppelt so vielen guten Karten, gleich vielen Fehldrucken und gleichen Erkennungsraten?","topic":"Bedingte Wahrscheinlichkeit","labTitles":["Vierfeldertafel und bedingte Wahrscheinlichkeit","Bedingte Wahrscheinlichkeit mit der Vierfeldertafel"]},
+ en:{"title":["Flagged in red.","How many are faulty?"],"teaser":"The printer flags 108 tickets before opening night. A hidden tray changes the inspector’s verdict.","shots":["The alarm","Check the print","Nine faulty tickets","Open the red tray","One that got away"],"question":"What happens to the fraction of misprints in the red tray if good tickets double while misprints and both detection rates stay the same?","topic":"Conditional probability","labTitles":["Two-way tables and conditional probability","Conditional probability in a two-way table"]}
+},{
+ id:'047-lift',
+ subject:"physik",
+ field:"mechanik",
+ duration:"01:18",
+ file:"lift-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0096","0555","1110","1575","1956"],
+ at:[0,15,35,50,61],
+ labs:[["vSpace CC","M-C17","https://familywangwang.github.io/vSpace_CC/lesson.html?id=M-C17"],["vSpace ZCode","ME-C03","https://familywangwang.github.io/vSpace_ZCode/#/mechanik/newtonsche-gesetze"]],
+ zh:{"title":["还在上升，","怎么先变轻了？"],"teaser":"摄影师差点剪掉一段观景梯录像。楼层还在往下跑，测力台的指针却掉了下去。","shots":["先掉下去的指针","一镜到底","倒查铃声","起步","上行刹车"],"question":"如果电梯向下走，快要停时，测力台的读数会怎样变？","topic":"加速度与支持力","labTitles":["电梯里的体重秤","牛顿运动定律"]},
+ de:{"title":["Noch aufwärts,","schon leichter?"],"teaser":"Die Stockwerke ziehen noch am Fenster vorbei, doch der Zeiger fällt. Was verraten die Signaltöne im Film?","shots":["Der Zeiger fällt","Die ganze Fahrt","Auf der Tonspur","Anfahren","Bremsen"],"question":"Was zeigt die Waage beim Abbremsen einer Abwärtsfahrt an?","topic":"Beschleunigung und Normalkraft","labTitles":["Die Waage im Fahrstuhl","Die newtonschen Gesetze"]},
+ en:{"title":["Going up,","feeling lighter?"],"teaser":"The lift is still rising when the needle drops. A filmmaker checks the timing of the chimes.","shots":["The needle drops","One continuous take","Replay the chimes","Starting up","Braking"],"question":"What would the scale read as the lift slows to a stop on the way down?","topic":"Acceleration and normal force","labTitles":["The scale in the lift","Newton’s laws of motion"]}
+},{
  id:'046-extract',
  subject:"chemie",
  field:"stoffe",
