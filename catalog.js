@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'055-fizz',
+ subject:"chemie",
+ field:"stoffe",
+ duration:"01:21",
+ file:"fizz-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0080","0447","0750","1424","2342"],
+ at:[0,11,17,32,67],
+ labs:[["vSpace CC","T-D08","https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-D08"],["vSpace ZCode","CK-C03","https://familywangwang.github.io/vSpace_ZCode/#/kinetik/sprudel-kohlensaeure"]],
+ zh:{"title":["开盖那一声","之后"],"teaser":"剪掉嘶声后面那一小段，耳机里的气泡水好像少了点什么。沿着瓶壁的一道划痕，找找第二条音轨。","shots":["打开气泡水","把声音拆开","跟住一颗泡","水面之上","接回尾音"],"question":"知道二氧化碳的分压，能算出一秒冒几个泡吗？","topic":"气体溶解与亨利定律","labTitles":["水中的气体与亨利定律","气泡水与碳酸平衡"]},
+ de:{"title":["Was kommt nach","dem Zischen?"],"teaser":"Der Schnitt sitzt, doch der Aufnahme fehlt etwas. Eine Spur an der Flaschenwand führt zum zweiten Geräusch.","shots":["Sprudel aufdrehen","Zwei Tonspuren","Einer Blase folgen","Über dem Wasser","Den Ausklang retten"],"question":"Verrät der CO₂-Partialdruck, wie viele Blasen pro Sekunde aufsteigen?","topic":"Gaslöslichkeit und Henry-Gesetz","labTitles":["Gase in Wasser und Henry-Gesetz","Sprudel und Kohlensäure"]},
+ en:{"title":["After the hiss","dies away"],"teaser":"Trim the recording at the end of the hiss and something is missing. A scratch inside the bottle leads to a second sound.","shots":["Open the sparkling water","Two audio tracks","Follow one bubble","Above the water","Restore the tail"],"question":"Can CO₂ partial pressure tell us how many bubbles will form each second?","topic":"Gas solubility and Henry’s law","labTitles":["Gases in water and Henry’s law","Sparkling water and carbonic acid"]}
+},{
+ id:'054-neck',
+ subject:"mathe",
+ field:"funktionen",
+ duration:"01:17",
+ file:"neck-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0232","0506","0996","1350","2120"],
+ at:[0,15,27,41,61],
+ labs:[["vSpace CC","F-B01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=F-B01"],["vSpace ZCode","KO-B02","https://familywangwang.github.io/vSpace_ZCode/#/koerper/volumen-prisma-zylinder"]],
+ zh:{"title":["听节拍，","猜瓶子"],"teaser":"泵声一下接一下，鼓手却突然抢拍。帘子后面，到底藏了一只什么形状的瓶子？","shots":["跟灯打鼓","倒回去贴刻痕","突然跨出一大步","拉起帘子","把刻痕连成线"],"question":"同样的泵，换成上宽下窄的瓶子，灯会怎样走？","topic":"注水图像与斜率","labTitles":["注水图像","棱柱和圆柱的体积"]},
+ de:{"title":["Hör den Takt,","errate die Flasche"],"teaser":"Die Pumpe tickt, die Trommel eilt plötzlich voraus. Welche Flasche steht hinter dem Vorhang?","shots":["Zum Licht trommeln","Zurückspulen und markieren","Ein großer Sprung","Vorhang auf","Die Punkte verbinden"],"question":"Was passiert mit dem Licht, wenn die Flasche oben breiter wird?","topic":"Füllgraph und Steigung","labTitles":["Füllgraphen","Volumen von Prisma und Zylinder"]},
+ en:{"title":["Hear the beat,","guess the bottle"],"teaser":"The pump keeps time. Why does the drummer rush ahead? A hidden bottle holds the clue.","shots":["Follow the light","Rewind and mark","A sudden leap","Lift the curtain","Connect the marks"],"question":"How would the light move if the bottle widened at the top?","topic":"Filling graphs and slope","labTitles":["Filling graphs","Volumes of prisms and cylinders"]}
+},{
+ id:'053-mist',
+ subject:"physik",
+ field:"waerme",
+ duration:"01:18",
+ file:"mist-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0127","0552","0745","1280","2023"],
+ at:[0,10,20,34,58],
+ labs:[["vSpace CC","W-D09","https://familywangwang.github.io/vSpace_CC/lesson.html?id=W-D09"],["vSpace CC","W-B03","https://familywangwang.github.io/vSpace_CC/lesson.html?id=W-B03"]],
+ zh:{"title":["镜头里的雾","从哪边来？"],"teaser":"从冷廊走进花房，镜头突然白了。擦出一道弧，花心又在眼前。可这道弧能留多久？","shots":["花房开门","只擦外片","水珠回来了","同一朵花，两块玻璃","等镜片回暖"],"question":"换成一块已经放暖的玻璃，花还会消失吗？","topic":"露点与凝结","labTitles":["湿度、露点与云","物态变化"]},
+ de:{"title":["Woher kommt der Nebel","auf dem Objektiv?"],"teaser":"Aus dem kalten Gang ins Gewächshaus. Ein Wisch holt die Blüte zurück. Wie lange bleibt der Streifen klar?","shots":["Ins Gewächshaus","Nur außen wischen","Die Tropfen kehren zurück","Eine Blüte, zwei Gläser","Das Glas wird warm"],"question":"Was ändert sich, wenn das Glas schon warm ist?","topic":"Taupunkt und Kondensation","labTitles":["Luftfeuchte, Taupunkt und Wolken","Aggregatzustände und Übergänge"]},
+ en:{"title":["Which side of the lens","fogged up?"],"teaser":"One wipe brings the flower back into focus in the greenhouse. How long will that clear streak last?","shots":["Inside the greenhouse","Wipe the outside","Drops return","One flower, two filters","As the glass warms"],"question":"Would the flower disappear behind a warm filter too?","topic":"Dew point and condensation","labTitles":["Humidity, dew point and clouds","Changes of state"]}
+},{
  id:'052-handed',
  subject:"chemie",
  field:"organik",

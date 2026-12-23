@@ -661,21 +661,23 @@ small{font-size:12px}
  #keyart:is([src*="047-lift"],[src*="048-reject"],[src*="049-bronze"]){object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent)}
 }
 
-/* Group 9. Two shoes, triangle and paired models. */
-.posters .still img:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"]){object-position:70% center}
+/* Groups 9 and 10. Keep the subject clear of the mobile title and duration. */
+.posters .still img:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"],[src*="053-mist"],[src*="054-neck"],[src*="055-fizz"]){object-position:70% center}
 @media (min-width:741px) and (max-width:1100px){
- .feature:has(#keyart:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"]))::before{background:linear-gradient(to top,var(--ink),transparent 25%,transparent 77%,#030916cf),linear-gradient(90deg,#050b16 2%,#070f20ef 20%,#071021b8 45%,transparent 69%)}
+ .feature:has(#keyart:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"],[src*="053-mist"],[src*="054-neck"],[src*="055-fizz"]))::before{background:linear-gradient(to top,var(--ink),transparent 25%,transparent 77%,#030916cf),linear-gradient(90deg,#050b16 2%,#070f20ef 20%,#071021b8 45%,transparent 69%)}
 }
 @media (max-width:740px){
- .feature:has(#keyart:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"])) h1 span{display:block}
- #keyart:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"]){object-position:83% center;height:clamp(240px,85vw,416px)}
- #spotlight:has(#panorama:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"])) .summary{max-width:53%}
- #spotlight:has(#panorama:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"])) #highlight-title{font-size:clamp(18px,5.1vw,30px)}
+ .feature:has(#keyart:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"],[src*="053-mist"],[src*="054-neck"],[src*="055-fizz"])) h1 span{display:block}
+ #keyart:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"],[src*="053-mist"],[src*="054-neck"],[src*="055-fizz"]){object-position:83% center;height:clamp(240px,85vw,416px)}
+ #spotlight:has(#panorama:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"],[src*="053-mist"],[src*="054-neck"],[src*="055-fizz"])) .summary{max-width:53%}
+ #spotlight:has(#panorama:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"],[src*="053-mist"],[src*="054-neck"],[src*="055-fizz"])) #highlight-title{font-size:clamp(18px,5.1vw,30px)}
  #spotlight #panorama[src*="052-handed"]{width:auto;height:77%;top:0;right:4%;mask-image:linear-gradient(to top,transparent,#000 15%)}
  .feature:has(#keyart[src*="052-handed"]) .intro{padding-top:26px}
+ .feature:has(#keyart:is([src*="053-mist"],[src*="054-neck"],[src*="055-fizz"])) .intro{padding-top:36px}
+ #spotlight #panorama:is([src*="053-mist"],[src*="054-neck"],[src*="055-fizz"]){width:auto;height:clamp(128px,38vw,180px);top:1%;right:0;mask-image:linear-gradient(to top,transparent,#000 12%)}
  :lang(zh) .posters a[href="#/051-centroid"] strong{text-wrap:wrap;max-width:7.1em}
- .posters .still:has(img:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"])) time{inset:5px auto auto 5px}
+ .posters .still:has(img:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"],[src*="053-mist"],[src*="054-neck"],[src*="055-fizz"])) time{inset:5px auto auto 5px}
 }
 @media (min-width:741px) and (max-width:1100px){
- #keyart:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"]){object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent)}
+ #keyart:is([src*="050-mirror"],[src*="051-centroid"],[src*="052-handed"],[src*="053-mist"],[src*="054-neck"],[src*="055-fizz"]){object-fit:contain;object-position:right center;mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent)}
 }
