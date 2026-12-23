@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'052-handed',
+ subject:"chemie",
+ field:"organik",
+ duration:"01:21",
+ file:"handed-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0066","0409","1134","1508","2340"],
+ at:[0,10,20,41,63],
+ labs:[["vSpace CC","C-D01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=C-D01"],["vSpace CC","G-B06","https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-B06"]],
+ zh:{"title":["怎么转，","都差两个颜色"],"teaser":"白色扣紧，绿色也扣紧。剩下的两个套环怎么偏偏装反了？沿着白色的键看一眼。","shots":["卡扣报警","镜印件","套上原件","沿白键看","换两个氢"],"question":"片中把溴换成了氢。实验里改把氟换成氢，得到 CH₂BrCl，镜像还能重合吗？","topic":"分子的手性与镜像","labTitles":["手性与镜像","立体的旋转对称"]},
+ de:{"title":["Zwei Farben","vertauscht?"],"teaser":"Weiß rastet ein, Grün auch. Aber die beiden anderen Ringe sitzen verkehrt. Was zeigt der Blick entlang der weißen Bindung?","shots":["Fehlermeldung","Das Spiegelbild","Überlagern","Blick von oben","Zwei H-Atome"],"question":"Im Film ersetzt H das Br. Im Experiment ersetzt H das F. Ist das Spiegelbild von CH₂BrCl auch deckungsgleich?","topic":"Chiralität und Spiegelbilder","labTitles":["Chiralität","Drehsymmetrie von Körpern"]},
+ en:{"title":["Two colours","out of place"],"teaser":"White clicks into place, then green. The other rings are on the wrong colours. Look down the white bond to see why.","shots":["Rejected","A mirror copy","Overlap","Along the white bond","Two H atoms"],"question":"The film replaces Br with H. In the lab, H replaces F instead. Can CH₂BrCl still match its mirror image?","topic":"Chirality and mirror images","labTitles":["Molecular chirality","Rotational symmetry"]}
+},{
+ id:'051-centroid',
+ subject:"mathe",
+ field:"figuren",
+ duration:"01:21",
+ file:"centroid-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0046","0387","0877","1221","2211"],
+ at:[0,10,20,37,63],
+ labs:[["vSpace CC","G-B17","https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-B17"],["vSpace CC","M-B11","https://familywangwang.github.io/vSpace_CC/lesson.html?id=M-B11"]],
+ zh:{"title":["三角形的正中间","在哪儿？"],"teaser":"三角展牌支在半高处，一松开就翻。设计师把牌面分成一排细条，找到了更靠下的那个点。","shots":["松开夹具","翻向哪边","光条的中点","中线交会","换块斜板"],"question":"展牌平衡后，轻轻碰歪一点，它一定会回到水平吗？","topic":"均质三角板的重心","labTitles":["重心与三角板","重心与稳度"]},
+ de:{"title":["Wo liegt die Mitte","des Dreiecks?"],"teaser":"Das Schild kippt, obwohl die Spitze auf halber Höhe sitzt. Schmale Lichtstreifen weisen auf einen tieferen Punkt.","shots":["Loslassen","Wohin kippt es?","Streifenmitten","Schnittpunkt","Schiefe Platte"],"question":"Kehrt die Platte nach einem kleinen Stoß von selbst in die Waagerechte zurück?","topic":"Schwerpunkt eines homogenen Dreiecks","labTitles":["Schwerpunkt der Dreiecksplatte","Schwerpunkt und Standfestigkeit"]},
+ en:{"title":["Where’s the middle","of a triangle?"],"teaser":"Supported halfway up, the sign tips as soon as the clamps open. Strips of light point to a spot a little lower.","shots":["Release","Which way?","Strip centres","Two medians","A skew triangle"],"question":"Will the balanced plate return to level on its own after a slight nudge?","topic":"Centre of mass of a uniform triangle","labTitles":["A triangle on a pin","Centre of mass and stability"]}
+},{
+ id:'050-mirror',
+ subject:"physik",
+ field:"optik",
+ duration:"01:19",
+ file:"mirror-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0085","0362","0856","1190","1695"],
+ at:[0,10,20,35,52],
+ labs:[["vSpace CC","O-B13","https://familywangwang.github.io/vSpace_CC/lesson.html?id=O-B13"],["vSpace CC","O-B02","https://familywangwang.github.io/vSpace_CC/lesson.html?id=O-B02"]],
+ zh:{"title":["退到墙根，","还是看不到鞋？"],"teaser":"开场前，我得看清发饰和鞋尖的星星。往后退了三步，镜子里怎么还是少了鞋？","shots":["鞋尖的星星","退后三步","镜后的鞋","两个站位","下移镜子"],"question":"舞者的眼睛再高 10 厘米，看见鞋底所需的反射点会升高多少？","topic":"全身镜的高度与反射定律","labTitles":["全身镜要多大","反射定律"]},
+ de:{"title":["Ganz hinten,","keine Schuhe?"],"teaser":"Vor dem Auftritt sollen die Sterne am Kopf und an den Schuhen im Spiegel zu sehen sein. Drei Schritte zurück helfen nicht.","shots":["Sterne am Schuh","Drei Schritte","Hinter dem Spiegel","Zwei Standorte","Spiegel absenken"],"question":"Um wie viel steigt der Reflexionspunkt für die Sohle, wenn die Augen 10 cm höher liegen?","topic":"Ganzkörperspiegel und Reflexion","labTitles":["Der Ganzkörperspiegel","Das Reflexionsgesetz"]},
+ en:{"title":["Still no shoes","in the mirror?"],"teaser":"I need to check the stars on my shoes and in my hair before the show. Three steps back and I still can’t see my shoes.","shots":["Stars on my shoes","Three steps back","Behind the mirror","Two distances","Lower the mirror"],"question":"If my eyes were 10 cm higher, how far up would the reflection point for my soles move?","topic":"Full-length mirrors and reflection","labTitles":["Full-length mirrors","The law of reflection"]}
+},{
  id:'049-bronze',
  subject:"chemie",
  field:"stoffe",
