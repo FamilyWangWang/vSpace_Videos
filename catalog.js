@@ -36,6 +36,45 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:'058-finish',
+ subject:"chemie",
+ field:"kinetik",
+ duration:"01:20",
+ file:"finish-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0254","0491","1198","1777","2295"],
+ at:[0,15,38,50,68],
+ labs:[["vSpace CC","R-C03","https://familywangwang.github.io/vSpace_CC/lesson.html?id=R-C03"],["vSpace ZCode","CK-C02","https://familywangwang.github.io/vSpace_ZCode/#/kinetik/katalysator"]],
+ zh:{"title":["先装满的","是赢家吗？"],"teaser":"十秒钟拍下一张，等反应结束再拍一张。科学展的两张照片，为什么要配上不同的标题？","shots":["同量起跑","先拍十秒","位点又空了","两条路径","展墙上的答案"],"question":"如果只看最初十秒，能判断最终收集的氧气有多少吗？","topic":"催化与反应速率","labTitles":["活化能与催化","催化剂的再生"]},
+ de:{"title":["Wer zuerst voll ist,","gewinnt?"],"teaser":"Ein Foto nach zehn Sekunden, ein zweites am Ende. Warum brauchen die beiden Aufnahmen verschiedene Bildunterschriften?","shots":["Gleiche Startmenge","Nach zehn Sekunden","Die Stelle ist frei","Zwei Wege","Die Ausstellung"],"question":"Zeigt das erste Foto schon, wie viel Sauerstoff am Ende entsteht?","topic":"Katalyse und Reaktionsgeschwindigkeit","labTitles":["Aktivierungsenergie und Katalyse","Katalysatoren im Kreislauf"]},
+ en:{"title":["First to fill,","first to win?"],"teaser":"One photograph after ten seconds. Another when the reaction ends. Why do the two pictures need different captions?","shots":["An even start","Ten seconds in","The site is free again","Two paths","On display"],"question":"Can the first photo tell you how much oxygen will form in total?","topic":"Catalysis and reaction rate","labTitles":["Activation energy and catalysis","Regenerating a catalyst"]}
+},{
+ id:'057-hands',
+ subject:"mathe",
+ field:"figuren",
+ duration:"01:19",
+ file:"hands-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0074","0531","1012","1742","2312"],
+ at:[0,15,25,44,68],
+ labs:[["vSpace CC","G-B18","https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-B18"],["vSpace ZCode","FU-B04","https://familywangwang.github.io/vSpace_ZCode/#/funktionen/lineare-funktionen"]],
+ zh:{"title":["三点十五，","怎么还差一点？"],"teaser":"分针明明指着三，钟楼却一盏灯也没亮。先别去校时，放大看看短针的位置。","shots":["港口等灯","玻璃上的缝","回到三点整","最后两分钟","灯亮的时刻"],"question":"六点半，两根指针之间还差多少度？","topic":"指针夹角与相对角速度","labTitles":["时针与分针的夹角","一次函数的斜率与截距"]},
+ de:{"title":["Viertel nach drei.","Was fehlt noch?"],"teaser":"Der Minutenzeiger steht auf der Drei. Warum bleibt der Turm dunkel? Ein Blick auf den kurzen Zeiger hilft.","shots":["Warten am Hafen","Eine Lücke","Zurück auf drei","Die letzten zwei Minuten","Licht im Turm"],"question":"Welchen Winkel bilden die Zeiger um halb sieben?","topic":"Winkel und Winkelgeschwindigkeit","labTitles":["Winkel zwischen den Uhrzeigern","Steigung und Achsenabschnitt"]},
+ en:{"title":["Quarter past three.","Why the gap?"],"teaser":"The minute hand points to three, but the tower stays dark. Look closer at the short hand before setting the clock.","shots":["At the harbor","A small gap","Back to three","The last two minutes","Lights on"],"question":"How far apart are the hands at half past six?","topic":"Angles and angular speed","labTitles":["Angle between clock hands","Slope and intercept"]}
+},{
+ id:'056-pickup',
+ subject:"physik",
+ field:"elektrizitaet",
+ duration:"01:17",
+ file:"pickup-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0045","0411","0831","1275","1700"],
+ at:[0,10,25,39,56],
+ labs:[["vSpace CC","E-C17","https://familywangwang.github.io/vSpace_CC/lesson.html?id=E-C17"],["vSpace CC","S-B01","https://familywangwang.github.io/vSpace_CC/lesson.html?id=S-B01"]],
+ zh:{"title":["拔掉电源，","音箱还在听？"],"teaser":"话筒已经收走，录音台却留下一声鼓。跟着那根线，找出是谁在听。","shots":["多出一声鼓","追到纸盆","断开功放","银标换向","再敲两下"],"question":"如果把纸盆固定住，录音机还能收到同样的信号吗？","topic":"动圈拾音与频率","labTitles":["扬声器与麦克风","音调与频率"]},
+ de:{"title":["Hört die Box","ohne Strom?"],"teaser":"Alle Mikrofone sind weg. Wie kam der Trommelschlag auf die Aufnahme? Die Spur führt zur Box.","shots":["Ein Schlag zu viel","Die Membran","Verstärker trennen","Am Umkehrpunkt","Noch zwei Schläge"],"question":"Was ändert sich, wenn die Membran festgehalten wird?","topic":"Tauchspule und Frequenz","labTitles":["Lautsprecher und Mikrofon","Tonhöhe und Frequenz"]},
+ en:{"title":["Can a speaker listen","with the power off?"],"teaser":"The mics are packed away. Who recorded that last drumbeat? Follow the cable back to the speaker.","shots":["One last beat","Follow the cable","Disconnect the amp","At the turning point","Two more beats"],"question":"What signal would reach the recorder if the cone could not move?","topic":"Moving coils and frequency","labTitles":["Speaker and microphone","Pitch and frequency"]}
+},{
  id:'055-fizz',
  subject:"chemie",
  field:"stoffe",
