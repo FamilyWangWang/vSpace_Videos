@@ -7,9 +7,9 @@
 <meta name="description" content="vSpace Cinema · 科学短片馆。从一弯月牙到雨夜里的警笛，选一部短片，亲手做个实验。">
 <link rel="icon" href="mark.svg">
 <title>vSpace Cinema · 科学短片馆</title>
-<link rel="stylesheet" href="site.css?v=38">
-<script defer src="catalog.js?v=54"></script>
-<script defer src="site.js?v=12"></script>
+<link rel="stylesheet" href="site.css?v=39">
+<script defer src="catalog.js?v=55"></script>
+<script defer src="site.js?v=13"></script>
 </head>
 <body>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -68,6 +68,16 @@
     <button class="watch"><svg><use href="#play"/></svg><span data-copy="play"></span><time></time></button>
     <a class="try" data-section="experiments"><svg><use href="#lab"/></svg><span data-copy="try"></span></a>
    </div>
+  </div>
+ </section>
+ <section id="synopsis" aria-labelledby="synopsis-title" hidden>
+  <div class="synopsis-copy">
+   <h2 id="synopsis-title"></h2>
+   <p id="synopsis-lead"></p>
+   <div id="synopsis-body" hidden></div>
+   <button id="synopsis-toggle" type="button" aria-controls="synopsis-body" aria-expanded="false">
+    <span></span><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   </button>
   </div>
  </section>
  <section id="chapters" class="section">

@@ -99,6 +99,36 @@ function filter(sub,field){
  history.replaceState({slide:0},'',returnTo)
  library(sub,field)
 }
+function renderSynopsis(item, paragraphs) {
+ const section=$('#synopsis'), body=$('#synopsis-body'), toggle=$('#synopsis-toggle')
+ const labels={
+  zh:['短片简介','展开详情','收起'],
+  de:['Zum Kurzfilm','Mehr erfahren','Weniger anzeigen'],
+  en:['About this film','Read more','Show less']
+ }[lang]
+ const keepOpen=section.dataset.film===item.id && !body.hidden
+ section.dataset.film=item.id
+ section.hidden=!paragraphs?.length
+ $('#synopsis-title').textContent=labels[0]
+ $('#synopsis-lead').textContent=paragraphs?.[0]||''
+ body.replaceChildren(...(paragraphs||[]).slice(1).map(text=>{
+  const p=document.createElement('p')
+  p.textContent=text
+  return p
+ }))
+ toggle.hidden=!body.childElementCount
+ function expand(open) {
+  body.hidden=!open
+  toggle.setAttribute('aria-expanded',String(open))
+  toggle.querySelector('span').textContent=labels[open?2:1]
+ }
+ expand(keepOpen && !toggle.hidden)
+ toggle.onclick=()=>{
+  expand(body.hidden)
+  if(body.hidden && toggle.getBoundingClientRect().top<80) section.scrollIntoView({block:'start'})
+ }
+}
+
 function render(){
  const s=strings[lang]
  document.documentElement.lang=lang==='zh'?'zh-CN':lang
@@ -134,6 +164,7 @@ function render(){
  }
  $('#film-title').replaceChildren(...f.title.map(t=>{let b=document.createElement('span');b.textContent=t;return b}))
  $('#teaser').textContent=f.teaser
+ renderSynopsis(film,f.synopsis)
  $('.watch time').textContent=film.duration
  $('#meta').textContent=s.meta
  $('#question').textContent=f.question

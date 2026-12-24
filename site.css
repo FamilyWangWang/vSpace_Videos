@@ -701,3 +701,21 @@ small{font-size:12px}
  #spotlight #panorama:is([src*="059-spin"],[src*="060-reel"],[src*="061-slip"]){right:-8%}
  #keyart:is([src*="059-spin"],[src*="060-reel"],[src*="061-slip"]){left:16%;object-position:center}
 }
+
+/* A separate block keeps the image, title and controls still as the story opens. */
+#synopsis{padding:0 var(--pad) clamp(24px,3vw,54px);scroll-margin-top:84px}
+.synopsis-copy{max-width:47rem;color:#c1cedf;font-size:clamp(16px,1.08vw,19px);line-height:1.82}
+.synopsis-copy h2{margin:0 0 8px;color:#f1f6fc;font-size:1.08em;letter-spacing:.02em}
+.synopsis-copy p{margin:0;max-width:100%;text-wrap:pretty}
+#synopsis-lead{max-width:34em;text-wrap:balance}
+#synopsis-body p{margin-top:.8em}
+#synopsis-toggle{display:inline-flex;align-items:center;gap:7px;min-height:44px;background:transparent;border:0;padding:0 3px 0 0;color:#69edd8;font:inherit;font-size:.94em;font-weight:600;cursor:pointer}
+#synopsis-toggle:hover{color:white}
+#synopsis-toggle:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#synopsis-toggle[aria-expanded=true] svg{transform:rotate(180deg)}
+@media(min-width:741px){
+ .feature:has(+ #synopsis:not([hidden])){min-height:0;padding-top:clamp(110px,9vw,172px);padding-bottom:32px}
+}
+@media(max-width:740px){
+ .synopsis-copy{font-size:15px;line-height:1.75}
+}
