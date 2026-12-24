@@ -36,6 +36,48 @@ const subjects = {
 
 // Newest first. Each film keeps its own permanent ID, regardless of subject and sort order.
 const films = [{
+ id:"061-slip",
+ subject:"chemie",
+ field:"teilchen",
+ duration:"01:16",
+ file:"slip-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0126","0378","0810","1179","1685"],
+ at:[0,10,20,36,46],
+ labs:[["vSpace CC","B-C09","https://familywangwang.github.io/vSpace_CC/lesson.html?id=B-C09"],["vSpace ZCode","CT-C03","https://familywangwang.github.io/vSpace_ZCode/#/teilchen/ionen-ionengitter"]],
+ zh:{"title":["为什么一块弯，","一块裂？"],"teaser":"撤展时，金属书签弯了，盐晶却碎成两片。沿着同一条缝推一格，看看邻居换成了谁。","shots":["撤展当晚","透光的缝","盯住邻居","同号对齐","书签为何还连着"],"question":"如果沿缝移动两个格距，食盐模型里上下相邻的离子会是什么符号？","topic":"金属键与离子晶格","labTitles":["金属键与金属的延展性","离子与离子晶格"]},
+ de:{"title":["Warum biegt sich","nur das Metall?"],"teaser":"Das Lesezeichen ist verbogen, der Salzkristall zerbrochen. Was ändert sich an der Grenze zwischen zwei Schichten?","shots":["Beim Abbau","Licht im Spalt","Die Nachbarn","Gleiche Ladungen","Was Metall zusammenhält"],"question":"Welche Ladungen stehen sich nach einer Verschiebung um zwei Plätze gegenüber?","topic":"Metallbindung und Ionengitter","labTitles":["Metallbindung und Verformbarkeit","Ionen und Ionengitter"]},
+ en:{"title":["Why does one bend","and the other break?"],"teaser":"A metal bookmark bends. The salt crystal beside it splits. Move one layer and watch who ends up next door.","shots":["Packing up","Light in the gap","Track the neighbours","Like charges","What holds metal together"],"question":"Which charges would face each other after a shift of two lattice spacings?","topic":"Metallic bonding and ionic lattices","labTitles":["Metallic bonding and malleability","Ions and ionic lattices"]}
+},
+{
+ id:"060-reel",
+ subject:"mathe",
+ field:"figuren",
+ duration:"01:21",
+ file:"reel-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0060","0382","0714","1138","2040"],
+ at:[0,10,15,31,54],
+ labs:[["vSpace CC","G-C20","https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-C20"],["vSpace ZCode","GM-B01","https://familywangwang.github.io/vSpace_ZCode/#/groessen/flaechen-zerlegen"]],
+ zh:{"title":["剩下半卷，","还够放半场吗？"],"teaser":"卷盘正好到中线，放映却提前结束了。把两个红色片头对齐，重新量一遍。","shots":["提前黑屏","旧刻线","比一圈","胶片的侧面","重刻半程线"],"question":"卷芯和满卷半径不变，胶片厚度翻倍，能装下多长的胶片？","topic":"圆环面积与卷长","labTitles":["一卷纸有多长？","割补法与面积守恒"]},
+ de:{"title":["Halbe Rolle,","halber Film?"],"teaser":"Die Rolle steht auf der mittleren Marke. Trotzdem geht das Licht zu früh aus. Zwei rote Filmenden bringen uns auf die Spur.","shots":["Zu früh dunkel","Die alte Marke","Eine Runde","Im Querschnitt","Die neue Marke"],"question":"Wie viel Film passt auf dieselbe Rolle, wenn er doppelt so dick ist?","topic":"Kreisring und Filmlänge","labTitles":["Wie lang ist die Papierrolle?","Flächen zerlegen und ergänzen"]},
+ en:{"title":["Half a reel,","half a show?"],"teaser":"The film reaches the middle mark, but the screen goes dark early. Line up two red leaders to find the faulty measurement.","shots":["Early blackout","The old mark","One turn","An edge view","A new halfway mark"],"question":"How much film would fit if the film were twice as thick and both radii stayed the same?","topic":"Ring area and film length","labTitles":["How long is a paper roll?","Rearranging shapes without changing area"]}
+},
+{
+ id:"059-spin",
+ subject:"physik",
+ field:"mechanik",
+ duration:"01:18",
+ file:"spin-v01-zh.mp4",
+ poster:"cinema",
+ stills:["0037","0302","0618","0973","1743"],
+ at:[0,5,20,26,46],
+ labs:[["vSpace CC","M-D08","https://familywangwang.github.io/vSpace_CC/lesson.html?id=M-D08"],["vSpace CC","M-D07","https://familywangwang.github.io/vSpace_CC/lesson.html?id=M-D07"]],
+ zh:{"title":["谁又推了","转椅一把？"],"teaser":"白点每过光门一次就响一声。演员双脚离地，声音却越来越密。","shots":["动捕棚里","白点追上来","检查鞋底","叠起两条轨道","伸回旧标记"],"question":"如果只把两只配重伸回一半，提示音会回到原来的节拍吗？","topic":"角动量守恒","labTitles":["角动量与角动量守恒","转动惯量"]},
+ de:{"title":["Wer gab dem Stuhl","noch einen Schubs?"],"teaser":"Bei jeder Runde piept es einmal. Die Füße sind in der Luft. Warum folgen die Töne plötzlich so schnell aufeinander?","shots":["Im Studio","Der weiße Punkt","Blick auf die Schuhe","Zwei Bahnen","Arme wieder raus"],"question":"Was hörst du, wenn die Gewichte nur halb so weit zurückwandern?","topic":"Drehimpulserhaltung","labTitles":["Drehimpuls und Drehimpulserhaltung","Das Trägheitsmoment"]},
+ en:{"title":["Who spun the chair","even faster?"],"teaser":"The sensor beeps once a turn. Both feet are off the floor, yet the beeps get closer together. Who gave the chair a push?","shots":["In the studio","The white dot","Check the boots","Two orbits","Arms out again"],"question":"Will the original timing return if the weights go only halfway back?","topic":"Conservation of angular momentum","labTitles":["Angular momentum and its conservation","Moment of inertia"]}
+},
+{
  id:'058-finish',
  subject:"chemie",
  field:"kinetik",
