@@ -1018,19 +1018,19 @@ zh:{synopsis:["水上音乐会要用喷泉开场。水流每穿过一个光环�
    ['vSpace CC','S-B04','https://familywangwang.github.io/vSpace_CC/lesson.html?id=S-B04'],
    ['vSpace ZCode','SW-B04','https://familywangwang.github.io/vSpace_ZCode/#/schwingungen/echolot']
  ],
- zh:{
+ zh:{synopsis:["露营那晚，我在山谷里给短片采音。金属杯只敲了一下，耳机里却响了两声。对岸也有人在敲杯子吗？","我换了个暗号，连敲两下，停一拍，再敲一下。过了一小会儿，对面把整串节奏原样送了回来。我翻回最初的录音，把两次声音刚响起的地方标出来，正好隔了 0.60 秒。","从营地上方看，声音穿过山谷，碰到岩壁，又沿着来路折回，第二次被录音机收到。按当时的条件，声音一秒约走 343 米，0.60 秒就走了约 206 米。","我差点把这个数当成岩壁到营地的距离。可录音机就在杯子旁边，这段时间里，声音已经走了一个来回，第二声就是回声。把路程分成两半，岩壁离我约 103 米。一只杯子，竟然也能用来测距离。"],
    title:['山谷里的第二声'],teaser:'只敲了一下杯子，录音机却收到了两声。戴上耳机，听听对岸能不能跟上我的暗号。',
    shots:['营地采音','敲杯子','望向对岸','回放录音','追踪声路'],
    question:'如果朝岩壁走近一半，再敲一次，两声之间会隔多久？',
    topic:'回声测距',labTitles:['回声','回声与回声测距']
  },
- en:{
+ en:{synopsis:["I’m camping in a valley, recording sounds for a short film. I tap my metal cup once and hear two taps in my headphones. Is someone on the far bank tapping a cup too?","I try a secret signal. Two taps, a pause, then one more. A moment later the exact rhythm comes back. I replay the first recording and mark where each sound begins. The two marks are exactly 0.60 seconds apart.","From above I trace the sound across the valley. It hits the rock face and travels back to the recorder as an echo. In these conditions sound travels about 343 metres a second. In 0.60 seconds it covers roughly 206 metres.","I almost write that down as the distance to the cliff. But the recorder is right beside the cup. The echo has already made the round trip. Half the distance puts the cliff about 103 metres away. I’ve measured a valley with a cup."],
    title:['The second','sound'],teaser:'One tap on my mug, two sounds on the recording. Can the far bank copy a rhythm too?',
    shots:['At camp','One tap','Across the water','Playback','Follow the sound'],
    question:'If you move halfway to the cliff, how long will you wait for the echo?',
    topic:'Echo ranging',labTitles:['Echoes','Echo sounding']
  },
- de:{
+ de:{synopsis:["Beim Zelten im Tal nehme ich Geräusche für einen Kurzfilm auf. Ich schlage einmal gegen meinen Metallbecher und höre im Kopfhörer zwei Schläge. Sitzt am anderen Ufer auch jemand mit einem Becher?","Ich probiere ein geheimes Zeichen. Zwei Schläge, eine Pause, noch ein Schlag. Kurz darauf kommt genau derselbe Rhythmus zurück. In der ersten Aufnahme markiere ich den Beginn der beiden Töne. Dazwischen liegen genau 0,60 Sekunden.","Von oben verfolge ich den Weg des Schalls. Er durchquert das Tal, trifft auf die Felswand und kehrt als Echo zum Mikrofon zurück. Unter diesen Bedingungen legt er rund 343 Meter pro Sekunde zurück. In 0,60 Sekunden sind das etwa 206 Meter.","Fast hätte ich diese Zahl als Entfernung zur Wand aufgeschrieben. Aber das Mikrofon steht direkt neben dem Becher. Die Zeit umfasst Hinweg und Rückweg. Die Hälfte der Strecke ergibt rund 103 Meter bis zur Wand. Mein Becher hat mir beim Messen geholfen."],
    title:['Der zweite','Klang'],teaser:'Ein Schlag an den Becher, zwei Töne auf der Aufnahme. Kann die Felswand auch meinen Rhythmus nachmachen?',
    shots:['Im Lager','Ein Schlag','Am anderen Ufer','Aufnahme','Schallweg'],
    question:'Wie lange dauert das Echo auf halber Strecke zur Felswand?',
@@ -1043,19 +1043,19 @@ zh:{synopsis:["水上音乐会要用喷泉开场。水流每穿过一个光环�
    ['vSpace CC','T-C01','https://familywangwang.github.io/vSpace_CC/lesson.html?id=T-C01'],
    ['vSpace ZCode','CS-B03','https://familywangwang.github.io/vSpace_ZCode/#/stoffe/papierchromatografie']
  ],
- zh:{
+ zh:{synopsis:["我用同一支黑笔，在两条一样的滤纸上各点了一下。左边用水，黄色跑得最远。右边换成乙醇，我还押黄色。","拉开遮住右边的帘子，最上面竟然是蓝色，黄色落在最后。我从铅笔线量起，两边的溶剂前沿都走了十厘米。比的是前沿走到同样远的那一刻，两边用的时间未必相同。","我跟着黄色染料往上走。它一会儿随溶剂前进，一会儿被纸纤维吸附，暂时停下。等它离开纤维，又能跟着往上走。换了溶剂，染料能跟着走多远也变了。","这次黄色在水里走了 8.2 厘米，在乙醇里只走了 4.5 厘米。我把右边的选择翻成蓝色。纸上看得见三条色带，黑墨水里就一定只有三种染料吗？也许还有染料叠在一起。"],
    title:['黑墨水里藏了','几种颜色？'],teaser:"同一支笔，同样的黑点。第一张滤纸上黄色走得最远。换一种溶剂，你猜它还能排第一吗？",
    shots:["两枚黑点","先看左边","押一种颜色","纸纤维之间","量一量"],
    question:"把黑墨水换成绿色墨水，再换一次溶剂。哪条色带离起点最远？",
    topic:'纸色谱',labTitles:['色谱法','纸色谱与萃取']
  },
- en:{
+ en:{synopsis:["I put a dot from the same black pen on two identical strips of filter paper. On the left, water carries yellow furthest. On the right I use ethanol. My bet is on yellow again.","I pull back the screen. Blue is out in front on the right, with yellow last. Measuring from the pencil line, I check that both solvent fronts have travelled ten centimetres. They needn’t have taken the same time to get there.","I follow the yellow dye. Sometimes it travels with the solvent. Sometimes it clings to a paper fibre while the solvent moves on. When it comes loose, it can travel again. Changing the solvent changes how far the dye gets.","Yellow travelled 8.2 centimetres in water and only 4.5 in ethanol. I change my pick on the right to blue. Paper chromatography has revealed three bands. Does that mean exactly three dyes? Some could still be overlapping."],
    title:['How many colours','hide in black ink?'],teaser:"One pen leaves two black dots. Yellow travels farthest on the first strip. Will it still lead when we change the solvent?",
    shots:["Two ink dots","The first strip","Make a guess","Paper fibres","Measure"],
    question:"Try green ink with both solvents. Which band travels farthest in each case?",
    topic:'Paper chromatography',labTitles:['Chromatography','Paper chromatography and extraction']
  },
- de:{
+ de:{synopsis:["Mit demselben schwarzen Stift setze ich je einen Punkt auf zwei gleiche Filterpapierstreifen. Links steigt mit Wasser Gelb am weitesten. Rechts verwende ich Ethanol. Ich tippe wieder auf Gelb.","Ich ziehe den Vorhang weg. Rechts liegt Blau vorn und Gelb ganz hinten. Vom Bleistiftstrich aus ist die Flüssigkeit auf beiden Streifen zehn Zentimeter weit gestiegen. Bis dahin kann es unterschiedlich lange gedauert haben.","Ich folge dem gelben Farbstoff. Mal nimmt ihn das Lösungsmittel mit, mal bleibt er eine Weile an einer Papierfaser haften. Wenn er sich löst, wandert er weiter. Mit dem Lösungsmittel ändert sich auch, wie weit er mitkommt.","Mit Wasser hat Gelb 8,2 Zentimeter geschafft, mit Ethanol nur 4,5. Ich ändere meinen Tipp für rechts auf Blau. Die Papierchromatografie zeigt drei Farbbänder. Sind es genau drei Farbstoffe? Mehrere könnten am selben Ort gelandet sein."],
    title:['Was steckt in','schwarzer Tinte?'],teaser:"Ein Stift, zwei schwarze Punkte. Auf dem ersten Streifen wandert Gelb am weitesten. Bleibt es mit einem anderen Lösungsmittel vorn?",
    shots:["Zwei Punkte","Erster Streifen","Dein Tipp","Papierfasern","Nachmessen"],
    question:"Probiere grüne Tinte mit beiden Lösungsmitteln aus. Welche Farbe kommt jeweils am weitesten?",
@@ -1068,19 +1068,19 @@ zh:{synopsis:["水上音乐会要用喷泉开场。水流每穿过一个光环�
    ['vSpace CC','P-C03','https://familywangwang.github.io/vSpace_CC/lesson.html?id=P-C03'],
    ['vSpace ZCode','ST-B04','https://familywangwang.github.io/vSpace_ZCode/#/stochastik/simulationen']
  ],
- zh:{
+ zh:{synopsis:["空间站的三扇舱门后藏着一枚能量芯。你选了 A，系统打开空门 C。现在只剩两扇门，留在 A，还是换到 B？","先看清系统怎么选。能量芯藏在每扇门后的机会相等。系统知道它在哪儿，每次都要打开一扇你没选的空门，再给你一次换门的机会。如果有两扇空门可开，系统就从中随机挑一扇，两扇机会各半。","把三种藏法排成三行，第一手都选 A。芯在 A 时，系统无论开哪扇门，换了都会输。芯在 B 时，系统只能开 C，换门正好拿到 B 里的芯。芯在 C 时，系统只能开 B，换门又赢一回。","看着三排金框，规律就清楚了。只要第一手没选中，换门就赢。按这套规则，每次都换能赢三分之二，始终守住 A 只能赢三分之一。"],
    title:['最后两扇门，','换吗？'],teaser:"你选了 A。系统知道能量芯在哪儿，特意打开一扇空门。最后两扇门，机会一样吗？",
    shots:["先选 A","空门开了","换不换","三种藏法","数数金框"],
    question:"如果芯在 A，系统也可以开 B。这会改变坚持和换门的胜负吗？",
    topic:'三门问题',labTitles:['三门问题','概率模拟与三门问题']
  },
- en:{
+ en:{synopsis:["A power core is hidden behind one of three doors on a space station. You pick A. The system opens C to reveal an empty bay. With two doors left, do you stay with A or switch to B?","Each hiding place is equally likely. The system knows where the core is. It always opens an empty door you didn’t choose and always lets you switch. If it has two empty doors to choose from, it picks one at random with equal chances.","Line up all three hiding places in rows. Your first choice is A every time. If the core is in A, switching loses whichever door opens. If it’s in B, the system must open C. Switch to B and you win. If it’s in C, the system has to open B and switching takes you to C.","Look at the gold frames. Switching wins whenever your first choice missed. Under these rules, always switching wins two times out of three. Always staying with A wins one time out of three."],
    title:['Two doors left.','Switch?'],teaser:"You pick A. The system knows where the core is and opens an empty bay. Are the two remaining doors equally likely to hide it?",
    shots:["Pick A","An empty bay","Stay or switch?","Three hiding spots","Count the hits"],
    question:"If the core is in A, the system could open B instead of C. Would that change which strategy wins?",
    topic:'The Monty Hall problem',labTitles:['The Monty Hall problem','Probability simulations']
  },
- de:{
+ de:{synopsis:["Hinter einer von drei Türen der Raumstation liegt ein Energiekern. Du wählst A. Das System öffnet C und zeigt ein leeres Fach. Bleibst du bei A oder wechselst du zu B?","Alle drei Verstecke sind gleich wahrscheinlich. Das System kennt das Versteck und öffnet immer eine leere Tür, die du nicht gewählt hast. Danach darfst du jedes Mal wechseln. Kommen zwei leere Türen infrage, wählt es eine davon aus, mit gleicher Chance für jede Tür.","Wir legen die drei Verstecke in drei Reihen untereinander. Deine erste Wahl bleibt A. Liegt der Kern dort, verlierst du beim Wechseln, egal welche Tür aufgeht. Liegt er hinter B, muss C aufgehen. Du wechselst zu B und gewinnst. Liegt er hinter C, muss B aufgehen und der Wechsel führt dich zu C.","Die goldenen Rahmen zeigen es. Bei jedem anfänglichen Fehlgriff gewinnt der Wechsel. Unter diesen Regeln gewinnt die Strategie „immer wechseln“ in zwei von drei Fällen. Mit „immer bei A bleiben“ gewinnst du in einem von drei."],
    title:['Zwei Türen übrig.','Wechseln?'],teaser:"Du wählst A. Das System weiß, wo der Kern steckt, und öffnet eine leere Kammer. Sind beide übrigen Türen gleich wahrscheinlich?",
    shots:["Wahl von A","Leere Kammer","Wechseln?","Drei Verstecke","Treffer zählen"],
    question:"Der Kern liegt in A. Was ändert sich für die beiden Strategien, wenn das System B statt C öffnet?",
@@ -1093,19 +1093,19 @@ zh:{synopsis:["水上音乐会要用喷泉开场。水流每穿过一个光环�
    ['vSpace CC','O-B05','https://familywangwang.github.io/vSpace_CC/lesson.html?id=O-B05'],
    ['vSpace ZCode','OP-B08','https://familywangwang.github.io/vSpace_ZCode/#/optik/totalreflexion']
  ],
- zh:{
+ zh:{synopsis:["我潜到水下，想给岸上的 5 号牌拍张照片。镜头明明还朝上，取景框里怎么多了一圈装在池底的橙灯？","我跟着灯光走了一趟。它先碰到水面，又折回相机。换到光学台，让光从有机玻璃射向空气，一部分光透了出去，一部分反射回来。我从垂直于表面的虚线开始量角度。","入射角 42 度时，透出的光几乎贴着表面走。再转一度，上方的光点消失了。把有机玻璃换成水，同样是 43 度，还有光透出去。原来从水射向空气，发生全反射要超过约 48.8 度的临界角。","池底那束光以 59 度射向水面，难怪水面像一面镜子。我把镜头转回去，接住从岸上透进水里的光。橙色光环退到下方，5 号牌终于对上了焦。"],
    title:['光去哪儿了？'],teaser:"水下相机对准岸上的 5 号牌。镜头还朝着水面，怎么拍到了池底的橙色灯环？",
    shots:["水下取景","追踪橙光","只转一度","换成水","找回号码牌"],
    question:"把入射角固定在 45°，分别让光从水和有机玻璃射向空气。哪一次还有光透出？",
    topic:'全反射',labTitles:['全反射','全反射与临界角']
  },
- en:{
+ en:{synopsis:["I’m underwater trying to photograph the number 5 sign at the edge of the pool. My camera is still pointing up. Why can I see a ring of orange lights fixed to the bottom?","I follow the light up to the surface and back down to my camera. On an optics bench I aim light from acrylic towards air. Some gets through and some reflects back. I measure the incoming angle from a line perpendicular to the surface.","At 42 degrees the light that gets through almost skims the surface. One more degree and the spot above disappears. I swap the acrylic for water. At the same 43 degrees some light still gets through. From water to air, total internal reflection sets in above a critical angle of about 48.8 degrees.","The light from the pool floor hits the surface at 59 degrees. No wonder it acts like a mirror. I turn back to catch the light entering the water from the poolside. The orange ring slips down and the number 5 comes into focus."],
    title:['Where did','the light go?'],teaser:"I aim my underwater camera at the number 5 above the pool. Why can I see the orange ring on the bottom when I’m still looking up?",
    shots:["Underwater","Follow the light","One degree","Try water","Back to 5"],
    question:"Set the angle of incidence to 45°. When does light still pass into the air, from water or from acrylic?",
    topic:'Total internal reflection',labTitles:['Total internal reflection','The critical angle']
  },
- de:{
+ de:{synopsis:["Unter Wasser will ich das Schild mit der Nummer 5 am Beckenrand fotografieren. Die Kamera zeigt nach oben. Wieso sehe ich einen Ring aus orangefarbenen Lampen, die am Beckenboden sitzen?","Ich folge dem Licht bis zur Wasseroberfläche und von dort zurück zur Kamera. Auf dem Versuchstisch schicke ich Licht aus Acrylglas in Richtung Luft. Ein Teil tritt aus, ein Teil wird reflektiert. Den Einfallswinkel messe ich vom Lot aus.","Bei 42 Grad läuft der austretende Strahl fast parallel zur Oberfläche. Ein Grad mehr und der Lichtpunkt oben verschwindet. Mit Wasser statt Acrylglas tritt bei 43 Grad noch Licht aus. Beim Übergang von Wasser zu Luft setzt die Totalreflexion erst oberhalb des Grenzwinkels von rund 48,8 Grad ein.","Das Licht vom Beckenboden trifft unter 59 Grad auf die Wasseroberfläche. Sie wirkt wie ein Spiegel. Ich drehe die Kamera zurück ins Licht vom Beckenrand. Der orangefarbene Ring rückt nach unten und die Nummer 5 ist wieder scharf."],
    title:['Wo bleibt','das Licht?'],teaser:"Unter Wasser richte ich die Kamera auf die 5 am Beckenrand. Wie kommt der orange Leuchtring vom Boden ins Bild, obwohl ich nach oben schaue?",
    shots:["Unter Wasser","Dem Licht nach","Ein Grad mehr","Mit Wasser","Zurück zur 5"],
    question:"Stell den Einfallswinkel auf 45°. Aus welchem Stoff gelangt noch Licht in die Luft, aus Wasser oder aus Plexiglas?",
@@ -1118,19 +1118,19 @@ zh:{synopsis:["水上音乐会要用喷泉开场。水流每穿过一个光环�
    ['vSpace CC','H-C01','https://familywangwang.github.io/vSpace_CC/lesson.html?id=H-C01'],
    ['vSpace ZCode','CB-C01','https://familywangwang.github.io/vSpace_ZCode/#/saeuren/saeuren-basen-alltag']
  ],
- zh:{
+ zh:{synopsis:["三滴液体同时落进三支试管，左边变橙，中间变绿，右边变蓝。我沿着管路倒放，想看看谁换了滴液。","追到尽头，三条管路竟然接着同一瓶通用指示剂。再看左边的试管，橙色最先出现在滴液碰到样品的地方，接着被液流卷进去，色带的边缘慢慢散开。","我把画面停在那抹橙色上，让同样的白光依次穿过三支试管。左边的蓝光被吸收得更多，透过来的光合在一起看着偏橙。换了酸碱环境，指示剂吸收的光也会变。右边透出的光里，蓝光占得更多。","对照这瓶试剂的色卡，蓝色那管呈碱性。可要是再来一管橙色，我能认定它和左边装的一样吗？颜色只能帮我估计 pH 范围，不同物质的 pH 也可能很接近。"],
    title:['同一滴，','三种颜色？'],teaser:"三滴液体同时落下，管里却出现了三种颜色。把画面倒回去，看看它们到底来自哪一瓶。",
    shots:["三滴落下","倒放追踪","橙色羽流","光去了哪儿","比色"],
    question:"两份样品都让通用指示剂变成橙色。只凭这个现象，能认定它们是同一种物质吗？",
    topic:'通用指示剂与 pH',labTitles:['指示剂和 pH 值','日常生活中的酸和碱']
  },
- en:{
+ en:{synopsis:["Three drops fall into three test tubes together. Orange on the left, green in the middle, blue on the right. I run the footage backwards along the tubes. Did someone switch the drops?","All three lines lead to the same bottle of universal indicator. In the left tube a flash of orange appears where the drop first touches the sample. The moving liquid curls the colour inwards and the edges spread out.","I pause on the orange streak. The same white light passes through each sample. On the left more of the blue light is absorbed. The light that gets through looks orange in combination. The indicator absorbs different parts of the light as the pH changes. On the right a larger share of the transmitted light is blue.","On the chart for this indicator, blue means alkaline. Would another orange sample contain the same substance as the first? Colour gives me a rough pH range. Different substances can give very similar readings."],
    title:['Same liquid,','three colours?'],teaser:"Three drops fall together and three colours appear. Rewind to find where the drops came from, then follow the light through each sample.",
    shots:["Three drops","Rewind","Orange plume","Light and dye","Compare"],
    question:"Two samples turn the indicator orange. Is that enough to identify them as the same substance?",
    topic:'Universal indicator and pH',labTitles:['Indicators and pH','Everyday acids and bases']
  },
- de:{
+ de:{synopsis:["Drei Tropfen fallen gleichzeitig in drei Reagenzgläser. Links wird es orange, in der Mitte grün und rechts blau. Ich verfolge die Schläuche rückwärts. Hat jemand die Flüssigkeit ausgetauscht?","Alle drei Schläuche führen zu derselben Flasche Universalindikator. Links erscheint das erste Orange dort, wo der Tropfen die Probe berührt. Die Strömung zieht die Farbe mit und die Ränder werden breiter.","Ich halte das Bild beim orangefarbenen Streifen an. Durch alle drei Proben fällt dasselbe weiße Licht. Links wird besonders viel blaues Licht absorbiert. Das übrige Licht wirkt zusammen orange. Je nach pH-Wert nimmt der Indikator andere Anteile des Lichts auf. Rechts kommt ein größerer Blauanteil durch.","Auf der Farbkarte zu dieser Flasche steht Blau für eine basische Probe. Wäre eine weitere orangefarbene Probe derselbe Stoff wie links? Die Farbe grenzt den pH-Wert nur ungefähr ein. Verschiedene Stoffe können ähnliche pH-Werte ergeben."],
    title:['Eine Lösung,','drei Farben?'],teaser:"Drei Tropfen fallen gleichzeitig. Drei Farben erscheinen. Spule zurück und finde heraus, aus welcher Flasche die Tropfen kommen.",
    shots:["Drei Tropfen","Rücklauf","Orange Spur","Licht und Farbe","Farbvergleich"],
    question:"Zwei Proben färben den Indikator orange. Reicht das, um in beiden denselben Stoff zu erkennen?",
@@ -1143,19 +1143,19 @@ zh:{synopsis:["水上音乐会要用喷泉开场。水流每穿过一个光环�
    ['vSpace CC','G-C09','https://familywangwang.github.io/vSpace_CC/lesson.html?id=G-C09'],
    ['vSpace ZCode','PY-C01','https://familywangwang.github.io/vSpace_ZCode/#/pythagoras/satz-des-pythagoras']
  ],
- zh:{
+ zh:{synopsis:["两台磁吸车要从正方体的一个顶点跑到对面的顶点。车速一样，都只能贴着表面跑。我让青车晚出发一秒，它还有机会吗？","橙车先冲向一个顶角，青车却瞄准了那条棱的中点。两辆车翻过同一条棱，终点先亮起的竟是青色。计时器没错，青车也没加速。","我沿着那条棱，把两辆车跑过的两个面摊平。橙车先走一个正方形的对角线，再沿着一条棱跑到终点。青车的两段路接起来，恰好是整个长方形的一条对角线。","正方体的棱长十米。把两条路一比，青车少跑了约 1.78 米。每秒一米，省下的时间足够追回一秒，还能早到约 0.78 秒。要是让它晚出发两秒呢？"],
    title:['晚出发一秒，','谁先到？'],teaser:'两台车速度一样。沿着正方体表面跑，能靠选路追回一秒吗？',
    shots:['挑战规则','延迟发车','跨棱竞速','摊平赛道','慢动作冲线'],
    question:'把正方体的棱长缩短一半。青车还追得上吗？',
    topic:'表面上的最短路径',labTitles:['表面上的最短路径','勾股定理']
  },
- en:{
+ en:{synopsis:["Two magnetic cars race between opposite corners of a cube. They travel at the same speed and have to stay on the surface. Can the turquoise car win if I start it a second late?","Orange heads for a corner. Turquoise aims for the midpoint of an edge. Both cross the same edge, yet the finish light flashes turquoise first. The clock is right and the car never sped up.","I unfold the two faces along their shared edge. Orange went diagonally across one square and then along an edge. The two parts of the turquoise route now form a single straight line, the diagonal of the whole rectangle.","Each edge of the cube is ten metres long. Comparing the routes, turquoise saves about 1.78 metres. At one metre a second that makes up the lost second with about 0.78 seconds to spare. What if I delay its start by two seconds?"],
    title:['A second late.','Who wins?'],teaser:'Two rovers, one speed. Can a shortcut across a cube make up a second?',
    shots:['The rules','Delayed start','Over the edge','Unfold the track','Slow-motion finish'],
    question:'Halve the edge length of the cube. Can the cyan rover still catch up?',
    topic:'Shortest paths',labTitles:['Shortest paths on surfaces','Pythagorean theorem']
  },
- de:{
+ de:{synopsis:["Zwei Magnetautos fahren von einer Würfelecke zur gegenüberliegenden. Beide sind gleich schnell und dürfen nur über die Oberfläche fahren. Hat das türkisfarbene Auto noch eine Chance, wenn es eine Sekunde später startet?","Orange steuert direkt auf eine Ecke zu. Türkis zielt auf die Mitte einer Kante. Beide fahren über dieselbe Kante. Im Ziel leuchtet zuerst Türkis auf. Die Uhr stimmt und das Auto ist nicht schneller geworden.","Ich klappe die beiden befahrenen Flächen an der gemeinsamen Kante auf. Orange fährt erst über die Diagonale eines Quadrats und dann an einer Kante entlang. Die beiden Abschnitte von Türkis bilden zusammen eine gerade Linie, die Diagonale des ganzen Rechtecks.","Bei zehn Metern Kantenlänge spart Türkis rund 1,78 Meter. Bei einem Meter pro Sekunde holt der türkise Wagen die verlorene Sekunde auf und kommt etwa 0,78 Sekunden früher an. Und wenn es zwei Sekunden später startet?"],
    title:['Eine Sekunde später.','Wer gewinnt?'],teaser:'Zwei Rover, gleiches Tempo. Spart der kürzere Weg über den Würfel eine Sekunde?',
    shots:['Die Regeln','Späterer Start','Über die Kante','Strecke aufklappen','Ziel in Zeitlupe'],
    question:'Halbiere die Kantenlänge des Würfels. Holt der türkise Rover noch auf?',
@@ -1172,17 +1172,17 @@ zh:{synopsis:["水上音乐会要用喷泉开场。水流每穿过一个光环�
    ['Moon · NASA’s Scientific Visualization Studio','https://svs.gsfc.nasa.gov/4720/'],
    ['Blue Marble · Reto Stockli, NASA’s Goddard Space Flight Center','https://svs.gsfc.nasa.gov/12564/']
  ],
- zh:{
+ zh:{synopsis:["今晚我只想拍一弯月牙。把曝光时间拉长，照片里竟然多出一片月海的暗纹。月球上明明已经入夜，哪来的光？","我翻出天文社这十天的观测记录。平时，太阳照亮大约半个月球，可月球绕着地球走，我们看得见的那部分亮面也跟着变。今晚从地球望去，月面只有约一成是亮的。","把时间停在这一刻，换到月球上回望地球。眼前这颗蓝色星球，亮面竟占了九成。可地球的亮面，和我拍到的那片暗纹有什么关系？","阳光先照到地球，一部分被反射到月球的夜面，月面又把其中的一点光反射回我的镜头。这层微光叫地照。照片里是月亮，帮我照出月海的，却是脚下的地球。"],
    title:['月牙之外'],teaser:'拍一弯月牙，为什么连暗处的月海也拍到了？',
    shots:['月牙里的暗纹','回放十天的月相','从月球看地球','追踪那束光'],
    question:'把月球移到满月的位置。从月面回望，地球还会这么亮吗？',topic:'月相'
  },
- de:{
+ de:{synopsis:["Heute Abend wollte ich nur die schmale Mondsichel fotografieren. Nach einer längeren Belichtung erkenne ich im dunklen Teil sogar die Umrisse eines Mondmeers. Woher kommt dort nachts das Licht?","Ich blättere durch die letzten zehn Tage im Beobachtungsbuch unserer Astronomie-AG. Die Sonne beleuchtet normalerweise etwa die Hälfte des Mondes. Wie viel wir davon sehen, ändert sich auf seiner Bahn um die Erde. Heute ist nur rund ein Zehntel der sichtbaren Mondscheibe hell.","Ich halte die Zeit an und schaue vom Mond zur Erde zurück. Von der blauen Scheibe sind jetzt rund neun Zehntel beleuchtet. Ich folge dem Sonnenlicht und entdecke, wie es die Nachtseite des Mondes erreicht.","Die Erde wirft einen Teil des Sonnenlichts zum Mond. Von dort gelangt ein kleiner Teil zurück in mein Objektiv. Dieses schwache Leuchten heißt Erdschein. Auf dem Foto ist der Mond. Das Licht für die dunklen Flecken hat die Erde unter meinen Füßen geliefert."],
    title:['Jenseits der','Mondsichel'],teaser:'Warum zeigt das Foto einer Mondsichel auch die Mondmeere im Schatten?',
    shots:['Spuren im Dunkeln','Zehn Tage im Zeitraffer','Blick auf die Erde','Dem Licht auf der Spur'],
    question:'Stell den Vollmond ein. Wie hell wäre die Erde jetzt vom Mond aus?',topic:'Mondphasen'
  },
- en:{
+ en:{synopsis:["All I wanted tonight was a photo of the crescent Moon. I lengthen the exposure and the dark outline of a lunar sea appears beyond the crescent. It’s night there. Where did the light come from?","I turn back through ten days of observations in our astronomy club’s log. The Sun lights about half the Moon. How much of that half we see changes as the Moon orbits Earth. Tonight only about a tenth of the disc facing us is sunlit.","I freeze that moment and look back from the Moon. About nine tenths of Earth’s blue disc is in sunlight. I follow the light to see how it reaches the lunar night.","Earth reflects some sunlight onto the night side of the Moon. The lunar surface reflects a little of it back into my camera. That faint glow is called earthshine. I photographed the Moon, but the light that revealed the lunar sea came from the planet beneath my feet."],
    title:['Beyond the','Crescent'],teaser:'How can a photo of a thin crescent reveal plains in the lunar night?',
    shots:['Hidden in the shadow','Ten days of moon phases','Earth from the Moon','Tracing the light'],
    question:'Move the Moon to its full phase. How bright would Earth look from the Moon now?',topic:'Moon phases'
@@ -1195,21 +1195,21 @@ zh:{synopsis:["水上音乐会要用喷泉开场。水流每穿过一个光环�
   ['vSpace CC','S-D04','https://familywangwang.github.io/vSpace_CC/lesson.html?id=S-D04'],
   ['vSpace ZCode','SW-D03','https://familywangwang.github.io/vSpace_ZCode/#/schwingungen/doppler']
  ],
- zh: {
+ zh: {synopsis:["雨夜，一辆救护车从我身边驶过。警笛声分明从高滑到了低，可车里的人说，从头到尾只有一个音。","我们各留了一段录音，先把地点藏起来，只听 A 和 B。A 里能听出车经过时音调往下滑，B 却一直稳稳地响着。揭开标签，B 录在车里，听的人和警笛一起移动。","我把路边那一段放慢，看声波一圈圈散开。车往前走，每一圈的圆心却留在发声时的位置。车靠近时，前方的波峰挤得更密，每秒到达我耳边的波峰更多，音调就高。","等车开远，后面的波峰隔得更开，音调也低了。原来没人换音，两段录音都对。这就是多普勒效应。要是车停下，换我朝它跑呢？"],
    title:['谁偷偷','换了音？'],
    teaser:'同一辆救护车，车里和路边听到的声音一样吗？',
    shots:['雨夜里的警笛','听音挑战','揭晓录音','让声音现形'],
    question:'把车停下来，换成你向声源跑去。听到的音调还会变吗？',
    topic:'多普勒效应'
  },
- de: {
+ de: {synopsis:["In einer Regennacht fährt ein Rettungswagen an mir vorbei. Ich höre genau, wie der Ton der Sirene tiefer wird. Im Wagen hat man die ganze Zeit nur einen gleichbleibenden Ton gehört. Wie passt das zusammen?","Wir haben beide mitgeschnitten. Erst hören wir A und B ohne Beschriftung. Bei A sinkt der Ton im Vorbeifahren, bei B bleibt er gleich. B stammt aus dem Wagen. Dort bewegt sich die Person am Mikrofon mit der Sirene mit.","In Zeitlupe sehe ich die Schallwellen als Kreise. Der Wagen fährt weiter, doch jeder Kreis behält seinen Mittelpunkt dort, wo der Ton entstanden ist. Vor dem herannahenden Wagen liegen die Wellenberge dichter. Pro Sekunde erreichen mehr davon mein Ohr. Ich höre einen höheren Ton.","Als der Wagen davonfährt, sind die Abstände hinter ihm größer. Der Ton klingt tiefer. Niemand hat die Sirene verstellt. Beide Aufnahmen stimmen. Das ist der Dopplereffekt. Was höre ich, wenn der Wagen steht und ich auf ihn zulaufe?"],
    title:['Wer hat den','Ton verändert?'],
    teaser:'Hört man im Rettungswagen denselben Ton wie am Straßenrand?',
    shots:['Sirene im Regen','Hörtest','Die Auflösung','Schall sichtbar machen'],
    question:'Der Wagen steht still und du läufst auf ihn zu. Ändert sich die Tonhöhe auch dann?',
    topic:'Der Dopplereffekt'
  },
- en: {
+ en: {synopsis:["An ambulance passes me on a rainy night. I hear the siren drop in pitch. Inside the vehicle, someone hears one steady note the whole time. How can we both be right?","We each made a recording. We hide the labels and listen to A and B. In A the pitch slides down as the ambulance goes by. In B it holds steady. B was recorded inside, where the listener travels with the siren.","I slow the scene down and watch rings of sound spread out. The ambulance moves on, but each ring stays centred where it began. As the ambulance approaches, wave crests bunch up ahead of it. More reach my ears each second and I hear a higher pitch.","As it drives away, the crests behind it are further apart and the pitch sounds lower. Nobody changed the note. Both recordings are right. That’s the Doppler effect. What would I hear if the ambulance stopped and I ran towards it?"],
    title:['Who changed','the pitch?'],
    teaser:'Does the siren sound the same inside the ambulance and on the sidewalk?',
    shots:['Siren in the rain','Listening challenge','The reveal','Seeing sound'],
