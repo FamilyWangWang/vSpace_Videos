@@ -7,9 +7,9 @@
 <meta name="description" content="vSpace Cinema · 科学短片馆。从一弯月牙到雨夜里的警笛，选一部短片，亲手做个实验。">
 <link rel="icon" href="mark.svg">
 <title>vSpace Cinema · 科学短片馆</title>
-<link rel="stylesheet" href="site.css?v=46">
-<script defer src="catalog.js?v=68"></script>
-<script defer src="site.js?v=13"></script>
+<link rel="stylesheet" href="site.css?v=47">
+<script defer src="catalog.js?v=69"></script>
+<script defer src="site.js?v=14"></script>
 </head>
 <body>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -47,13 +47,27 @@
     <button id="forward" type="button"><svg><use href="#chevron"/></svg></button>
    </div>
   </section>
+  <section class="section" id="collections" aria-labelledby="series-title">
+   <div class="rail-head">
+    <h2 id="series-title"></h2>
+    <button id="show-series" aria-controls="series"><span></span><svg><use href="#chevron"/></svg></button>
+   </div>
+   <div id="series" role="group" aria-labelledby="series-title"></div>
+  </section>
   <section id="library" class="section" aria-labelledby="library-title">
    <div class="library-head">
     <h1 id="library-title" data-copy="browse" tabindex="-1"></h1>
     <div id="subject" class="filters" role="group"></div>
-    <small id="count" aria-live="polite"></small>
+    <div class="grade-row">
+     <small id="count" aria-live="polite"></small>
+     <label class="grade-picker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></svg><select id="grade"></select></label>
+    </div>
    </div>
-   <div class="topics"><div id="field" class="filters" role="group"></div></div>
+   <button id="exit-series" hidden><span></span><svg><use href="#close"/></svg></button>
+   <div class="topic-row">
+    <div class="topics"><div id="field" class="filters" role="group"></div></div>
+    <button id="show-topics" aria-controls="field" aria-expanded="false"><svg><use href="#chevron"/></svg></button>
+   </div>
    <div id="films" class="posters"></div>
   </section>
  </div>

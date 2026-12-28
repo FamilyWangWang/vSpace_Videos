@@ -2,6 +2,21 @@
 // Match the course subject / field identifiers. Only occupied categories are shown.
 const label = (zh,de,en) => ({zh,de,en})
 const subjects = {
+ // Reserve the CC subjects. Biology's body key is distinct from maths koerper.
+ biologie:{ name:label('生物','Biologie','Biology'), fields:{
+   zelle:label('细胞与遗传','Zelle und Vererbung','Cells and heredity'),
+   'bio-koerper':label('人体','Der menschliche Körper','The human body'),
+   natur:label('自然与环境','Natur und Umwelt','Nature and environment')
+ }},
+ geografie:{ name:label('地理','Geografie','Geography'), fields:{
+   erde:label('不安静的地球','Die unruhige Erde','The restless Earth'),
+   landschaft:label('水、天气与地貌','Wasser, Wetter, Landschaft','Water, weather and landscape'),
+   mensch:label('人与空间','Mensch und Raum','People and places')
+ }},
+ informatik:{ name:label('信息学','Informatik','Computing'), fields:{
+   daten:label('数据与算法','Daten und Algorithmen','Data and algorithms'),
+   rechner:label('计算机、网络与人工智能','Rechner, Netze und KI','Computers, networks and AI')
+ }},
  physik:{ name:label('物理','Physik','Physics'), fields:{
    grundlagen:label('基础','Grundlagen','Fundamentals'),
    mechanik:label('力学','Mechanik','Mechanics'),

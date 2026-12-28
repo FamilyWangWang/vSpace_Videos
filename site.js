@@ -14,16 +14,121 @@ const number=item=>item.id.split('-')[0]
 const category=item=>subjects[item.subject].fields[item.field][lang]
 const bySubject=(item,id)=>!id||item.subject===id
 const matches=(item,sub,key)=>bySubject(item,sub)&&(!key||item.field===key)
-const recommendations=item=>{
- const rank=f=>f.subject!==item.subject?2:f.field===item.field?0:1
- return films.filter(f=>f!==item).sort((a,b)=>rank(a)-rank(b)).slice(0,3)
+// Ordered viewing paths. Numbers refer to permanent film IDs, not catalog positions.
+const collections=[
+ {id:'light',name:label('光的秘密','Licht und Farbe','Light & colour'),order:[5,38,43,40,34,50,62,30,17]},
+ {id:'sound',name:label('声音侦探','Klangdetektive','Sound detectives'),order:[1,8,26,11,41,54,23,56,80]},
+ {id:'space',name:label('太空探索','Reise ins All','Into space'),order:[2,17,39,68,77,29,10]},
+ {id:'daily',name:label('生活中的数学','Mathe im Alltag','Everyday maths'),order:[57,27,21,63,60,45,36,9]},
+ {id:'matter',name:label('材料档案','Materiallabor','Inside materials'),order:[61,49,28,25,37,64,31,79,80]},
+ {id:'chance',name:label('直觉会骗人吗？','Zufall und Risiko','Against the odds'),order:[6,66,48,36,65,16]},
+ {id:'shapes',name:label('空间魔术','Geometrische Tricks','Shape shifters'),order:[42,3,72,51,75,18,39,12,52,73]},
+ {id:'force',name:label('运动现场','In Bewegung','On the move'),order:[59,47,44,71,74,24,15,78,33,69]},
+ {id:'water',name:label('水的旅程','Wege des Wassers','Water stories'),order:[14,32,53,19,55,12,20,70]},
+ {id:'lab',name:label('颜色与分子','Farben und Moleküle','Colour & molecules'),order:[7,4,46,76,58,13,22,67,34,52,16,40,43]},
+ {id:'stage',name:label('幕后工程','Hinter der Bühne','Backstage'),order:[80,35,13,44,21,15,26,33,40,48]}
+]
+const bands={B:'7–8',C:'9–10',D:'11–13'}
+const discovery={
+ zh:['主题合集','展开全部','收起','实验年级','全部年级','年级','退出合集','本轮已看完','返回片库'],
+ de:['Filmreihen','Alle anzeigen','Weniger','Klassenstufe der Experimente','Alle Klassen','Klasse','Reihe verlassen','Alle Filme gesehen','Zur Filmauswahl'],
+ en:['Collections','Show all','Show less','Experiment grades','All grades','Grades','Leave collection','End of selection','Back to library']
+}
+const copy=i=>discovery[lang][i]
+const bandOf=code=>code.match(/-([BCD])\d+$/)?.[1]
+const gradeName=k=>lang==='zh'?bands[k]+' 年级':copy(5)+' '+bands[k]
+const inGrade=(f,g)=>!g||f.labs.some(l=>bandOf(l[1])===g)
+const serial=f=>parseInt(f.id,10)
+const collectionFor=id=>collections.find(c=>c.id===id)
+function members(c){
+ if(!c)return films
+ const byNumber=new Map(films.map(f=>[serial(f),f]))
+ return c.order.map(n=>byNumber.get(n)).filter(Boolean)
+}
+let currentSet, grade='', expanded=false
+function seriesBar(){
+ const bar=$('#series'),left=bar.scrollLeft
+ $('#series-title').textContent=copy(0)
+ $('#show-series span').textContent=copy(expanded?2:1)
+ $('#show-series').setAttribute('aria-expanded',String(expanded))
+ bar.classList.toggle('expanded',expanded)
+ bar.replaceChildren(...collections.map(c=>{
+   const items=members(c), button=document.createElement('button')
+   button.type='button'
+   button.value=c.id
+   button.setAttribute('aria-pressed',String(c===currentSet))
+   button.innerHTML='<img alt=""><span></span><strong></strong>'
+   button.querySelector('img').src=mediaDirectory(items[0])+'cinema.jpg'
+   button.querySelector('span').textContent=strings[lang].count(items.length)
+   button.querySelector('strong').textContent=c.name[lang]
+   button.onclick=()=>{
+     currentSet=currentSet===c?undefined:c
+     grade=''
+     filter('','')
+     bar.querySelector('[value="'+c.id+'"]').focus({preventScroll:true})
+     if(expanded)$('#library').scrollIntoView({block:'start'})
+   }
+   return button
+ }))
+ bar.scrollLeft=left
+ const chosen=bar.querySelector('[aria-pressed=true]')
+ if(chosen&&!expanded)bar.scrollLeft=chosen.offsetLeft-(bar.clientWidth-chosen.offsetWidth)/2
+ $('#exit-series').hidden=!currentSet
+ $('#exit-series').setAttribute('aria-label',copy(6))
+ $('#exit-series span').textContent=currentSet?.name[lang]||''
+}
+$('#exit-series').onclick=()=>{
+ currentSet=undefined
+ filter('','')
+ $('#library-title').focus({preventScroll:true})
+}
+$('#show-series').onclick=()=>{expanded=!expanded;seriesBar()}
+$('#grade').onchange=e=>{grade=e.target.value;filter(selectedSubject,selectedField)}
+// A viewing round starts at the library. Keep its membership and visited titles
+// scoped to this history entry, including reloads. No persistent user tracking.
+let seen=new Set(), pool=films
+function beginRound(previous){
+ const state=history.state||{}
+ const params=new URLSearchParams(returnTo.split('?')[1]||'')
+ const c=collectionFor(params.get('collection'))
+ const selected=members(c).filter(f=>inGrade(f,params.get('grade'))&&matches(f,params.get('subject'),params.get('field')))
+ pool=(c||selected.length<films.length)&&selected.includes(film)?selected:films
+ if(state.visited)seen=new Set(state.visited)
+ else if(!previous||(!pool.includes(previous)&&previous!==film))seen=new Set()
+ seen.add(film.id)
+ history.replaceState({...state,returnTo,visited:[...seen]},'')
+}
+function recommendations(item,items=films,visited=new Set()){
+ const n=serial(item)
+ const available=items.filter(f=>f!==item&&!visited.has(f.id))
+ // Inside an explicit collection or filter follow the order shown, wrapping once.
+ if(items!==films){
+  const at=items.indexOf(item)
+  return items.slice(at+1).concat(items.slice(0,at)).filter(f=>!visited.has(f.id)).slice(0,3)
+ }
+ const paths=collections.filter(c=>c.order.includes(n))
+ const score=f=>{
+   const m=serial(f)
+   const distance=Math.min(...paths.map(({order})=>{
+     if(!order.includes(m))return Infinity
+     return (order.indexOf(m)-order.indexOf(n)+order.length)%order.length
+   }))
+   if(distance===1)return 0
+   if(item.subject===f.subject&&item.field===f.field)return 1
+   if(Number.isFinite(distance))return 2+distance/20
+   return item.subject===f.subject?3:4
+ }
+ const sorted=available.sort((a,b)=>score(a)-score(b))
+ const other=sorted.find(f=>f!==sorted[0]&&f.subject!==item.subject&&score(f)<3)
+ if(other&&sorted.indexOf(other)>2)sorted.splice(2,0,...sorted.splice(sorted.indexOf(other),1))
+ return sorted.slice(0,3)
 }
 // The two Pages projects are siblings, as are their local working copies.
 function mediaDirectory(item){
  const base=Number(item.id.slice(0,3))>=44?'../vSpace_Videos_02/':''
  return base+'media/'+item.id+'/'
 }
-const another=()=>recommendations(film)[0]||film
+const another=()=>recommendations(film,pool,seen)[0]
 function posters(container,items){
  container.replaceChildren(...items.map(item=>{
    const a=document.createElement('a')
@@ -71,10 +176,22 @@ function filters(group,all,choices,value,select){
  }))
 }
 function library(sub,topic,index=0){
- const s=strings[lang]
- const active=Object.entries(subjects).filter(([id])=>films.some(f=>f.subject===id))
+ const s=strings[lang], source=members(currentSet)
+ seriesBar()
+ const selector=$('#grade')
+ selector.setAttribute('aria-label',copy(3))
+ selector.title=copy(3)
+ const levels=Object.keys(bands).filter(g=>source.some(f=>inGrade(f,g)))
+ if(!levels.includes(grade))grade=''
+ const options=document.createElement('optgroup')
+ options.label=copy(3)
+ options.append(...levels.map(k=>new Option(gradeName(k),k)))
+ selector.replaceChildren(new Option(copy(4),''),options)
+ selector.value=grade
+ const graded=source.filter(f=>inGrade(f,grade))
+ const active=Object.entries(subjects).filter(([id])=>graded.some(f=>f.subject===id))
  selectedSubject=active.some(([id])=>id===sub)?sub:''
- const subset=films.filter(item=>bySubject(item,selectedSubject))
+ const subset=graded.filter(item=>bySubject(item,selectedSubject))
  const topics=active.flatMap(([id,c])=>Object.keys(c.fields)
    .filter(key=>subset.some(f=>f.subject===id&&f.field===key))
    .map(key=>[key,c.fields[key][lang]]))
@@ -82,6 +199,7 @@ function library(sub,topic,index=0){
  filters($('#subject'),s.subject,active.map(([id,c])=>[id,c.name[lang]]),selectedSubject,key=>filter(key,''))
  filters($('#field'),s.field,topics,selectedField,key=>filter(selectedSubject,key))
  const topicsBar=$('.topics'),activeTopic=$('#field button[aria-pressed=true]')
+ updateTopics()
  const current=activeTopic.getBoundingClientRect(),bounds=topicsBar.getBoundingClientRect()
  if(!selectedField)topicsBar.scrollLeft=0
  else if(current.left<bounds.left||current.right>bounds.right)topicsBar.scrollLeft+=current.left-bounds.left-(bounds.width-current.width)/2
@@ -91,13 +209,30 @@ function library(sub,topic,index=0){
  picks=shown.slice(0,5)
  spotlight(index)
 }
+function updateTopics(){
+ const button=$('#show-topics'), open=button.getAttribute('aria-expanded')==='true'
+ const group=$('#field')
+ button.hidden=!open&&group.scrollWidth<=$('.topic-row').clientWidth
+ button.setAttribute('aria-label',strings[lang].field+' · '+copy(open?2:1))
+}
+$('#show-topics').onclick=()=>{
+ const open=$('.topic-row').classList.toggle('open')
+ $('#show-topics').setAttribute('aria-expanded',String(open))
+ updateTopics()
+ if(!open)$('#field [aria-pressed=true]').scrollIntoView({block:'nearest',inline:'nearest'})
+}
+window.addEventListener('resize',()=>{if(!film)updateTopics()})
 function filter(sub,field){
+ $('.topic-row').classList.remove('open')
+ $('#show-topics').setAttribute('aria-expanded','false')
+ library(sub,field)
  const params=new URLSearchParams()
- if(sub)params.set('subject',sub)
- if(field)params.set('field',field)
+ if(currentSet)params.set('collection',currentSet.id)
+ if(grade)params.set('grade',grade)
+ if(selectedSubject)params.set('subject',selectedSubject)
+ if(selectedField)params.set('field',selectedField)
  returnTo=params.size?'#/library?'+params:'#/'
  history.replaceState({slide:0},'',returnTo)
- library(sub,field)
 }
 function renderSynopsis(item, paragraphs) {
  const section=$('#synopsis'), body=$('#synopsis-body'), toggle=$('#synopsis-toggle')
@@ -145,14 +280,17 @@ function render(){
  }
  const f=film[lang], assets=mediaDirectory(film)
  for(const a of document.querySelectorAll('.back'))a.href=returnTo
- $('#related').hidden=films.length<2
- posters($('#related .posters'),recommendations(film))
+ const related=recommendations(film,pool,seen)
+ $('#related').hidden=!related.length
+ posters($('#related .posters'),related)
  $('.close').setAttribute('aria-label',s.close)
  $('#category').textContent=subjects[film.subject].name[lang]+' · '+category(film)+'   /   '+s.film+'\u00a0'+number(film)
  $('#keyart').src=assets+'cinema.jpg?v='+(film.artVersion||5)
  for(const a of document.querySelectorAll('[data-section]'))a.href='#/'+film.id+'/'+a.dataset.section
- $('#next').hidden=films.length<2
- $('#next strong').textContent=title(another())
+ const next=related[0]
+ $('#next span').textContent=next?s.another:copy(7)
+ $('#next strong').textContent=next?title(next):copy(8)
+ $('#next use').setAttribute('href',next?'#play':'#grid')
  $('#credits').replaceChildren()
  if(film.credits){
    $('#credits').append(s.credits)
@@ -189,6 +327,7 @@ function render(){
    a.querySelector('span').textContent=name
    a.querySelector('b').textContent=f.labTitles?.[i]||f.topic
    a.querySelector('small').textContent=code
+   if(bandOf(code))a.querySelector('small').dataset.grade=gradeName(bandOf(code))
    return a
  }))
 }
@@ -202,13 +341,15 @@ function route(){
  if(modal.open)modal.close()
  if(!film){
    const params=new URLSearchParams(query)
+   currentSet=collectionFor(params.get('collection'))
+   grade=params.get('grade')||''
    selectedSubject=params.get('subject')||''
    selectedField=params.get('field')||''
    slide=history.state?.slide||0
    returnTo=id==='library'||section==='library'?'#/library'+(query?'?'+query:''):'#/'
  }else{
    returnTo=history.state?.returnTo||returnTo
-   history.replaceState({...history.state,returnTo},'')
+   beginRound(previous)
  }
  render()
  const target=legacy?path:section
@@ -244,8 +385,12 @@ $('.watch').onclick=()=>watch(0)
 $('.close').onclick=()=>modal.close()
 $('.end a').onclick=()=>{modal.close();$('#experiments').scrollIntoView()}
 $('#next').onclick=()=>{
- film=another()
+ const next=another()
+ if(!next){modal.close();location.hash=returnTo;return}
+ const previous=film
+ film=next
  history.pushState({returnTo},'','#/'+film.id)
+ beginRound(previous)
  render()
  window.scrollTo({top:0,behavior:'instant'})
  watch(0)
