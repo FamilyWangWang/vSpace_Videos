@@ -10,12 +10,22 @@ Object.assign(strings.de,{back:'Alle Filme',browse:'Entdecken',subject:'Alle Fä
 const modal=$('dialog'), video=$('video'), end=$('.end')
 let film, lang='zh', returnTo='#/', selectedSubject='', selectedField='', picks=[], slide=0
 const title=item=>item[lang].title.join(lang==='zh'?'':' ')
+function showTitle(el,item){
+ if(lang!=='zh'||item.id!=='083-checkcard'){el.textContent=title(item);return}
+ el.replaceChildren(...item.zh.title.map(part=>{
+   const line=document.createElement('span')
+   line.textContent=part
+   line.style.display='block'
+   return line
+ }))
+}
 const number=item=>item.id.split('-')[0]
 const category=item=>subjects[item.subject].fields[item.field][lang]
 const bySubject=(item,id)=>!id||item.subject===id
 const matches=(item,sub,key)=>bySubject(item,sub)&&(!key||item.field===key)
 // Ordered viewing paths. Numbers refer to permanent film IDs, not catalog positions.
 const collections=[
+ {id:'clues',name:label('消失的线索','Verschwundene Spuren','Vanishing clues'),order:[81,82,83]},
  {id:'light',name:label('光的秘密','Licht und Farbe','Light & colour'),order:[5,38,43,40,34,50,62,30,17]},
  {id:'sound',name:label('声音侦探','Klangdetektive','Sound detectives'),order:[1,8,26,11,41,54,23,56,80]},
  {id:'space',name:label('太空探索','Reise ins All','Into space'),order:[2,17,39,68,77,29,10]},
@@ -52,8 +62,8 @@ function seriesBar(){
  $('#show-series span').textContent=copy(expanded?2:1)
  $('#show-series').setAttribute('aria-expanded',String(expanded))
  bar.classList.toggle('expanded',expanded)
- bar.replaceChildren(...collections.map(c=>{
-   const items=members(c), button=document.createElement('button')
+ bar.replaceChildren(...collections.map(c=>[c,members(c)]).filter(([,items])=>items.length).map(([c,items])=>{
+   const button=document.createElement('button')
    button.type='button'
    button.value=c.id
    button.setAttribute('aria-pressed',String(c===currentSet))
@@ -136,7 +146,7 @@ function posters(container,items){
    a.innerHTML='<span class="still"><img alt="" loading="lazy"><time></time><svg><use href="#play"/></svg></span><strong></strong><small></small>'
    a.querySelector('img').src=mediaDirectory(item)+(item.poster||item.stills[0])+'.jpg'+(item.artVersion?'?v='+item.artVersion:'')
    a.querySelector('time').textContent=item.duration
-   a.querySelector('strong').textContent=title(item)
+   showTitle(a.querySelector('strong'),item)
    a.querySelector('small').textContent=number(item)+'  /  '+subjects[item.subject].name[lang]+' · '+category(item)
    return a
  }))
@@ -145,7 +155,7 @@ function spotlight(index){
  slide=(index+picks.length)%picks.length
  const item=picks[slide], s=strings[lang]
  $('#panorama').src=mediaDirectory(item)+'cinema.jpg?v='+(item.artVersion||5)
- $('#highlight-title').textContent=title(item)
+ showTitle($('#highlight-title'),item)
  $('#hook').textContent=item[lang].teaser
  $('#open-film').href='#/'+item.id
  $('#open-film').setAttribute('aria-label',s.open+' · '+title(item))
