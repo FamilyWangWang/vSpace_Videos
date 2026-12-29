@@ -11,7 +11,7 @@ const modal=$('dialog'), video=$('video'), end=$('.end')
 let film, lang='zh', returnTo='#/', selectedSubject='', selectedField='', picks=[], slide=0
 const title=item=>item[lang].title.join(lang==='zh'?'':' ')
 function showTitle(el,item){
- if(lang!=='zh'||item.id!=='083-checkcard'){el.textContent=title(item);return}
+ if(lang!=='zh'||!['083-checkcard','084-cork','085-icefront','086-still'].includes(item.id)){el.textContent=title(item);return}
  el.replaceChildren(...item.zh.title.map(part=>{
    const line=document.createElement('span')
    line.textContent=part
@@ -25,6 +25,7 @@ const bySubject=(item,id)=>!id||item.subject===id
 const matches=(item,sub,key)=>bySubject(item,sub)&&(!key||item.field===key)
 // Ordered viewing paths. Numbers refer to permanent film IDs, not catalog positions.
 const collections=[
+ {id:'moving',name:label('究竟什么在移动','Was bewegt sich?','What’s moving?'),order:[84,85,86]},
  {id:'clues',name:label('消失的线索','Verschwundene Spuren','Vanishing clues'),order:[81,82,83]},
  {id:'light',name:label('光的秘密','Licht und Farbe','Light & colour'),order:[5,38,43,40,34,50,62,30,17]},
  {id:'sound',name:label('声音侦探','Klangdetektive','Sound detectives'),order:[1,8,26,11,41,54,23,56,80]},
@@ -34,7 +35,7 @@ const collections=[
  {id:'chance',name:label('直觉会骗人吗？','Zufall und Risiko','Against the odds'),order:[6,66,48,36,65,16]},
  {id:'shapes',name:label('空间魔术','Geometrische Tricks','Shape shifters'),order:[42,3,72,51,75,18,39,12,52,73]},
  {id:'force',name:label('运动现场','In Bewegung','On the move'),order:[59,47,44,71,74,24,15,78,33,69]},
- {id:'water',name:label('水的旅程','Wege des Wassers','Water stories'),order:[14,32,53,19,55,12,20,70]},
+ {id:'water',name:label('水的旅程','Wege des Wassers','Water stories'),order:[14,32,53,84,85,86,19,55,12,20,70]},
  {id:'lab',name:label('颜色与分子','Farben und Moleküle','Colour & molecules'),order:[7,4,46,76,58,13,22,67,34,52,16,40,43]},
  {id:'stage',name:label('幕后工程','Hinter der Bühne','Backstage'),order:[80,35,13,44,21,15,26,33,40,48]}
 ]
@@ -314,7 +315,7 @@ function render(){
  $('#teaser').textContent=f.teaser
  renderSynopsis(film,f.synopsis)
  $('.watch time').textContent=film.duration
- $('#meta').textContent=s.meta
+ $('#meta').textContent=f.subtitles?({de:'Deutsche Untertitel · Mit Ton ansehen',en:'English subtitles · Sound recommended'})[lang]:s.meta
  $('#question').textContent=f.question
  $('#dialog-title').textContent=f.topic
  modal.setAttribute('aria-label',f.topic)
@@ -372,11 +373,34 @@ function route(){
    if(film)$('#film-title').focus({preventScroll:true})
  }
 }
+// The film has Chinese text. Offer timed translations without fetching another movie.
+function syncSubtitles(item,language){
+ const key=item.id+'-'+language
+ if(video.dataset.captions===key)return
+ video.dataset.captions=key
+ for(const track of video.querySelectorAll('track')){
+   track.track.mode='disabled'
+   URL.revokeObjectURL(track.src)
+   track.remove()
+ }
+ const lines=item[language].subtitles
+ if(!lines)return
+ const clock=sec=>'00:'+String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')+'.000'
+ const cues=lines.map((text,i)=>clock(i*6)+' --> '+clock((i+1)*6)+' line:73% size:94% align:center\n'+text)
+ const track=document.createElement('track')
+ track.kind='subtitles'
+ track.label=language==='de'?'Deutsch':'English'
+ track.srclang=language
+ track.src=URL.createObjectURL(new Blob(['WEBVTT\n\n'+cues.join('\n\n')+'\n'],{type:'text/vtt'}))
+ video.append(track)
+ track.track.mode='showing'
+}
 function watch(at){
  if(!modal.open)modal.showModal()
  end.hidden=true
  const src=mediaDirectory(film)+film.file
  if(video.getAttribute('src')!==src||video.error)video.src=src
+ syncSubtitles(film,lang)
  video.currentTime=at
  video.play().catch(()=>{if(video.error&&modal.open)failed()})
 }
