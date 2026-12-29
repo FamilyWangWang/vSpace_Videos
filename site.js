@@ -11,7 +11,7 @@ const modal=$('dialog'), video=$('video'), end=$('.end')
 let film, lang='zh', returnTo='#/', selectedSubject='', selectedField='', picks=[], slide=0
 const title=item=>item[lang].title.join(lang==='zh'?'':' ')
 function showTitle(el,item){
- if(lang!=='zh'||!['083-checkcard','084-cork','085-icefront','086-still'].includes(item.id)){el.textContent=title(item);return}
+ if(lang!=='zh'||!['083-checkcard','084-cork','085-icefront','086-still','087-waggle','088-detour','089-meeting'].includes(item.id)){el.textContent=title(item);return}
  el.replaceChildren(...item.zh.title.map(part=>{
    const line=document.createElement('span')
    line.textContent=part
@@ -25,6 +25,7 @@ const bySubject=(item,id)=>!id||item.subject===id
 const matches=(item,sub,key)=>bySubject(item,sub)&&(!key||item.field===key)
 // Ordered viewing paths. Numbers refer to permanent film IDs, not catalog positions.
 const collections=[
+ {id:'finding',name:label('找到目的地','Wege zum Ziel','Finding the way'),order:[87,88,89]},
  {id:'moving',name:label('究竟什么在移动','Was bewegt sich?','What’s moving?'),order:[84,85,86]},
  {id:'clues',name:label('消失的线索','Verschwundene Spuren','Vanishing clues'),order:[81,82,83]},
  {id:'light',name:label('光的秘密','Licht und Farbe','Light & colour'),order:[5,38,43,40,34,50,62,30,17]},
