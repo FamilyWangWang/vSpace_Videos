@@ -25,6 +25,7 @@ const bySubject=(item,id)=>!id||item.subject===id
 const matches=(item,sub,key)=>bySubject(item,sub)&&(!key||item.field===key)
 // Ordered viewing paths. Numbers refer to permanent film IDs, not catalog positions.
 const collections=[
+ {id:'traces',name:label('从痕迹追回去','Spurensuche','Following the evidence'),order:[90,91,92]},
  {id:'finding',name:label('找到目的地','Wege zum Ziel','Finding the way'),order:[87,88,89]},
  {id:'moving',name:label('究竟什么在移动','Was bewegt sich?','What’s moving?'),order:[84,85,86]},
  {id:'clues',name:label('消失的线索','Verschwundene Spuren','Vanishing clues'),order:[81,82,83]},
