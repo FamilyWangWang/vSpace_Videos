@@ -25,6 +25,7 @@ const bySubject=(item,id)=>!id||item.subject===id
 const matches=(item,sub,key)=>bySubject(item,sub)&&(!key||item.field===key)
 // Ordered viewing paths. Numbers refer to permanent film IDs, not catalog positions.
 const collections=[
+ {id:'eyes',name:label('亲眼见到的可靠吗','Traust du deinen Augen?','Can you trust your eyes?'),order:[93,94,95]},
  {id:'traces',name:label('从痕迹追回去','Spurensuche','Following the evidence'),order:[90,91,92]},
  {id:'finding',name:label('找到目的地','Wege zum Ziel','Finding the way'),order:[87,88,89]},
  {id:'moving',name:label('究竟什么在移动','Was bewegt sich?','What’s moving?'),order:[84,85,86]},
