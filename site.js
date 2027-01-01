@@ -25,6 +25,7 @@ const bySubject=(item,id)=>!id||item.subject===id
 const matches=(item,sub,key)=>bySubject(item,sub)&&(!key||item.field===key)
 // Ordered viewing paths. Numbers refer to permanent film IDs, not catalog positions.
 const collections=[
+ {id:'closing',name:label('闭馆前的最后三件事','Drei Dinge vor Schluss','Three things before closing'),order:[96,97,98]},
  {id:'eyes',name:label('亲眼见到的可靠吗','Traust du deinen Augen?','Can you trust your eyes?'),order:[93,94,95]},
  {id:'traces',name:label('从痕迹追回去','Spurensuche','Following the evidence'),order:[90,91,92]},
  {id:'finding',name:label('找到目的地','Wege zum Ziel','Finding the way'),order:[87,88,89]},
@@ -389,7 +390,9 @@ function syncSubtitles(item,language){
  const lines=item[language].subtitles
  if(!lines)return
  const clock=sec=>'00:'+String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')+'.000'
- const cues=lines.map((text,i)=>clock(i*6)+' --> '+clock((i+1)*6)+' line:73% size:94% align:center\n'+text)
+ // Keep translations above the scale and pressure readings during close-ups.
+ const cueLine=i=>((item.id==='096-atlas'&&i>=4&&i<9)||(item.id==='098-diver'&&i>=4&&i<8))?'5% position:44% size:80%':'73% size:94%'
+ const cues=lines.map((text,i)=>clock(i*6)+' --> '+clock((i+1)*6)+' line:'+cueLine(i)+' align:center\n'+text)
  const track=document.createElement('track')
  track.kind='subtitles'
  track.label=language==='de'?'Deutsch':'English'
