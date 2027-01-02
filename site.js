@@ -25,6 +25,7 @@ const bySubject=(item,id)=>!id||item.subject===id
 const matches=(item,sub,key)=>bySubject(item,sub)&&(!key||item.field===key)
 // Ordered viewing paths. Numbers refer to permanent film IDs, not catalog positions.
 const collections=[
+ {id:'deepblue',name:label('潜入深蓝','Ab ins tiefe Blau','Into the deep blue'),order:[105,106,107]},
  {id:'offshore',name:label('灯塔那边有什么','Draußen am Leuchtturm','Out by the lighthouse'),order:[102,103,104]},
  {id:'island',name:label('登岛第一天','Erster Tag auf der Insel','First day on the island'),order:[99,100,101]},
  {id:'closing',name:label('闭馆前的最后三件事','Drei Dinge vor Schluss','Three things before closing'),order:[96,97,98]},
