@@ -141,9 +141,10 @@ function recommendations(item,items=films,visited=new Set()){
  if(other&&sorted.indexOf(other)>2)sorted.splice(2,0,...sorted.splice(sorted.indexOf(other),1))
  return sorted.slice(0,3)
 }
-// The two Pages projects are siblings, as are their local working copies.
+// The Pages projects are siblings, as are their local working copies.
 function mediaDirectory(item){
- const base=Number(item.id.slice(0,3))>=44?'../vSpace_Videos_02/':''
+ const n=Number(item.id.slice(0,3))
+ const base=n>=108?'../vSpace_Videos_03/':n>=44?'../vSpace_Videos_02/':''
  return base+'media/'+item.id+'/'
 }
 const another=()=>recommendations(film,pool,seen)[0]
